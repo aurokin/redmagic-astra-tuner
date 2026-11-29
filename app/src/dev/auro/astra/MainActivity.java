@@ -35,8 +35,6 @@ import dev.auro.astra.CalibrationStore.Preset;
  */
 public final class MainActivity extends Activity {
     private static final ExecutorService IO = Executors.newSingleThreadExecutor();
-    private static final String EXPERIMENTAL = "Experimental. Measured on one Astra. "
-            + "After a watchdog or kernel-panic reboot, switch off and on to resume calibration.";
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private final Runnable poll = this::fetch;
@@ -165,11 +163,11 @@ public final class MainActivity extends Activity {
 
         calibrate = ui.toggle("Calibrate refresh rates");
         pane.addView(ui.toggleRow("Calibrate refresh rates",
-                "Keeps your selection when you switch games or cores. Reapplies it after a normal boot or wake.", calibrate), ui.below(Ui.fill(), 16));
+                "Automatically reapplies your preset after a normal reboot or wake. Your selection stays the same across games and cores.", calibrate), ui.below(Ui.fill(), 16));
         calibrationState = ui.text("", 14, Ui.DIM, 400);
         calibrationState.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         pane.addView(calibrationState, ui.below(Ui.fill(), 6));
-        pane.addView(ui.note(EXPERIMENTAL, Ui.CORAL), ui.below(Ui.fill(), 12));
+        pane.addView(ui.note("Experimental. Measured on one Astra.", Ui.CORAL), ui.below(Ui.fill(), 12));
 
         TextView group = ui.text("Choose a preset for Android’s 60 Hz mode", 17, Ui.TEXT, 500);
         group.setAccessibilityHeading(true);
@@ -195,9 +193,9 @@ public final class MainActivity extends Activity {
         governorNote = ui.text("", 14, Ui.DIM, 400);
         pane.addView(governorNote, ui.below(Ui.fill(), 4));
 
-        govern = ui.toggle("Hold frame rates in games");
-        pane.addView(ui.toggleRow("Hold frame rates in games",
-                "Gives each game the lowest CPU and GPU clocks that keep its frames on time.", govern), ui.below(Ui.fill(), 22));
+        govern = ui.toggle("Enable governor");
+        pane.addView(ui.toggleRow("Enable governor",
+                "Adjusts CPU and GPU clocks for Game Space games. Outside games, it keeps a minimum CPU speed while the screen is on.", govern), ui.below(Ui.fill(), 22));
 
         LinearLayout game = ui.column();
         LinearLayout pacing = ui.row();
@@ -448,10 +446,10 @@ public final class MainActivity extends Activity {
         setText(battery, String.format(Locale.US, "%.1f °C", s.optDouble("batt_c")));
         if (!on) {
             setText(governorState, "Off");
-            setText(governorNote, "Games run on the tablet’s own clock control.");
+            setText(governorNote, "The tablet manages CPU and GPU clocks.");
         } else if (!inGame) {
-            setText(governorState, "Standing by");
-            setText(governorNote, "It takes over when a Game Space game is in front.");
+            setText(governorState, "On");
+            setText(governorNote, "Game tuning starts when you open a Game Space game in Balance or Rise.");
         } else {
             setText(governorState, "Holding " + appName(s.optString("package")));
             setText(governorNote, s.optInt("heat_level") > 0

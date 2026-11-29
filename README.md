@@ -70,8 +70,9 @@ reboot to resume.
 
 ## Using the governor
 
-It is on after installing. The app's **Governor** pane shows what it is doing
-and has its switch, which is remembered across reboots.
+The governor is on after installing. **Enable governor** controls both Game
+Space tuning and the screen-on CPU minimum outside games. The app remembers
+the switch across reboots. Display calibration has its own switch.
 
 - **Games must be in Game Space.** The governor only takes over in apps that
   Game Space treats as games, outside Diablo. Add an emulator or game to Game
@@ -120,10 +121,12 @@ The timing guide identifies the core, version, region and video mode for each te
 
 **Leave calibration enabled to reapply your choice automatically.** On two
 normal boots it took about 67 seconds from the reboot request to **Calibrated**.
-It also reapplies after a normal wake. You may see a brief flicker. After a
-watchdog or kernel-panic boot with calibration enabled, the service holds
-factory timing until you opt back in. You can switch calibration off and on
-again. The guard was tested by setting the boot reason without provoking a panic.
+It also reapplies after a normal wake. You may see a brief flicker.
+
+**If the app says the tablet restarted by itself**, calibration has paused at
+factory timing after a watchdog or kernel-panic restart. Switch **Calibrate
+refresh rates** off and back on when you want to resume. The guard was tested
+by setting the boot reason without provoking a panic.
 
 **At 165 Hz** the panel gets its own correction, from 166.0558 to about
 164.999 Hz. Neither rate gives ~60 fps content a whole number of refreshes
