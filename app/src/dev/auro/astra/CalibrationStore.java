@@ -19,15 +19,15 @@ import java.util.Arrays;
 final class CalibrationStore {
     /** What the 60 Hz mode is matched to. {@code value} is the word the service knows it by. */
     enum Preset {
-        MODERN("60", "Modern", "60.000", "Games, streams and video at 60.000 fps, including 32X in PicoDrive and N64 cores with 60 fps output."),
-        NTSC("59.94", "NTSC", "59.940", "59.94 video, Beetle Saturn/PS1 at 480i, Dreamcast VGA or composite 480i in Flycast, and Wii/GameCube, PS2 or PSP near 59.94 fps. Close fit for NTSC Master System and Game Gear in Gearsystem."),
-        GBA("gba", "GBA", "59.727", "Game Boy and Game Boy Color in Gambatte, GBA in mGBA, and Super Game Boy 2 in SameBoy near 59.7275 fps."),
-        NES("nes", "NES", "60.099", "NTSC NES/Famicom in Nestopia and SNES/Super Famicom in Snes9x near 60.099 fps."),
-        PROGRESSIVE("saturn", "Beetle progressive", "59.827", "NTSC 240p in Beetle Saturn, Beetle PSX or Flycast near 59.827 fps. Also fits Beetle PCE Fast and melonDS DS v1.4.0."),
-        GENESIS("genesis", "Genesis / Mega Drive", "59.923", "NTSC Genesis / Mega Drive and Sega CD in Genesis Plus GX near 59.923 fps."),
-        AES("aes", "Neo Geo AES", "59.599", "Geolith’s Neo Geo AES home console and tested CDZ disc output near 59.5995 fps."),
-        MVS("mvs", "Neo Geo MVS", "59.183", "Close fit for Geolith’s Neo Geo arcade output near 59.186 fps. Occasional repeats remained in the scrolling test."),
-        HANDHELD("nds", "Lynx / legacy DS", "59.898", "melonDS DS v1.1.8 and Atari Lynx titles that output near 59.898 fps in Handy’s 60 Hz setting.");
+        MODERN("60", "Modern", "60.000", "Android games, streams and video. 32X and N64."),
+        NTSC("59.94", "NTSC", "59.940", "59.94 video. Saturn and PS1 at 480i, Dreamcast, GameCube, Wii, PS2, PSP, Master System."),
+        GBA("gba", "GBA", "59.727", "Game Boy, Game Boy Color, GBA and Super Game Boy 2."),
+        NES("nes", "NES", "60.099", "NES, Famicom, SNES and Super Famicom."),
+        PROGRESSIVE("saturn", "Beetle progressive", "59.827", "Saturn, PS1 and Dreamcast at 240p. PC Engine. melonDS 1.4."),
+        GENESIS("genesis", "Genesis / Mega Drive", "59.923", "Genesis / Mega Drive and Sega CD."),
+        AES("aes", "Neo Geo AES", "59.599", "Neo Geo home console and CD."),
+        MVS("mvs", "Neo Geo MVS", "59.183", "Neo Geo arcade. Close fit; a few repeated frames."),
+        HANDHELD("nds", "Lynx / legacy DS", "59.898", "Atari Lynx. melonDS 1.1.8.");
 
         final String value, label, hz, use;
 

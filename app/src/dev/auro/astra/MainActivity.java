@@ -45,7 +45,7 @@ public final class MainActivity extends Activity {
 
     private LinearLayout panes;
     private View paneRule;
-    private TextView rate, rateNote, calibrationState, governorState, governorNote, board, battery;
+    private TextView rate, rateNote, calibrationState, governorState, board, battery;
     private TextView frameRate, lateFrames, cpuFloor, gpuFloor;
     private View gameFigures;
     private Switch calibrate, govern;
@@ -78,8 +78,8 @@ public final class MainActivity extends Activity {
         panes.addView(paneRule);
         panes.addView(governorPane());
         page.addView(panes, Ui.fill());
-        page.addView(ui.text("RedMagic Astra Tuner " + version() + ", for the RedMagic Astra (NP05J). Remove the module in Magisk "
-                + "to return the tablet to stock.", 13, Ui.DIM, 400), ui.below(Ui.fill(), 28));
+        page.addView(ui.text("Astra Tuner " + version() + " · Remove the module in Magisk to return to stock. "
+                + "Tested cores and settings are in the README.", 13, Ui.DIM, 400), ui.below(Ui.fill(), 28));
 
         // Wide enough for two panes side by side, or one above the other.
         FrameLayout frame = new FrameLayout(this);
@@ -163,13 +163,13 @@ public final class MainActivity extends Activity {
 
         calibrate = ui.toggle("Calibrate refresh rates");
         pane.addView(ui.toggleRow("Calibrate refresh rates",
-                "Automatically reapplies your preset after a normal reboot or wake. Your selection stays the same across games and cores.", calibrate), ui.below(Ui.fill(), 16));
+                "Reapplies your preset after every reboot and wake.", calibrate), ui.below(Ui.fill(), 16));
         calibrationState = ui.text("", 14, Ui.DIM, 400);
         calibrationState.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         pane.addView(calibrationState, ui.below(Ui.fill(), 6));
         pane.addView(ui.note("Experimental. Measured on one Astra.", Ui.CORAL), ui.below(Ui.fill(), 12));
 
-        TextView group = ui.text("Choose a preset for Android’s 60 Hz mode", 17, Ui.TEXT, 500);
+        TextView group = ui.text("60 Hz preset", 17, Ui.TEXT, 500);
         group.setAccessibilityHeading(true);
         pane.addView(group, ui.below(Ui.fill(), 20));
         for (Preset preset : Preset.values()) {
@@ -187,24 +187,21 @@ public final class MainActivity extends Activity {
         LinearLayout pane = ui.column();
         pane.addView(ui.heading("Governor"));
 
-        governorState = ui.text("", 30, Ui.TEXT, 300);
-        governorState.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
-        pane.addView(governorState, ui.below(Ui.fill(), 14));
-        governorNote = ui.text("", 14, Ui.DIM, 400);
-        pane.addView(governorNote, ui.below(Ui.fill(), 4));
-
         govern = ui.toggle("Enable governor");
         pane.addView(ui.toggleRow("Enable governor",
-                "Adjusts CPU and GPU clocks for Game Space games. Outside games, it keeps a minimum CPU speed while the screen is on.", govern), ui.below(Ui.fill(), 22));
+                "Tunes clocks in Game Space games. CPU minimum elsewhere.", govern), ui.below(Ui.fill(), 16));
+        governorState = ui.text("", 14, Ui.DIM, 400);
+        governorState.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        pane.addView(governorState, ui.below(Ui.fill(), 6));
 
         LinearLayout game = ui.column();
         LinearLayout pacing = ui.row();
         frameRate = figure(pacing, "Frame rate");
-        lateFrames = figure(pacing, "Late frames, last second");
+        lateFrames = figure(pacing, "Late frames / s");
         game.addView(pacing);
         LinearLayout floors = ui.row();
-        cpuFloor = figure(floors, "CPU clocks held at or above");
-        gpuFloor = figure(floors, "GPU clock held at or above");
+        cpuFloor = figure(floors, "CPU minimum");
+        gpuFloor = figure(floors, "GPU minimum");
         game.addView(floors, ui.below(Ui.fill(), 16));
         gameFigures = game;
         pane.addView(game, ui.below(Ui.fill(), 24));
@@ -213,16 +210,6 @@ public final class MainActivity extends Activity {
         board = figure(heat, "Board");
         battery = figure(heat, "Battery");
         pane.addView(heat, ui.below(Ui.fill(), 24));
-
-        TextView group = ui.text("To use it", 17, Ui.TEXT, 500);
-        group.setAccessibilityHeading(true);
-        pane.addView(group, ui.below(Ui.fill(), 28));
-        for (String line : new String[]{
-                "Add each game or emulator to Game Space.",
-                "Set it to Balance there, or to Rise for the heaviest games.",
-                "In Diablo the governor stands aside."}) {
-            pane.addView(ui.text(line, 15, Ui.DIM, 400), ui.below(Ui.fill(), 8));
-        }
         return pane;
     }
 
@@ -247,7 +234,7 @@ public final class MainActivity extends Activity {
         governorAsked = null;
         if (!getSystemService(UserManager.class).isSystemUser()) {
             // Device-protected storage is per user, and the service reads the owner's.
-            storageMessage = "Open the app as the tablet's owner to change calibration.";
+            storageMessage = "Only the tablet’s owner can change calibration.";
             render();
         } else {
             storageMessage = null;
@@ -263,7 +250,7 @@ public final class MainActivity extends Activity {
                 main.post(() -> {
                     if (session != generation) return;
                     desired = choice == null ? Choice.DEFAULT : choice;
-                    storageMessage = choice == null ? "Couldn’t read the saved setting. Choosing again replaces it." : null;
+                    storageMessage = choice == null ? "Couldn’t read the saved setting. Choose again." : null;
                     loaded = true;
                     render();
                 });
@@ -386,9 +373,8 @@ public final class MainActivity extends Activity {
         int mode = Math.round(getDisplay().getMode().getRefreshRate());
         setText(rate, hz > 0 ? String.format(Locale.US, "%.2f", hz) : "–");
         rate.setContentDescription(hz > 0 ? String.format(Locale.US, "Panel refresh rate %.2f hertz", hz) : "Measuring the panel");
-        String note = "The panel’s real rate, measured now. Android calls this mode " + mode + " Hz.";
-        if (mode != 60) note += " The choice below applies when Android selects 60 Hz.";
-        setText(rateNote, note);
+        setText(rateNote, mode == 60 ? "Measured now, in Android’s 60 Hz mode."
+                : "Measured now, in Android’s " + mode + " Hz mode. Presets apply at 60 Hz.");
     }
 
     /** The line under the calibration switch: what is saved, then what the service says about it. */
@@ -403,10 +389,10 @@ public final class MainActivity extends Activity {
         } else if (saving) {
             text = "Saving…";
         } else if (calibration == null) {
-            text = "The calibration service isn’t running. Check that the RedMagic Astra Tuner module is switched on in Magisk, then reboot.";
+            text = "Calibration service isn’t running. Enable the module in Magisk, then reboot.";
             color = Ui.CORAL;
         } else if (!available(desired.preset)) {
-            text = "The saved " + desired.preset.label + " preset is unavailable on this module and firmware. Choose another rate.";
+            text = desired.preset.label + " isn’t available on this firmware. Choose another preset.";
             color = Ui.CORAL;
         } else if (calibration.optBoolean("enabled") != desired.on || !desired.preset.value.equals(calibration.optString("rate"))) {
             // The service has not picked up the saved choice yet.
@@ -415,7 +401,7 @@ public final class MainActivity extends Activity {
             switch (calibration.optString("state")) {
                 case "off": text = "Factory timing."; break;
                 case "active": text = "Calibrated."; color = Ui.TEAL; break;
-                case "waiting": text = "Waiting for the display to settle. After a boot this takes about a minute."; break;
+                case "waiting": text = "Waiting for the display to settle. About a minute after boot."; break;
                 case "applying": text = "Applying calibration…"; break;
                 case "restoring": text = "Restoring factory timing…"; break;
                 case "error":
@@ -434,10 +420,9 @@ public final class MainActivity extends Activity {
         JSONObject s = governor;
         boolean inGame = s != null && on && s.optBoolean("game");
         gameFigures.setVisibility(inGame ? View.VISIBLE : View.GONE);
+        governorState.setTextColor(s == null ? Ui.CORAL : inGame ? Ui.TEAL : Ui.DIM);
         if (s == null) {
-            setText(governorState, "Not running");
-            setText(governorNote, "It starts about 15 seconds after the tablet boots. If this stays, check that the "
-                    + "RedMagic Astra Tuner module is switched on in Magisk.");
+            setText(governorState, "Not running. It starts about 15 seconds after boot; if it doesn’t, enable the module in Magisk.");
             setText(board, "–");
             setText(battery, "–");
             return;
@@ -445,15 +430,12 @@ public final class MainActivity extends Activity {
         setText(board, String.format(Locale.US, "%.1f °C", s.optDouble("xo_c")));
         setText(battery, String.format(Locale.US, "%.1f °C", s.optDouble("batt_c")));
         if (!on) {
-            setText(governorState, "Off");
-            setText(governorNote, "The tablet manages CPU and GPU clocks.");
+            setText(governorState, "Off. The tablet manages its own clocks.");
         } else if (!inGame) {
-            setText(governorState, "On");
-            setText(governorNote, "Game tuning starts when you open a Game Space game in Balance or Rise.");
+            setText(governorState, "Ready. Open a Game Space game set to Balance or Rise. Diablo is left alone.");
         } else {
-            setText(governorState, "Holding " + appName(s.optString("package")));
-            setText(governorNote, s.optInt("heat_level") > 0
-                    ? "Giving up some CPU clock to stay under the tablet’s heat limit." : "Clocks follow what its frames need.");
+            setText(governorState, "Holding " + appName(s.optString("package"))
+                    + (s.optInt("heat_level") > 0 ? ", with less CPU to stay under the heat limit." : "."));
             setText(frameRate, String.format(Locale.US, "%.1f of %.1f fps", s.optDouble("fps"), s.optDouble("target_fps")));
             setText(lateFrames, String.valueOf(s.optInt("long_frames")));
             JSONArray floors = s.optJSONArray("cpu_floors_mhz");
