@@ -16,6 +16,8 @@ One Magisk module with two parts and an app to switch them:
   synchronized to the panel can hitch during a steady pan. Calibration corrects
   all five modes and lets you match the 60 Hz mode to your source.
 
+![The app in landscape: the Display pane with the measured refresh rate, calibration switch and presets beside the Governor pane.](docs/app-landscape.png)
+
 | Super Mario Galaxy, heaviest scene | Smooth seconds | Speed | Power |
 | --- | --- | --- | --- |
 | Balance, stock | 0% | 71% | 3.7 W |
@@ -101,12 +103,14 @@ the preset for the rate your game, core or video actually outputs.
 or video mode until you change it. The choice applies when Android selects
 60 Hz. Use the per-game refresh button in the Game Space overlay if needed.
 
+<img src="docs/app-portrait.png" width="420" alt="The app in portrait, showing all nine 60 Hz presets above the Governor switch.">
+
 | Choice | Rate | When to try it |
 | --- | ---: | --- |
 | Modern | 60.000 Hz | Games, streams and video with verified 60.000 output, including NTSC 32X in PicoDrive and full-speed 60 fps N64 output. |
 | NTSC | 59.940 Hz | 60000/1001 video, tested Flycast VGA 480p or composite 480i, Beetle Saturn/PSX 480i, and GameCube/Wii, PS2 or PSP setups near 59.94. A close fit for NTSC Master System and Game Gear in Gearsystem. |
 | GBA | 59.727 Hz | GBA in mGBA, GB/GBC in Gambatte and Super Game Boy 2 in SameBoy when output is ~59.7275. |
-| NES | 60.099 Hz | NTSC Nestopia or Snes9x near 60.099. Check other cores’ reported output. |
+| NES | 60.099 Hz | NTSC NES and SNES near 60.099. Tested in Nestopia, Mesen, Snes9x and bsnes. |
 | Beetle progressive (development build, 11.0.8MR1) | 59.827 Hz | Beetle Saturn and Beetle PSX in NTSC progressive mode, plus Flycast composite 240p, Beetle PCE Fast and melonDS DS v1.4.0. Use NTSC for tested 480i output near 59.940. |
 | Genesis / Mega Drive (development build, 11.0.8MR1) | 59.923 Hz | Tested NTSC Genesis and Sega CD output in Genesis Plus GX. Use NTSC for the tested Master System setup. |
 | Neo Geo AES (development build, 11.0.8MR1) | 59.599 Hz | Geolith running the AES home system or tested US CDZ disc output. Choose MVS for the arcade system. |

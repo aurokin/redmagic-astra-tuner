@@ -1,0 +1,85 @@
+{
+  "method": "Same fixtures, RetroArch settings and recorder as preset-coverage-20261128.json. The NES pin measurement was reused from that campaign.",
+  "runs": [
+    {
+      "elapsed_s": 125.816692816,
+      "callback_fps": 60.09422589138464,
+      "callbacks": 7561,
+      "surface_presents": 7561,
+      "present_intervals_refreshes": {
+        "1": 7560
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7560,
+      "callback_geometry": {
+        "256x224": 7561
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.09935023587492,
+        60.09934662394324
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-bsnes-matched",
+      "core": "astra_bsnes_probe_libretro_android.so",
+      "declared_hz": 60.098811862348406,
+      "preset": "on nes",
+      "measured_pin_hz": 60.099239,
+      "possible_poll_gaps": 0,
+      "content": "grid.sfc",
+      "sha256": {
+        "grid.sfc": "4dd506612af0cd1f1a8513d0547860262807a08a74b066646263d5b6ac4afc17",
+        "astra_bsnes_original_libretro_android.so": "cc006c6743264717b3458ca77de76c9bc373c8f367c0f2298ef7766429abc7ea",
+        "astra_bsnes_probe_libretro_android.so": "7a4844a7a24ccb2250332ca07e46a34d09a74f80685318f5cfda684fcc3e5687"
+      },
+      "core_note": "bsnes as installed on the tablet by the RetroArch downloader. The macOS nightly bsnes v115 declares 60.098811862 fps."
+    },
+    {
+      "elapsed_s": 125.869959952,
+      "callback_fps": 60.09531034695457,
+      "callbacks": 7564,
+      "surface_presents": 7565,
+      "present_intervals_refreshes": {
+        "1": 7564
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7563,
+      "callback_geometry": {
+        "256x240": 7564
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.099332176220855,
+        60.09935023587492
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-mesen-matched",
+      "core": "astra_mesen_probe_libretro_android.so",
+      "declared_hz": 60.098813897440515,
+      "preset": "on nes",
+      "measured_pin_hz": 60.099239,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.nes",
+      "sha256": {
+        "astra-grid.nes": "7a1ab51c6268fc5d8b3e009b96382df9334c7988cf7a095a78b6f97f964c60fa",
+        "astra_mesen_original_libretro_android.so": "07eb9f3cefa264ce8f4d1b9f0abc3ae4bf3ee2adcfafa64f05ceff42b4b985cc",
+        "astra_mesen_probe_libretro_android.so": "8b6e578ac87a0732d27eea9863395c71aa364efa0eb2dbc7ec5795ee79aaf83f"
+      },
+      "core_note": "Mesen from the libretro Android arm64 nightly of 2026-11-28. Declared fps is the NTSC figure; the Android log printed 60.10. Options: mesen_region NTSC, mesen_ntsc_filter Disabled."
+    }
+  ]
+}
