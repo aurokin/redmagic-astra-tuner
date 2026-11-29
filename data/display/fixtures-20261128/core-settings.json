@@ -1,0 +1,259 @@
+[
+  {
+    "fixture": "gba/astra-grid.gba",
+    "core": "mGBA 0.11-212, 7a12d6d",
+    "android_core_sha256": "b5a6ed40ede735ea7f1d56916f4ceed8c2aabe4d481fe3383ae2b5e5485b6545",
+    "declared_fps": 59.727500915527344,
+    "core_options": {
+      "mgba_use_bios": "OFF",
+      "mgba_skip_bios": "ON"
+    }
+  },
+  {
+    "fixture": "simple/astra-grid.nes",
+    "core": "Nestopia 2.0.0, 349bc90",
+    "android_core_sha256": "1b6cded793e64555b8d6304651fa5fb07165d4f883a9e47e1778d97b31aed0d7",
+    "declared_fps": 60.098813897440515,
+    "core_options": {
+      "nestopia_blargg_ntsc_filter": "disabled",
+      "nestopia_force_system": "ntsc",
+      "nestopia_favored_system": "ntsc",
+      "nestopia_palette": "rgb"
+    }
+  },
+  {
+    "fixture": "simple/grid.sfc",
+    "core": "Snes9x 1.63, 204ea1c",
+    "android_core_sha256": "f8ca36f01afc423793fd12dfd075b8f70f2769354b850d48936b9fe25e790b71",
+    "declared_fps": 60.098811862348406,
+    "core_options": {
+      "snes9x_region": "ntsc",
+      "snes9x_reduce_sprite_flicker": "disabled"
+    }
+  },
+  {
+    "fixture": "simple/grid.gb",
+    "core": "Gambatte v0.5.0-netlink, b14881d",
+    "android_core_sha256": "f01dcc83072781f0b00f87c343aecb599aa723dc3360fceddf5c92124b25d4ab",
+    "declared_fps": 59.72750056960583,
+    "core_options": {
+      "gambatte_gb_hwmode": "Auto",
+      "gambatte_gb_colorization": "disabled",
+      "gambatte_mix_frames": "disabled",
+      "gambatte_gb_bootloader": "disabled",
+      "gambatte_gbc_color_correction": "disabled"
+    }
+  },
+  {
+    "fixture": "simple/grid.gbc",
+    "core": "Gambatte v0.5.0-netlink, b14881d",
+    "android_core_sha256": "f01dcc83072781f0b00f87c343aecb599aa723dc3360fceddf5c92124b25d4ab",
+    "declared_fps": 59.72750056960583,
+    "core_options": {
+      "gambatte_gb_hwmode": "Auto",
+      "gambatte_gb_colorization": "disabled",
+      "gambatte_mix_frames": "disabled",
+      "gambatte_gb_bootloader": "disabled",
+      "gambatte_gbc_color_correction": "disabled"
+    }
+  },
+  {
+    "fixture": "wonderswan/astra-grid.ws",
+    "core": "Beetle WonderSwan, 4b01295",
+    "android_core_sha256": "ffa49f8984a9afc72af507cab13a50a34fd1c22f035e2f35b4120747a69a29b7",
+    "declared_fps": 75.47169811320755,
+    "core_options": {
+      "wswan_mono_palette": "default",
+      "wswan_60hz_mode": "disabled"
+    }
+  },
+  {
+    "fixture": "wonderswan/astra-grid.wsc",
+    "core": "Beetle WonderSwan, 4b01295",
+    "android_core_sha256": "ffa49f8984a9afc72af507cab13a50a34fd1c22f035e2f35b4120747a69a29b7",
+    "declared_fps": 75.47169811320755,
+    "core_options": {
+      "wswan_mono_palette": "default",
+      "wswan_60hz_mode": "disabled"
+    }
+  },
+  {
+    "fixture": "wonderswan/astra-grid.ws",
+    "core": "Beetle WonderSwan, 4b01295",
+    "android_core_sha256": "ffa49f8984a9afc72af507cab13a50a34fd1c22f035e2f35b4120747a69a29b7",
+    "declared_fps": 60.37735849056604,
+    "core_options": {
+      "wswan_mono_palette": "default",
+      "wswan_60hz_mode": "enabled"
+    }
+  },
+  {
+    "fixture": "wonderswan/astra-grid.wsc",
+    "core": "Beetle WonderSwan, 4b01295",
+    "android_core_sha256": "ffa49f8984a9afc72af507cab13a50a34fd1c22f035e2f35b4120747a69a29b7",
+    "declared_fps": 60.37735849056604,
+    "core_options": {
+      "wswan_mono_palette": "default",
+      "wswan_60hz_mode": "enabled"
+    }
+  },
+  {
+    "fixture": "simple/astra-grid.vb",
+    "core": "Beetle VB v1.31.0, d5ae54c",
+    "android_core_sha256": "04b8d803bc92c43d8833a397a5c6581a2f8cd92db2d4520f3ee7853994bc961d",
+    "declared_fps": 50.27,
+    "core_options": {
+      "vb_3dmode": "anaglyph",
+      "vb_color_mode": "black & white",
+      "vb_anaglyph_preset": "disabled"
+    }
+  },
+  {
+    "fixture": "simple/aes/aes-grid.neo",
+    "core": "Geolith 0.5.0",
+    "android_core_sha256": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+    "declared_fps": 59.599484,
+    "core_options": {
+      "geolith_system_type": "aes",
+      "geolith_region": "us"
+    }
+  },
+  {
+    "fixture": "simple/mvs/mvs-grid.neo",
+    "core": "Geolith 0.5.0",
+    "android_core_sha256": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+    "declared_fps": 59.185606,
+    "core_options": {
+      "geolith_system_type": "mvs",
+      "geolith_region": "us"
+    }
+  },
+  {
+    "fixture": "n64/astra-grid.z64",
+    "core": "Mupen64Plus-Next 3.0, 8623e49",
+    "android_core_sha256": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+    "declared_fps": 60.0,
+    "core_options": {
+      "mupen64plus-rdp-plugin": "angrylion",
+      "mupen64plus-rsp-plugin": "cxd4",
+      "mupen64plus-cpucore": "cached_interpreter",
+      "mupen64plus-angrylion-vioverlay": "Unfiltered",
+      "mupen64plus-angrylion-multithread": "1"
+    }
+  },
+  {
+    "fixture": "n64/astra-audio-grid.z64",
+    "core": "Mupen64Plus-Next 3.0, 8623e49",
+    "android_core_sha256": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+    "declared_fps": 60.0,
+    "core_options": {
+      "mupen64plus-rdp-plugin": "angrylion",
+      "mupen64plus-rsp-plugin": "cxd4",
+      "mupen64plus-cpucore": "cached_interpreter",
+      "mupen64plus-angrylion-vioverlay": "Unfiltered",
+      "mupen64plus-angrylion-multithread": "1"
+    }
+  },
+  {
+    "fixture": "psp/astra-grid.elf",
+    "core": "PPSSPP, 695f1520",
+    "android_core_sha256": "93f9a4112f98b00391985844079d287262ecec717a35131a33deb0d704c879a9",
+    "declared_fps": 59.940059940059946,
+    "core_options": {
+      "ppsspp_backend": "none",
+      "ppsspp_software_rendering": "enabled",
+      "ppsspp_cpu_core": "Interpreter",
+      "ppsspp_frameskip": "disabled"
+    }
+  },
+  {
+    "fixture": "simple/astra-scroll.gg",
+    "core": "Gearsystem 3.9.26-15, bcf7408",
+    "android_core_sha256": "559b9328491629219480dd3c34ee7e55338a8d306b10507e64a3fdfc66d33a36",
+    "declared_fps": 59.92274340431231,
+    "core_options": {
+      "gearsystem_system": "Auto",
+      "gearsystem_region": "Auto",
+      "gearsystem_bios_gg": "Disabled"
+    }
+  },
+  {
+    "fixture": "simple/astra-lynx-60.o",
+    "core": "Handy 0.97, bc55d46",
+    "android_core_sha256": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+    "declared_fps": 60,
+    "core_options": {
+      "handy_refresh_rate": "60",
+      "handy_frameskip": "disabled",
+      "handy_lcd_ghosting": "disabled",
+      "handy_overclock": "1"
+    }
+  },
+  {
+    "fixture": "simple/astra-lynx-75.o",
+    "core": "Handy 0.97, bc55d46",
+    "android_core_sha256": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+    "declared_fps": 75,
+    "core_options": {
+      "handy_refresh_rate": "75",
+      "handy_frameskip": "disabled",
+      "handy_lcd_ghosting": "disabled",
+      "handy_overclock": "1"
+    }
+  },
+  {
+    "fixture": "simple/astra-lynx-75.o",
+    "core": "Handy 0.97, bc55d46",
+    "android_core_sha256": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+    "declared_fps": 60,
+    "core_options": {
+      "handy_refresh_rate": "60",
+      "handy_frameskip": "disabled",
+      "handy_lcd_ghosting": "disabled",
+      "handy_overclock": "1"
+    }
+  },
+  {
+    "fixture": "pcecd/positive/astra-disc.cue",
+    "core": "Beetle PCE Fast v1.31.0.0, 2e08e70",
+    "android_core_sha256": "1e6c2bd185203b652eca55f4b34178ab97f43213532d810efaae2155f37be52b",
+    "declared_fps": 59.82,
+    "core_options": {
+      "pce_fast_cdbios": "System Card 3"
+    }
+  },
+  {
+    "fixture": "simple/astra-pal.nes",
+    "core": "Nestopia 2.0.0, 349bc90",
+    "android_core_sha256": "1b6cded793e64555b8d6304651fa5fb07165d4f883a9e47e1778d97b31aed0d7",
+    "declared_fps": 50.006978908188586,
+    "core_options": {
+      "nestopia_blargg_ntsc_filter": "disabled",
+      "nestopia_force_system": "pal",
+      "nestopia_favored_system": "pal",
+      "nestopia_palette": "rgb"
+    }
+  },
+  {
+    "fixture": "simple/grid.gb",
+    "core": "SameBoy 1.0.5, 90e2899",
+    "android_core_sha256": "a0c2b1dfe2b077d235f5d0d633e5e12951f930740f868594637fd604f299d88a",
+    "declared_fps": 59.72750056960583,
+    "core_options": {
+      "sameboy_model": "Super Game Boy 2",
+      "sameboy_border": "always",
+      "sameboy_mono_palette": "greyscale"
+    }
+  },
+  {
+    "fixture": "simple/grid.gb",
+    "core": "SameBoy 1.0.5, 90e2899",
+    "android_core_sha256": "a0c2b1dfe2b077d235f5d0d633e5e12951f930740f868594637fd604f299d88a",
+    "declared_fps": 61.16789131920711,
+    "core_options": {
+      "sameboy_model": "Super Game Boy",
+      "sameboy_border": "always",
+      "sameboy_mono_palette": "greyscale"
+    }
+  }
+]

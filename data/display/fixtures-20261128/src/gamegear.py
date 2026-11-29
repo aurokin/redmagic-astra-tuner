@@ -1,0 +1,59 @@
+from pathlib import Path
+
+rom = bytearray(32768)
+code = bytearray()
+
+
+def emit(*bs):
+    code.extend(bs)
+
+
+def load(n):
+    emit(0x3E, n)
+
+
+def out(n):
+    emit(0xD3, n)
+
+
+def byte(n, port):
+    load(n)
+    out(port)
+
+
+def ctrl(a, b):
+    byte(a, 0xBF)
+    byte(b, 0xBF)
+
+
+emit(0xF3, 0x31, 0xF0, 0xDF)
+for r, v in enumerate([4, 0, 0x0E, 0xFF, 0xFF, 0x7E, 0, 0, 0, 0, 0xFF]):
+    ctrl(v, 0x80 + r)
+ctrl(0, 0x40)
+for i in range(8):
+    for plane in [0xF0, 0, 0, 0]:
+        byte(plane, 0xBE)
+ctrl(0x00, 0x78)
+emit(0x01, 0x00, 0x07)
+erase = len(code)
+emit(0xAF)
+out(0xBE)
+emit(0x0B, 0x78, 0xB1, 0x20, (erase - len(code) - 5) & 255)
+ctrl(0, 0x7F)
+byte(0xD0, 0xBE)
+ctrl(0, 0xC0)
+for n in [0, 0, 0xFF, 0x0F]:
+    byte(n, 0xBE)
+ctrl(0x40, 0x81)
+emit(0x0E, 0)
+wait = len(code)
+emit(0xDB, 0xBF, 0xE6, 0x80, 0x28, (wait - len(code) - 6) & 255)
+emit(0x0C, 0x79)
+out(0xBF)
+byte(0x88, 0xBF)
+emit(0xC3, wait & 255, wait >> 8)
+rom[: len(code)] = code
+rom[0x7FF0:0x7FF8] = b"TMR SEGA"
+rom[0x7FFA:0x7FFC] = (sum(rom[:0x7FF0]) & 65535).to_bytes(2, "little")
+rom[0x7FFF] = 0x6C
+Path("astra-scroll.gg").write_bytes(rom)

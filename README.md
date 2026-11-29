@@ -12,11 +12,9 @@ One Magisk module with two parts and an app to switch them:
   lowest CPU and GPU clocks that keep it on time: Diablo's smoothness at a
   fraction of its power and heat.
 - **Display calibration** (experimental, off until you switch it on). The
-  panel's "60 Hz" is really 60.27 Hz, and its other modes are fast by the same
-  share, so 60 fps video and every emulator repeat or drop a frame every few
-  seconds. Calibration corrects all five modes, and lets you match the 60 Hz
-  mode to what you are playing: 60.000, 59.94 (NTSC consoles), 59.73 (Game
-  Boy) or 60.10 (NES).
+  panel's "60 Hz" measured 60.2722 Hz. Fixed-rate content that isn't already
+  synchronized to the panel can hitch during a steady pan. Calibration corrects
+  all five modes and lets you match the 60 Hz mode to your source.
 
 | Super Mario Galaxy, heaviest scene | Smooth seconds | Speed | Power |
 | --- | --- | --- | --- |
@@ -26,7 +24,7 @@ One Magisk module with two parts and an app to switch them:
 
 | Refresh mode | Stock panel | Calibrated |
 | --- | ---: | ---: |
-| 60 Hz | 60.272 Hz | 60.000 Hz (or 59.940, 59.727, 60.099) |
+| 60 Hz | 60.272 Hz | 60.000, 59.940, 59.727 or 60.099 Hz. The development build adds 59.827, 59.923, 59.599, 59.183 and 59.898 Hz on 11.0.8MR1. |
 | 90 Hz | 90.408 Hz | 90.000 Hz |
 | 120 Hz | 120.544 Hz | 120.000 Hz |
 | 144 Hz | 144.653 Hz | 143.997 Hz |
@@ -43,6 +41,16 @@ You need:
 The module refuses to install on any other device. On another RedMagicOS
 build the governor runs, unmeasured, and display calibration stays at factory
 timing: its values were measured at the panel on those two builds only.
+
+Root can affect app compatibility. Stock users can try
+[RetroArch rate matching](#retroarch-on-a-stock-astra) without installing the module.
+
+**RedMagic 10 Pro and Astra 2 are unvalidated.** A governor port may be
+feasible. Display calibration depends on the panel, driver and firmware build.
+A contributor with a 10 Pro can start by sharing the exact model and firmware,
+stock timing measurements, and a repeatable game scene with baseline frame
+times and performance mode. Keep the NP05J install gate and Astra timing words
+specific to the Astra while evaluating a port.
 
 ## Install
 
@@ -87,37 +95,77 @@ and has its switch, which is remembered across reboots.
 
 Open the app's **Display** pane. The large number is the panel's real refresh rate,
 measured as you look at it. Switch on **Calibrate refresh rates** and choose
-what the 60 Hz mode should match:
+the preset for the rate your game, core or video actually outputs.
+**You choose manually.** Your selection carries over to the next game, core
+or video mode until you change it. The choice applies when Android selects
+60 Hz. Use the per-game refresh button in the Game Space overlay if needed.
 
-| Choice | Rate | For |
+| Choice | Rate | When to try it |
 | --- | ---: | --- |
-| Modern | 60.000 Hz | Android games, Switch, 60 fps video, game streaming |
-| NTSC | 59.940 Hz | GameCube, Wii, PlayStation 2, PSP, Dreamcast, TV video |
-| GBA | 59.727 Hz | Game Boy, Game Boy Color, Game Boy Advance |
-| NES | 60.099 Hz | NES and Super NES |
+| Modern | 60.000 Hz | Games, streams and video with verified 60.000 output, including NTSC 32X in PicoDrive and full-speed 60 fps N64 output. |
+| NTSC | 59.940 Hz | 60000/1001 video, tested Flycast VGA 480p or composite 480i, Beetle Saturn/PSX 480i, and GameCube/Wii, PS2 or PSP setups near 59.94. A close fit for NTSC Master System and Game Gear in Gearsystem. |
+| GBA | 59.727 Hz | GBA in mGBA, GB/GBC in Gambatte and Super Game Boy 2 in SameBoy when output is ~59.7275. |
+| NES | 60.099 Hz | NTSC Nestopia or Snes9x near 60.099. Check other cores’ reported output. |
+| Beetle progressive (development build, 11.0.8MR1) | 59.827 Hz | Beetle Saturn and Beetle PSX in NTSC progressive mode, plus Flycast composite 240p, Beetle PCE Fast and melonDS DS v1.4.0. Use NTSC for tested 480i output near 59.940. |
+| Genesis / Mega Drive (development build, 11.0.8MR1) | 59.923 Hz | Tested NTSC Genesis and Sega CD output in Genesis Plus GX. Use NTSC for the tested Master System setup. |
+| Neo Geo AES (development build, 11.0.8MR1) | 59.599 Hz | Geolith running the AES home system or tested US CDZ disc output. Choose MVS for the arcade system. |
+| Neo Geo MVS (development build, 11.0.8MR1) | 59.183 Hz | Approximate match for Geolith’s MVS arcade output. It keeps arcade speed closer to native. GBA with frontend rate matching gave smoother spacing at about 0.91% faster. |
+| Lynx / legacy DS (development build, 11.0.8MR1) | 59.898 Hz | Handy set to 60 when the program delivers ~59.898, including the tested *Plasma 3.1*. Also melonDS DS v1.1.8. For v1.4.0 use Beetle progressive. |
 
-The 90, 120, 144 and 165 Hz modes are corrected with any of them.
+The public 0.4.2 release has the first four choices. Development build
+0.5.0-dev.4 adds the other five on NP05J firmware 11.0.8MR1. On 11.0.7, or
+with an earlier panel service, the app offers the choices the service supports.
 
-- **It is reapplied after every boot and every wake**, a few seconds after the
-  screen comes on (about a minute after a boot). You may see one brief
-  flicker as it takes effect.
-- **The choice applies when Android selects 60 Hz.** If the system's refresh
-  setting holds a game at 120 Hz, pick 60 Hz for that game in Game Space's
-  overlay.
+The timing guide identifies the core, version, region and video mode for each test. It also lists systems that need a different panel rate or more device captures. [Console timing guide](docs/console-timing.md)
+
+**Leave calibration enabled to reapply your choice automatically.** On two
+normal boots it took about 67 seconds from the reboot request to **Calibrated**.
+It also reapplies after a normal wake. You may see a brief flicker. After a
+watchdog or kernel-panic boot with calibration enabled, the service holds
+factory timing until you opt back in. You can switch calibration off and on
+again. The guard was tested by setting the boot reason without provoking a panic.
+
+**At 165 Hz** the panel gets its own correction, from 166.0558 to about
+164.999 Hz. Neither rate gives ~60 fps content a whole number of refreshes
+per frame. The 165 Hz SuperTuxKart results measure the governor keeping a
+high-rate game on time. For ~60 fps emulation, select 60 Hz and match the core.
+The 90, 120 and 144 Hz corrections also apply with any choice.
+
 - **To go back**, switch it off with the screen on and wait for **Factory
   timing**. A reboot with it off also does it; nothing is stored in the panel.
-- **Why it is experimental.** It is five days old and has run on one tablet.
+- **Why it is experimental.** It has been measured on one tablet.
   During development that tablet restarted while waking twice. The cause was
   found (a calibration packet reaching the panel as it powered down) and
   fixed in 0.4: some 2,170 calibration runs cut short on purpose by switching
   the screen off, 88 of them with a packet inside a millisecond of the
   panel's power-down, gave no restart, where the 18th had before. What that
-  cannot show is other tablets, or months of ordinary use. If the tablet does
-  restart by itself with calibration on, calibration stays off afterwards and
-  the app says so, until you switch it off and on again (0.4.1). If that
-  happens to you, please report it;
+  cannot show is other tablets, or months of ordinary use. If the tablet
+  restarts by itself, please report it.
   [docs/display.md](docs/display.md#restarts-on-waking-found-and-fixed) has
   the whole story.
+
+### RetroArch on a stock Astra
+
+1. Select 60 Hz for RetroArch and check the active mode in Game Space. In
+   **Settings → Video → Output**, let **Estimated Screen Refresh Rate**
+   settle and use that estimate for **Vertical Refresh Rate**.
+2. In **Video → Synchronization**, enable VSync and set **VSync Swap Interval**
+   to **1**. Leave **Sync to Exact Content Framerate** off for this fixed
+   display setup. That option targets variable-refresh displays.
+3. In **Audio → Synchronization**, enable audio sync. The measured setup also
+   used dynamic audio rate control. **Maximum Timing Skew**
+   controls how far RetroArch may adjust the core's speed. For example, a
+   fractional limit of 0.01 (1%) allows the ~0.554% difference between
+   59.940 and 60.2722. Check a steady pan and listen for audio breakup.
+
+If the chain locks one-to-one, the core in that example runs about 0.554%
+faster and audio pitch may change. The panel keeps its factory timing.
+On the test Astra at factory timing, Beetle Saturn's progressive scrolling
+test ran at 59.825 fps with matching off and showed 56 extra-refresh holds in
+125 seconds. With matching on it ran at 60.269 fps and showed none in 126
+seconds. The governor and render settings were held fixed. Android treats an
+app's frame-rate request as a preference among available modes. [Libretro VSync guide](https://docs.libretro.com/guides/optimal-vsync/#maximum-timing-skew-speed-and-pitch-against-smoothness)
+· [Android frame-rate API](https://developer.android.com/media/optimize/performance/frame-rate)
 
 ## What to expect
 
@@ -147,8 +195,9 @@ of the power.
   maximum settings at 165 Hz) still hits the tablet's heat limit; the governor
   cannot make the tablet cooler. Cap the game's frame rate or lower its
   settings.
-- **Without calibration, a 59.94 fps emulator repeats one frame about every
-  three seconds** in any mode: that is the 60.27 Hz panel, not the governor.
+- **Super Mario Galaxy at full emulator speed** showed 22 repeated frames in
+  67 seconds on the factory 60 Hz mode and 2–4 in roughly two minutes on
+  NTSC across three governed runs. See the [frame-duration histogram](docs/display.md#what-that-means-for-content).
 - **The system's Auto refresh setting can pull a 165 Hz game down to 120 Hz**
   on 11.0.7, when the Refresh Rate quick-settings tile refreshes. That is the
   vendor's software; see

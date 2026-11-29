@@ -1,0 +1,1655 @@
+{
+  "model": "NP05J",
+  "build": "REDMAGICOS11.0.8MR1_NP05J_GB",
+  "frontend": "RetroArch 1.22.2 (69a4f0e), Vulkan, OpenSL ES",
+  "saturn_android_core_sha256": "736e454fe5ab26e33996093de5702dd0234fd38789ba2eecb496bcff6763141a",
+  "timing_pin_columns": [
+    "rising_hz",
+    "falling_hz",
+    "missed_rising",
+    "missed_falling"
+  ],
+  "timing_pin_windows": {
+    "factory": [
+      [
+        60.27215,
+        60.27221,
+        0,
+        0
+      ],
+      [
+        60.272026,
+        60.272428,
+        0,
+        0
+      ]
+    ],
+    "ntsc": [
+      [
+        59.940301,
+        59.940048,
+        0,
+        0
+      ],
+      [
+        59.940433,
+        59.940183,
+        0,
+        0
+      ]
+    ],
+    "gba": [
+      [
+        59.727062,
+        59.72709,
+        0,
+        0
+      ],
+      [
+        59.726859,
+        59.727053,
+        0,
+        0
+      ]
+    ],
+    "candidate": [
+      [
+        59.828069,
+        59.82749,
+        0,
+        0
+      ],
+      [
+        59.827541,
+        59.827517,
+        0,
+        0
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "run": "candidate-240-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 304.844,
+      "core_fps": 59.82542,
+      "callbacks": 18238,
+      "presents": 18239,
+      "holds_by_refresh_count": {
+        "1": 18238
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 18238
+      },
+      "adjacent_changed_grid_samples": 18237,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 277",
+      "end_battery": "temperature: 280",
+      "core_runs_per_s": 59.82542,
+      "presents_per_s": 59.82758,
+      "surfaceflinger_hz": [
+        59.827594820007185,
+        59.82756260595461
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "candidate-240-free-repeat",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 125.518,
+      "core_fps": 59.82458,
+      "callbacks": 7509,
+      "presents": 7510,
+      "holds_by_refresh_count": {
+        "1": 7509
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7509
+      },
+      "adjacent_changed_grid_samples": 7508,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 267",
+      "end_battery": "temperature: 270",
+      "core_runs_per_s": 59.82458,
+      "presents_per_s": 59.82757,
+      "surfaceflinger_hz": [
+        60.0000024000001,
+        59.82756260595461
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "candidate-240-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 126.533,
+      "core_fps": 59.82558,
+      "callbacks": 7570,
+      "presents": 7570,
+      "holds_by_refresh_count": {
+        "1": 7569
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7570
+      },
+      "adjacent_changed_grid_samples": 7569,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 265",
+      "end_battery": "temperature: 263",
+      "core_runs_per_s": 59.82558,
+      "presents_per_s": 59.82756,
+      "surfaceflinger_hz": [
+        59.82756976462996,
+        59.82755902661758
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "candidate-480-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 305.513,
+      "core_fps": 59.93911,
+      "callbacks": 18312,
+      "presents": 18278,
+      "holds_by_refresh_count": {
+        "1": 18277
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 18312
+      },
+      "adjacent_changed_grid_samples": 18311,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 280",
+      "end_battery": "temperature: 265",
+      "core_runs_per_s": 59.93911,
+      "presents_per_s": 59.82757,
+      "surfaceflinger_hz": [
+        59.82758050264621,
+        59.82755902661758
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "candidate-480-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 124.405,
+      "core_fps": 59.82489,
+      "callbacks": 7443,
+      "presents": 7443,
+      "holds_by_refresh_count": {
+        "1": 7442
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7443
+      },
+      "adjacent_changed_grid_samples": 7442,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 263",
+      "end_battery": "temperature: 265",
+      "core_runs_per_s": 59.82489,
+      "presents_per_s": 59.82756,
+      "surfaceflinger_hz": [
+        59.82756976462996,
+        59.82755544728098
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "factory-240-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 125.328,
+      "core_fps": 59.82464,
+      "callbacks": 7498,
+      "presents": 7497,
+      "holds_by_refresh_count": {
+        "1": 7440,
+        "2": 56
+      },
+      "extra_refreshes": 56,
+      "geometry": {
+        "330x224": 7498
+      },
+      "adjacent_changed_grid_samples": 7497,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 259",
+      "end_battery": "temperature: 264",
+      "core_runs_per_s": 59.82464,
+      "presents_per_s": 59.82518,
+      "surfaceflinger_hz": [
+        60.272112919080286,
+        60.272109286352915
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "factory-240-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 125.54,
+      "core_fps": 60.26942,
+      "callbacks": 7566,
+      "presents": 7566,
+      "holds_by_refresh_count": {
+        "1": 7565
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7566
+      },
+      "adjacent_changed_grid_samples": 7565,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 269",
+      "end_battery": "temperature: 272",
+      "core_runs_per_s": 60.26942,
+      "presents_per_s": 60.27211,
+      "surfaceflinger_hz": [
+        60.27209838817341,
+        60.272109286352915
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "factory-480-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 123.919,
+      "core_fps": 59.93979,
+      "callbacks": 7428,
+      "presents": 7428,
+      "holds_by_refresh_count": {
+        "1": 7386,
+        "2": 41
+      },
+      "extra_refreshes": 41,
+      "geometry": {
+        "330x448": 7428
+      },
+      "adjacent_changed_grid_samples": 7427,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 266",
+      "end_battery": "temperature: 269",
+      "core_runs_per_s": 59.93979,
+      "presents_per_s": 59.94121,
+      "surfaceflinger_hz": [
+        60.272109286352915,
+        60.272120184536355
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "factory-480-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 125.55,
+      "core_fps": 60.26945,
+      "callbacks": 7566,
+      "presents": 7567,
+      "holds_by_refresh_count": {
+        "1": 7566
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7566
+      },
+      "adjacent_changed_grid_samples": 7565,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 272",
+      "end_battery": "temperature: 273",
+      "core_runs_per_s": 60.26945,
+      "presents_per_s": 60.27211,
+      "surfaceflinger_hz": [
+        60.272116551808104,
+        60.272112919080286
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "gba-240-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 128.484,
+      "core_fps": 59.8258,
+      "callbacks": 7686,
+      "presents": 7674,
+      "holds_by_refresh_count": {
+        "1": 7673
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7686
+      },
+      "adjacent_changed_grid_samples": 7685,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 266",
+      "end_battery": "temperature: 269",
+      "core_runs_per_s": 59.8258,
+      "presents_per_s": 59.72712,
+      "surfaceflinger_hz": [
+        59.72711279435388,
+        59.72711636168209
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "gba-240-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 126.565,
+      "core_fps": 59.72444,
+      "callbacks": 7559,
+      "presents": 7560,
+      "holds_by_refresh_count": {
+        "1": 7559
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7559
+      },
+      "adjacent_changed_grid_samples": 7558,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 273",
+      "end_battery": "temperature: 274",
+      "core_runs_per_s": 59.72444,
+      "presents_per_s": 59.72713,
+      "surfaceflinger_hz": [
+        59.72712706366929,
+        59.72711992901073
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "gba-480-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 126.073,
+      "core_fps": 59.93765,
+      "callbacks": 7557,
+      "presents": 7530,
+      "holds_by_refresh_count": {
+        "1": 7529
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7557
+      },
+      "adjacent_changed_grid_samples": 7556,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 269",
+      "end_battery": "temperature: 271",
+      "core_runs_per_s": 59.93765,
+      "presents_per_s": 59.72712,
+      "surfaceflinger_hz": [
+        59.72712706366929,
+        59.72712706366929
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "gba-480-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 124.553,
+      "core_fps": 59.72702,
+      "callbacks": 7439,
+      "presents": 7440,
+      "holds_by_refresh_count": {
+        "1": 7439
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7439
+      },
+      "adjacent_changed_grid_samples": 7438,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 274",
+      "end_battery": "temperature: 277",
+      "core_runs_per_s": 59.72702,
+      "presents_per_s": 59.72714,
+      "surfaceflinger_hz": [
+        59.72712706366929,
+        59.72714490032316
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "ntsc-240-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 126.377,
+      "core_fps": 59.8234,
+      "callbacks": 7560,
+      "presents": 7560,
+      "holds_by_refresh_count": {
+        "1": 7544,
+        "2": 15
+      },
+      "extra_refreshes": 15,
+      "geometry": {
+        "330x224": 7560
+      },
+      "adjacent_changed_grid_samples": 7559,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 270",
+      "end_battery": "temperature: 267",
+      "core_runs_per_s": 59.8234,
+      "presents_per_s": 59.82139,
+      "surfaceflinger_hz": [
+        59.940100658609836,
+        59.94009706579438
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "ntsc-240-free-repeat",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 126.589,
+      "core_fps": 59.82553,
+      "callbacks": 7573,
+      "presents": 7574,
+      "holds_by_refresh_count": {
+        "1": 7559,
+        "2": 14
+      },
+      "extra_refreshes": 14,
+      "geometry": {
+        "330x224": 7573
+      },
+      "adjacent_changed_grid_samples": 7572,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 265",
+      "end_battery": "temperature: 267",
+      "core_runs_per_s": 59.82553,
+      "presents_per_s": 59.82949,
+      "surfaceflinger_hz": [
+        59.940100658609836,
+        59.94009706579438
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "ntsc-240-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 127.302,
+      "core_fps": 59.93759,
+      "callbacks": 7631,
+      "presents": 7630,
+      "holds_by_refresh_count": {
+        "1": 7629
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x224": 7631
+      },
+      "adjacent_changed_grid_samples": 7630,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 263",
+      "end_battery": "temperature: 263",
+      "core_runs_per_s": 59.93759,
+      "presents_per_s": 59.94009,
+      "surfaceflinger_hz": [
+        59.94008988016478,
+        59.940107844242036
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "ntsc-480-free",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 125.809,
+      "core_fps": 59.93806,
+      "callbacks": 7541,
+      "presents": 7541,
+      "holds_by_refresh_count": {
+        "1": 7540
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7541
+      },
+      "adjacent_changed_grid_samples": 7540,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 267",
+      "end_battery": "temperature: 263",
+      "core_runs_per_s": 59.93806,
+      "presents_per_s": 59.94009,
+      "surfaceflinger_hz": [
+        59.940111437058775,
+        59.94008628735062
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "ntsc-480-matched",
+      "core": "Beetle Saturn",
+      "declared_fps": 59.82650314089141,
+      "seconds": 124.722,
+      "core_fps": 59.93723,
+      "callbacks": 7476,
+      "presents": 7476,
+      "holds_by_refresh_count": {
+        "1": 7475
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "330x448": 7476
+      },
+      "adjacent_changed_grid_samples": 7475,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 263",
+      "end_battery": "temperature: 266",
+      "core_runs_per_s": 59.93723,
+      "presents_per_s": 59.94009,
+      "surfaceflinger_hz": [
+        59.94008988016478,
+        59.94008628735062
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "sega-genesis-factory",
+      "core": "Genesis Plus GX",
+      "declared_fps": 59.922743404312,
+      "seconds": 127.27,
+      "core_fps": 59.92272,
+      "callbacks": 7627,
+      "presents": 7626,
+      "holds_by_refresh_count": {
+        "1": 7580,
+        "2": 45
+      },
+      "extra_refreshes": 45,
+      "geometry": {
+        "320x224": 7627
+      },
+      "adjacent_changed_grid_samples": 7626,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 280",
+      "end_battery": "temperature: 280",
+      "core_runs_per_s": 59.92272,
+      "presents_per_s": 59.9185,
+      "surfaceflinger_hz": [
+        60.27212381726505,
+        60.272116551808104
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "sega-genesis-ntsc",
+      "core": "Genesis Plus GX",
+      "declared_fps": 59.922743404312,
+      "seconds": 305.657,
+      "core_fps": 59.92249,
+      "callbacks": 18315,
+      "presents": 18316,
+      "holds_by_refresh_count": {
+        "1": 18310,
+        "2": 5
+      },
+      "extra_refreshes": 5,
+      "geometry": {
+        "320x224": 18315
+      },
+      "adjacent_changed_grid_samples": 18314,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 280",
+      "end_battery": "temperature: 281",
+      "core_runs_per_s": 59.92249,
+      "presents_per_s": 59.92374,
+      "surfaceflinger_hz": [
+        59.94012221551159,
+        59.940111437058775
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "sega-sms-factory",
+      "core": "Gearsystem",
+      "declared_fps": 59.922743404312,
+      "seconds": 124.029,
+      "core_fps": 59.95197,
+      "callbacks": 7435,
+      "presents": 7436,
+      "holds_by_refresh_count": {
+        "1": 7396,
+        "2": 39
+      },
+      "extra_refreshes": 39,
+      "geometry": {
+        "256x192": 7435
+      },
+      "adjacent_changed_grid_samples": 7434,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 280",
+      "end_battery": "temperature: 280",
+      "core_runs_per_s": 59.95197,
+      "presents_per_s": 59.95761,
+      "surfaceflinger_hz": [
+        60.272116551808104,
+        60.272112919080286
+      ],
+      "sampled_eight_phase_cycle": false
+    },
+    {
+      "run": "sega-sms-ntsc",
+      "core": "Gearsystem",
+      "declared_fps": 59.922743404312,
+      "seconds": 309.94,
+      "core_fps": 59.95241,
+      "callbacks": 18582,
+      "presents": 18578,
+      "holds_by_refresh_count": {
+        "1": 18577
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "256x192": 18582
+      },
+      "adjacent_changed_grid_samples": 18581,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 280",
+      "end_battery": "temperature: 280",
+      "core_runs_per_s": 59.95241,
+      "presents_per_s": 59.9401,
+      "surfaceflinger_hz": [
+        59.94009347297936,
+        59.94009347297936
+      ],
+      "sampled_eight_phase_cycle": false
+    },
+    {
+      "run": "shared-pce-candidate",
+      "core": "Beetle PCE Fast",
+      "declared_fps": 59.82,
+      "seconds": 124.333,
+      "core_fps": 59.82535,
+      "callbacks": 7439,
+      "presents": 7439,
+      "holds_by_refresh_count": {
+        "1": 7438
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "352x240": 7439
+      },
+      "adjacent_changed_grid_samples": 7438,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 279",
+      "end_battery": "temperature: 279",
+      "core_runs_per_s": 59.82535,
+      "presents_per_s": 59.82757,
+      "surfaceflinger_hz": [
+        59.82758050264621,
+        59.82756618529208
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "shared-pce-ntsc",
+      "core": "Beetle PCE Fast",
+      "declared_fps": 59.82,
+      "seconds": 124.427,
+      "core_fps": 59.82514,
+      "callbacks": 7444,
+      "presents": 7444,
+      "holds_by_refresh_count": {
+        "1": 7428,
+        "2": 15
+      },
+      "extra_refreshes": 15,
+      "geometry": {
+        "352x240": 7444
+      },
+      "adjacent_changed_grid_samples": 7443,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 275",
+      "end_battery": "temperature: 276",
+      "core_runs_per_s": 59.82514,
+      "presents_per_s": 59.81955,
+      "surfaceflinger_hz": [
+        59.94012940114896,
+        59.94010425142572
+      ],
+      "sampled_eight_phase_cycle": true
+    },
+    {
+      "run": "shared-psx-candidate",
+      "core": "Beetle PSX",
+      "declared_fps": 59.826,
+      "seconds": 125.543,
+      "core_fps": 59.82326,
+      "callbacks": 7511,
+      "presents": 7511,
+      "holds_by_refresh_count": {
+        "1": 7510
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "320x240": 7511
+      },
+      "adjacent_changed_grid_samples": 7510,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 279",
+      "end_battery": "temperature: 279",
+      "core_runs_per_s": 59.82326,
+      "presents_per_s": 59.82757,
+      "surfaceflinger_hz": [
+        59.82758050264621,
+        59.82757692330703
+      ],
+      "sampled_eight_phase_cycle": false
+    },
+    {
+      "run": "shared-psx-ntsc",
+      "core": "Beetle PSX",
+      "declared_fps": 59.826,
+      "seconds": 127.578,
+      "core_fps": 59.82565,
+      "callbacks": 7632,
+      "presents": 7633,
+      "holds_by_refresh_count": {
+        "1": 7617,
+        "2": 15
+      },
+      "extra_refreshes": 15,
+      "geometry": {
+        "320x240": 7632
+      },
+      "adjacent_changed_grid_samples": 7631,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 276",
+      "end_battery": "temperature: 277",
+      "core_runs_per_s": 59.82565,
+      "presents_per_s": 59.82253,
+      "surfaceflinger_hz": [
+        59.940100658609836,
+        59.940107844242036
+      ],
+      "sampled_eight_phase_cycle": false
+    },
+    {
+      "run": "shared-psxi-candidate",
+      "core": "Beetle PSX",
+      "declared_fps": 59.94,
+      "seconds": 126.449,
+      "core_fps": 59.93957,
+      "callbacks": 7579,
+      "presents": 7565,
+      "holds_by_refresh_count": {
+        "1": 7564
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "320x480": 7579
+      },
+      "adjacent_changed_grid_samples": 7578,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 279",
+      "end_battery": "temperature: 279",
+      "core_runs_per_s": 59.93957,
+      "presents_per_s": 59.82757,
+      "surfaceflinger_hz": [
+        59.82757334396828,
+        59.8273836396276
+      ],
+      "sampled_eight_phase_cycle": false
+    },
+    {
+      "run": "shared-psxi-ntsc",
+      "core": "Beetle PSX",
+      "declared_fps": 59.94,
+      "seconds": 124.286,
+      "core_fps": 59.93935,
+      "callbacks": 7450,
+      "presents": 7450,
+      "holds_by_refresh_count": {
+        "1": 7449
+      },
+      "extra_refreshes": 0,
+      "geometry": {
+        "320x480": 7450
+      },
+      "adjacent_changed_grid_samples": 7449,
+      "audio_track_underrun_frames": 0,
+      "possible_poll_gaps": 0,
+      "off_lattice_intervals": 0,
+      "refresh_class_ids": [
+        "1",
+        "1"
+      ],
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "start_battery": "temperature: 278",
+      "end_battery": "temperature: 279",
+      "core_runs_per_s": 59.93935,
+      "presents_per_s": 59.9401,
+      "surfaceflinger_hz": [
+        59.940111437058775,
+        59.94008988016478
+      ],
+      "sampled_eight_phase_cycle": false
+    }
+  ],
+  "saturn_suite_iso_sha256": "a18fb3c9b9b69d6454b7be7c71519835291fdea2c35f766c219a41a87b04cd8e",
+  "other_android_core_sha256": {
+    "gearsystem_libretro_android.so": "559b9328491629219480dd3c34ee7e55338a8d306b10507e64a3fdfc66d33a36",
+    "genesis_plus_gx_libretro_android.so": "20723c106d23177dc38f69b1415021ed7acec0ac54927dca3cbb0e20937692e1",
+    "mednafen_pce_fast_libretro_android.so": "1e6c2bd185203b652eca55f4b34178ab97f43213532d810efaae2155f37be52b",
+    "mednafen_psx_libretro_android.so": "d307aed34df665cafd031b90394b65344dafc991fc89607d8e7ba2109c72164c"
+  },
+  "method": {
+    "arm_order": [
+      "factory",
+      "ntsc",
+      "gba",
+      "candidate"
+    ],
+    "arm_names": {
+      "factory": "Factory",
+      "ntsc": "NTSC 59.940",
+      "gba": "GBA 59.727",
+      "candidate": "Beetle progressive 59.827"
+    },
+    "governor": "Enabled, Game Space Rise, USB connected",
+    "renderer": "Vulkan, sharp-shimmerless shader",
+    "unmatched": "Audio sync on, VSync off, dynamic audio rate control off, maximum timing skew 0, swap interval 1",
+    "matched": "Audio sync and VSync on, dynamic audio rate control on, maximum timing skew 0.05, swap interval 1",
+    "matched_configured_refresh_hz": {
+      "factory": 60.2722,
+      "ntsc": 59.94006,
+      "gba": 59.72711,
+      "candidate": 59.82752
+    },
+    "shared_and_sega_runs": "Frontend matching off",
+    "scene_names": {
+      "240": "Saturn 240p Test Suite v0.3 beta 8, progressive grid scroll",
+      "480": "Same disc, interlaced grid scroll",
+      "pce": "PC Engine 240p Test Suite HuCard, grid scroll",
+      "psx": "NTSC PlayStation, per-VBlank synthetic 240p scrolling grid, OpenBIOS, auto_toggle",
+      "psxi": "Same PlayStation fixture in 480i",
+      "genesis": "NTSC Genesis 240p Test Suite v1.22, grid scroll",
+      "sms": "NTSC Master System, Charles MacDonald Scroll Test Program v1.00"
+    },
+    "counts": "Core video callbacks and distinct SurfaceFlinger present timestamps in the overlapping interval, trim 0.25 s per end. Difference of one may reflect an already queued frame at an endpoint.",
+    "pin": "GPIO 598 timing signal, rising/falling estimates in Hz, two five-second windows per arm",
+    "battery": "dumpsys battery temperature in tenths of a degree Celsius"
+  },
+  "lifecycle": {
+    "app-restart-ntsc": {
+      "enabled": true,
+      "rate": "59.94",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true
+    },
+    "reboot-requested": true,
+    "reboot-elapsed-s": 67.85,
+    "reboot-pin": [
+      [
+        59.828138,
+        59.827598,
+        0,
+        0
+      ],
+      [
+        59.827406,
+        59.827847,
+        0,
+        0
+      ]
+    ],
+    "screen-off": "mWakefulness=Dozing",
+    "wake-pin": [
+      [
+        59.827391,
+        59.827593,
+        0,
+        0
+      ],
+      [
+        59.827407,
+        59.827628,
+        0,
+        0
+      ]
+    ],
+    "mode-120-from-6": [
+      [
+        119.999924,
+        119.999797,
+        0,
+        0
+      ],
+      [
+        119.999534,
+        119.999521,
+        0,
+        0
+      ]
+    ],
+    "mode-60-from-7": [
+      [
+        59.827499,
+        59.827123,
+        0,
+        0
+      ],
+      [
+        59.828008,
+        59.827387,
+        0,
+        0
+      ]
+    ],
+    "mode-165-from-8": [
+      [
+        164.998408,
+        164.999018,
+        5,
+        5
+      ],
+      [
+        164.999195,
+        164.999212,
+        5,
+        5
+      ]
+    ],
+    "mode-60-from-9": [
+      [
+        59.827665,
+        59.82764,
+        0,
+        0
+      ],
+      [
+        59.827447,
+        59.827462,
+        0,
+        0
+      ]
+    ],
+    "toggle-off-journal-before": "format 1\n240181e7 done 004000c0 004000c0\n280181e7 done 01200b48 01200b48\n2c0181e7 done 004000d8 004000d8\n300181e7 done 01200567 01200567\n340181e7 done 004000f4 004000f4\n380181e7 done 0120027a 0120027a\n3c0181e7 done 004000d4 004000d4\n400181e7 done 01200128 01200128\n440181e7 done 004000c4 004000c4\n480181e7 done 0120004a 0120004a",
+    "toggle-off": [
+      [
+        60.272105,
+        60.271898,
+        0,
+        0
+      ],
+      [
+        60.272259,
+        60.272222,
+        0,
+        0
+      ]
+    ],
+    "interrupted-helper": [
+      2.44,
+      "sh /data/adb/modules/astra/panel-table.sh applysaturn\nsh /data/adb/modules/astra/panel-table.sh applysaturn"
+    ],
+    "interrupted-screen": "mWakefulness=Dozing",
+    "interrupted-log": "2026/11/28 21:19:16 enabled=false rate=60 state=restoring Restoring factory timing\n2026/11/28 21:19:16 helper stock\n2026/11/28 21:19:21 enabled=false rate=60 state=off \n2026/11/28 21:19:22 enabled=true rate=saturn state=waiting Waiting for the display to settle\n2026/11/28 21:19:24 enabled=true rate=saturn state=applying Applying calibration\n2026/11/28 21:19:24 helper applysaturn\n2026/11/28 21:19:25 enabled=true rate=saturn state=error Panel checks failed. Calibration paused until the next full sleep and wake.\n2026/11/28 21:19:25 enabled=true rate=saturn state=waiting Waiting for the display to settle",
+    "recovery-pin": [
+      [
+        59.827613,
+        59.827576,
+        0,
+        0
+      ],
+      [
+        59.827682,
+        59.82701,
+        0,
+        0
+      ]
+    ],
+    "recovery-journal": "format 1\n240181e7 done 004000c0 004000c0\n280181e7 done 01200b48 01200b48\n2c0181e7 done 004000d8 004000d8\n300181e7 done 01200567 01200567\n340181e7 done 004000f4 004000f4\n380181e7 done 0120027a 0120027a\n3c0181e7 done 004000d4 004000d4\n400181e7 done 01200128 01200128\n440181e7 done 004000c4 004000c4\n480181e7 done 0120004a 0120004a",
+    "recovery-in-flight": "cleared",
+    "recovery-display-log": [],
+    "additional-mode-90": [
+      [
+        89.999292,
+        89.999835,
+        0,
+        0
+      ],
+      [
+        89.999691,
+        89.999794,
+        0,
+        0
+      ]
+    ],
+    "additional-mode-144": [
+      [
+        143.99652,
+        143.997069,
+        0,
+        0
+      ],
+      [
+        143.996677,
+        143.996645,
+        0,
+        0
+      ]
+    ],
+    "additional-mode-60": [
+      [
+        59.827513,
+        59.827268,
+        0,
+        0
+      ],
+      [
+        59.827681,
+        59.827396,
+        0,
+        0
+      ]
+    ],
+    "normal-wake-2": [
+      [
+        59.827433,
+        59.827631,
+        0,
+        0
+      ],
+      [
+        59.827699,
+        59.827274,
+        0,
+        0
+      ]
+    ],
+    "normal-wake-3": [
+      [
+        59.827588,
+        59.827607,
+        0,
+        0
+      ],
+      [
+        59.827482,
+        59.827648,
+        0,
+        0
+      ]
+    ],
+    "normal-wake-4": [
+      [
+        59.827737,
+        59.827591,
+        0,
+        0
+      ],
+      [
+        59.827464,
+        59.827652,
+        0,
+        0
+      ]
+    ],
+    "installed-module-sha256": {
+      "panel-service": "050c68ed5dae0533e2c999fb66ecd47840555bd188c7228f75629ca977aa8ba5",
+      "panel-table.sh": "222fadd9c47086ccedae3080d60ae886df011681e7d66d2e82ec9f3d0f91163a",
+      "astrad2": "901b319d57a21c06e3652995594f7d26a990e5573727715194a7c897e817d5a2",
+      "panel-mode.jar": "66274447c3eccb3e5fe1e93caf8563b9d164cee919c95a4e7fd835b539a8ab19",
+      "Astra.apk": "68d09cdbdcf1d1ff9b31aa7671b942ba1d1fca7ff210803443a07756a6581122",
+      "module.prop": "392df9db88666a71629e51c6e049bed7faf409fedc68e9abcae4e6f9d8bee7a8"
+    }
+  },
+  "rollback": {
+    "disable-journal-before": "format 1\n240181e7 done 004000c0 004000c0\n280181e7 done 01200b48 01200b48\n2c0181e7 done 004000d8 004000d8\n300181e7 done 01200567 01200567\n340181e7 done 004000f4 004000f4\n380181e7 done 0120027a 0120027a\n3c0181e7 done 004000d4 004000d4\n400181e7 done 01200128 01200128\n440181e7 done 004000c4 004000c4\n480181e7 done 0120004a 0120004a",
+    "disable-journal-cleared": true,
+    "disable-pin": [
+      [
+        60.27257,
+        60.272625,
+        0,
+        0
+      ],
+      [
+        60.27208,
+        60.271878,
+        0,
+        0
+      ]
+    ],
+    "remove-journal-before": "format 1\n240181e7 done 004000c0 004000c0\n280181e7 done 01200b48 01200b48\n2c0181e7 done 004000d8 004000d8\n300181e7 done 01200567 01200567\n340181e7 done 004000f4 004000f4\n380181e7 done 0120027a 0120027a\n3c0181e7 done 004000d4 004000d4\n400181e7 done 01200128 01200128\n440181e7 done 004000c4 004000c4\n480181e7 done 0120004a 0120004a",
+    "remove-journal-cleared": true,
+    "remove-pin": [
+      [
+        60.27159,
+        60.271829,
+        0,
+        0
+      ],
+      [
+        60.271594,
+        60.271948,
+        0,
+        0
+      ]
+    ],
+    "hold": {
+      "enabled": true,
+      "rate": "saturn",
+      "state": "error",
+      "message": "The tablet restarted by itself (watchdog_apps_bark), so calibration is off. Switch it off and on to use it again.",
+      "supports_saturn": true
+    },
+    "hold-pin": [
+      [
+        60.272188,
+        60.272204,
+        0,
+        0
+      ],
+      [
+        60.271808,
+        60.272121,
+        0,
+        0
+      ]
+    ],
+    "hold-restart": {
+      "enabled": true,
+      "rate": "saturn",
+      "state": "error",
+      "message": "The tablet restarted by itself (watchdog_apps_bark), so calibration is off. Switch it off and on to use it again.",
+      "supports_saturn": true
+    },
+    "hold-opt-in": {
+      "enabled": true,
+      "rate": "saturn",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true
+    }
+  },
+  "restored_owner_settings": {
+    "off_boot_pin": [
+      [
+        60.271973,
+        60.272637,
+        0,
+        0
+      ],
+      [
+        60.272825,
+        60.272283,
+        0,
+        0
+      ]
+    ],
+    "saved_choice": "on 60",
+    "governor_enabled": true,
+    "boot_reason": "reboot,s(ell",
+    "calibration_before_sleep": {
+      "enabled": true,
+      "rate": "60",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true
+    },
+    "modern_pin": [
+      [
+        59.999805,
+        59.999822,
+        0,
+        0
+      ],
+      [
+        59.999927,
+        59.999995,
+        0,
+        0
+      ]
+    ],
+    "module_version": "0.5.0-dev",
+    "refresh_rate_mode": 1,
+    "screen_off_timeout_ms": 300000,
+    "screen_after_test": "mWakefulness=Dozing",
+    "retroarch_config_sha256_unchanged": true
+  },
+  "transitions": {
+    "factory": {
+      "reached_all": true,
+      "states": [
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 2,
+          "last_callback": 809,
+          "callbacks": 808
+        },
+        {
+          "geometry": [
+            330,
+            448
+          ],
+          "first_callback": 813,
+          "last_callback": 1137,
+          "callbacks": 325,
+          "max_callback_gap_near_transition_ms": 24.698697,
+          "first_new_geometry_t_ns": 560170101164276,
+          "longest_present_gap_near_switch_ms": 33.183
+        },
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 1142,
+          "last_callback": 1983,
+          "callbacks": 842,
+          "max_callback_gap_near_transition_ms": 24.624479,
+          "first_new_geometry_t_ns": 560175583508336,
+          "longest_present_gap_near_switch_ms": 33.183
+        }
+      ]
+    },
+    "ntsc": {
+      "reached_all": true,
+      "states": [
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 2,
+          "last_callback": 805,
+          "callbacks": 804
+        },
+        {
+          "geometry": [
+            330,
+            448
+          ],
+          "first_callback": 809,
+          "last_callback": 1133,
+          "callbacks": 325,
+          "max_callback_gap_near_transition_ms": 20.23125,
+          "first_new_geometry_t_ns": 560227441026962,
+          "longest_present_gap_near_switch_ms": 16.683
+        },
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 1138,
+          "last_callback": 1663,
+          "callbacks": 526,
+          "max_callback_gap_near_transition_ms": 21.623906,
+          "first_new_geometry_t_ns": 560232920618523,
+          "longest_present_gap_near_switch_ms": 16.683
+        }
+      ]
+    },
+    "gba": {
+      "reached_all": true,
+      "states": [
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 2,
+          "last_callback": 938,
+          "callbacks": 937
+        },
+        {
+          "geometry": [
+            330,
+            448
+          ],
+          "first_callback": 942,
+          "last_callback": 1266,
+          "callbacks": 325,
+          "max_callback_gap_near_transition_ms": 20.635156,
+          "first_new_geometry_t_ns": 560315548317293,
+          "longest_present_gap_near_switch_ms": 16.743
+        },
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 1271,
+          "last_callback": 1855,
+          "callbacks": 585,
+          "max_callback_gap_near_transition_ms": 25.586823,
+          "first_new_geometry_t_ns": 560321031954895,
+          "longest_present_gap_near_switch_ms": 16.743
+        }
+      ]
+    },
+    "candidate": {
+      "reached_all": true,
+      "states": [
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 2,
+          "last_callback": 936,
+          "callbacks": 935
+        },
+        {
+          "geometry": [
+            330,
+            448
+          ],
+          "first_callback": 940,
+          "last_callback": 1264,
+          "callbacks": 325,
+          "max_callback_gap_near_transition_ms": 20.13573,
+          "first_new_geometry_t_ns": 560355245224778,
+          "longest_present_gap_near_switch_ms": 16.715
+        },
+        {
+          "geometry": [
+            704,
+            224
+          ],
+          "first_callback": 1269,
+          "last_callback": 1855,
+          "callbacks": 587,
+          "max_callback_gap_near_transition_ms": 21.025625,
+          "first_new_geometry_t_ns": 560360723994568,
+          "longest_present_gap_near_switch_ms": 16.715
+        }
+      ]
+    }
+  }
+}

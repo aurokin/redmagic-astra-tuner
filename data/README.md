@@ -1,5 +1,23 @@
 # Measured runs
 
+The November 28 [console timing data](display/console-timing-20261128.json)
+pair emulator video callbacks with Android layer presentations. They include
+the panel timing-pin fits, raw interval counts and output-mode transitions.
+The [console guide](../docs/console-timing.md#what-the-astra-presented)
+describes the scenes and how to read those counts.
+
+The [Genesis and Nintendo DS follow-up](display/genesis-ds-20261128.json)
+records the trials behind the 59.923 Hz Genesis / Mega Drive choice and the
+59.898 Hz timing now shared by legacy melonDS DS and qualifying Handy programs. The file includes core binary
+hashes, timing-pin windows, source and presentation counts for each run, and
+the settings restored after testing.
+
+The [representative core captures](display/preset-coverage-20261128.json)
+record the core's declared rate alongside Android video callbacks, layer
+presentations and measured panel rate for each tested configuration. The
+[comparison table](../docs/console-timing.md#representative-core-captures)
+identifies the tests with factory baselines the Geolith AES/MVS trials against the GBA preset, and Handy’s 59.898 Hz comparison. The [fixture companion](display/fixtures-20261128/README.md) has the program sources, build commands and replay settings.
+
 `campaigns/<name>.jsonl` holds one line per recording: the summary the test
 bench wrote after each run (2026-11-13 to 11-20). The raw
 recordings (every frame's present time, clocks ten times a second) are about

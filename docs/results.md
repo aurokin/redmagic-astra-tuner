@@ -458,6 +458,32 @@ regular trouble with this game and leaves an occasional worse one. Why
 Diablo's frames sit where they can flip and the governed modes' do not was
 not looked into.
 
+### Beetle Saturn progressive and interlaced output
+
+On the 11.0.8MR1 Astra, Beetle Saturn's NTSC scrolling grid produced about
+59.825 video updates/s in progressive mode and 59.940 in interlaced mode
+with frontend rate matching disabled. The startup declaration was 59.8265
+in both cases. In two separately launched progressive captures, the NTSC
+preset showed 15 and 14 two-refresh holds in about 126 seconds. The new
+progressive timing showed zero in 305 and 126 seconds. In interlaced mode
+the source and layer counts agreed on NTSC. On the slower progressive timing
+the core produced 34 more video updates than the layer presented in 306 seconds. [Test settings, comparison
+with GBA and per-run data](console-timing.md#what-the-astra-presented)
+
+### Game Boy Advance and NES scrolling tests
+
+On 11.0.8MR1, mGBA's scrolling grid showed 70 two-refresh holds in 128 s on factory timing. Nestopia's NTSC grid showed 22 in 125 s. With the GBA and NES selections respectively, both grids changed on every core callback and each presentation lasted one refresh throughout its 125 s capture. These fixtures isolate display cadence. The commercial gameplay results above include emulation and rendering load. [Core versions, Android output and pin measurements](console-timing.md#representative-core-captures)
+
+### Neo Geo timing trials
+
+On the Geolith AES scrolling test, the GBA preset gave 16 two-refresh holds in 128 s. A 59.599 Hz panel setting gave zero in two fresh launches of about five minutes each. The first run had the same number of core callbacks and layer presentations. The second recorded two more layer presentations than callbacks. On the US CDZ three-track test disc, the AES setting also gave zero long holds in 7,490 intervals, against 16 on GBA. This supports the Neo Geo AES choice for both tested Geolith configurations on 11.0.8MR1. [Pin fits, durations and counts](console-timing.md#representative-core-captures)
+
+For Geolith MVS with frontend matching off, the 59.183 Hz choice reduced the frequency of two-refresh holds from 69 in 126 s on GBA to 36 in 605 s and 17 in 306 s. The MVS runs had 37 and 16 more callbacks than presentations. With rate matching enabled, GBA gave zero holds in 126 s by running the core about 0.91% above its declared rate. The MVS setting gave 19 holds in 304 s at about 0.11% below the declared rate. Both rate-matched runs had equal callback and layer counts. This is the choice between closer arcade speed and the smoother spacing recorded on GBA. [Full MVS comparisons](console-timing.md#representative-core-captures)
+
+### Handy on a 59.898 Hz panel
+
+With Handy set to 60 and frontend rate matching off, a native scrolling program and 42Bastian’s *Plasma 3.1* each showed seven two-refresh holds in about five minutes on Genesis / Mega Drive (59.923 Hz). Repeating both runs on 59.898 Hz gave zero long holds. The core-minus-layer counts were −1 for the grid and +1 for *Plasma*. On Modern with frontend rate matching, the grid also gave zero long holds at 60.000 fps. The Lynx’s programmable timing makes this a per-title choice. The same 59.898 Hz preset fits melonDS DS v1.1.8. [Core and panel captures](console-timing.md#representative-core-captures)
+
 ## Not measured
 
 - A commercial 3D game (Real Racing 3 and Bullet Force need the Play Store

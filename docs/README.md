@@ -9,6 +9,7 @@ are for understanding it and changing it, roughly in the order to read them.
 | [The vendor's system](vendor-system.md) | how RedMagicOS decides clocks: Game Space modes, the vendor's frame governor (IFAS), the heat ladder, the fan, refresh-rate settings, and quirks that affect measurements |
 | [The control law](control-law.md) | every rule in `control.go` and `heat.go`, the measurement that motivated it, the tuning constants, known limits |
 | [The display](display.md) | the panel's real refresh rates and what they mean for games, video and streams; how display calibration corrects them, what was measured, and the open problem that keeps it experimental |
+| [Console timing](console-timing.md) | which 60 Hz choice fits each tested core and video mode, the device captures and remaining gaps, including comparisons on Saturn, Genesis, Nintendo DS, Atari Lynx and Neo Geo |
 | [Results](results.md) | everything measured: emulators, high refresh rates, native games, streaming, apps outside games, heat and the fan |
 | [Development](development.md) | building, installing, the on-device hand-over check, comparing builds, how a run is measured and what confounds it, working on the app, checking a firmware update, releasing |
 | [History](history.md) | how the design got here, faults fixed, what was tried and dropped, open problems |

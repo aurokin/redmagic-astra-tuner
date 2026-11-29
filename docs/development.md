@@ -175,7 +175,7 @@ says.
 | File | What is in it |
 | --- | --- |
 | `MainActivity.java` | the one screen: both panes, what each shows in each state |
-| `CalibrationStore.java` | the calibration choice: the four presets and the file the service reads |
+| `CalibrationStore.java` | preset IDs, their labels and the saved selection the service reads. The extra rows require matching service capabilities. Beetle progressive uses `supports_saturn`, Genesis / Mega Drive uses `supports_genesis`, Neo Geo AES uses `supports_aes`, Neo Geo MVS uses `supports_mvs`, and Lynx / legacy DS uses `supports_nds` |
 | `Daemons.java` | the two loopback endpoints |
 | `VsyncMeter.java` | the panel's real rate from Android's vsync timestamps |
 | `Ui.java`, `PresetRow.java` | colours, type and the view shapes |

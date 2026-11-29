@@ -7,18 +7,17 @@ corrects it, what was measured, and what is not yet settled.
 ## In one minute
 
 - **The fault.** The five refresh modes run 0.45% fast (0.64% at 165 Hz):
-  "60 Hz" is 60.272 Hz. Content at exactly 60 or 59.94 frames a second cannot
-  keep step with it, so a frame is repeated or dropped every few seconds, in
-  every performance mode.
+  "60 Hz" is 60.272 Hz. Fixed-rate content at 60 or 59.94 fps that runs independently
+  of the panel can show a periodic repeat or drop in any performance mode.
 - **The correction.** The panel's timing controller keeps one horizontal and
   one vertical timing value for each mode. Calibration writes ten corrected
-  values after every boot and wake, then has Android switch modes for a
+  values after normal boots and wakes when enabled, then has Android switch modes for a
   moment so the controller takes them up. Nothing is written to the panel's
   flash, and a panel power-down clears it.
 - **The result.** Every mode within 0.004 Hz of its nominal rate, measured at
   the panel's own timing signal, on both supported firmware builds. The 60 Hz
-  mode can instead be matched to 59.94, 59.73 or 60.10 Hz for consoles that
-  ran at those rates.
+  mode also offers content-specific timings. The development build adds
+  measured 59.827, 59.923, 59.599, 59.183 and 59.898 Hz choices on 11.0.8MR1.
 - **Restarts on waking, found and fixed.** Twice the development tablet
   restarted while waking with calibration in use. The cause was a calibration
   packet reaching the display link as the panel powered down; calibration now
@@ -43,13 +42,23 @@ over two five-second windows:
 The factory rate is the same in every vendor mode, Diablo included, in games
 and on the home screen, on both firmware builds, and it does not wander.
 
-The other three choices for the 60 Hz mode:
+The other choices retime the same Android 60 Hz mode.
 
 | Choice | Aimed at | Measured, 11.0.7 | Measured, 11.0.8MR1 |
 | --- | ---: | ---: | ---: |
 | NTSC | 59.94006 Hz (60000/1001) | 59.94006 Hz | 59.94018 Hz |
 | GBA | 59.72750 Hz | 59.72711 Hz | 59.72696 Hz |
 | NES | 60.09881 Hz | 60.09911 Hz | 60.09909 Hz |
+| Beetle progressive (development build) | 59.82650 Hz | Unmeasured, unavailable | 59.82765 Hz |
+| Genesis / Mega Drive (development build) | 59.92274 Hz | Unmeasured, unavailable | 59.92274 Hz |
+| Neo Geo AES (development build) | 59.59948 Hz | Unmeasured, unavailable | 59.59944–59.59954 Hz |
+| Neo Geo MVS (development build, approximate) | 59.183 Hz | Unmeasured, unavailable | 59.18269–59.18271 Hz |
+| Lynx / legacy DS (development build) | 59.898 Hz | Unmeasured, unavailable | 59.89827–59.89829 Hz |
+
+The progressive timing fits the tested Beetle Saturn and Beetle PSX 240p
+scenes, Flycast composite 240p, Beetle PCE Fast HuCard and diagnostic CD scenes, and the melonDS DS v1.4.0 scrolling test.
+Both interlaced scenes ran closer to 59.940 Hz. Genesis / Mega Drive matched
+the NTSC scrolling test in Genesis Plus GX. Neo Geo AES matched the Geolith AES scrolling test in two five-minute runs and the US CDZ test disc for 7,490 consecutive one-refresh intervals. MVS runs closer to its source clock on the 59.183 Hz choice, with some irregular holds. Lynx / legacy DS covers two Handy programs near 59.898 fps and melonDS DS v1.1.8. [Per-core measurements](console-timing.md#representative-core-captures)
 
 **How good is the reference?** The pin is timed by the tablet's clock, which
 ran 32-38 parts per million fast against the development Mac's. On the Mac's
@@ -59,10 +68,30 @@ finer than anything content can be matched to.
 
 ## What that means for content
 
+During a slow pan, watch an edge move across the screen. A repeated frame
+holds the edge still for an extra refresh. A dropped frame makes it jump ahead.
+Either can cause **judder**. A **tear line** is a seam within a single refresh,
+where the parts above and below the line show different moments in the pan.
+
+![Frame-duration histogram for Mario Galaxy. Factory timing showed 22 two-refresh holds out of 4,034 intervals. Calibrated runs showed 2 of 7,472, 2 of 7,766 and 4 of 7,397.](galaxy-frame-durations.png)
+
+Each bar shows the share of presented frames in that duration bin. Labels give
+counts. The two-refresh panel uses a finer scale so the rare holds are visible.
+In the same governed scene at full emulator speed, there were 22 repeats in
+67 seconds on factory timing and 2–4 in roughly two minutes on NTSC.
+[Run details](results.md#an-emulator-on-the-ntsc-choice)
+
+A similar hitch can have several causes. If the emulator finishes a frame
+late, it misses the next refresh even on a matched panel. If the emulator
+runs on time but its clock drifts against the panel, holds recur as the clocks
+slip past one another. A 29.97 fps game on 59.94 Hz video should hold each
+frame for **two** refreshes. And a game can animate a sprite less often than
+it presents frames, so the sprite may move in steps even with regular presents.
+
 | Content | On the factory panel | Calibrated |
 | --- | --- | --- |
 | A native game paced by Android | runs at the panel's rate (60.27, 166.06...) | runs at 60.00, 165.00... |
-| An emulator at 59.94 fps (GameCube, Wii, PS2) | one frame repeated about every 3 s | **NTSC**: in step. Modern: one repeat about every 17 s |
+| An independently paced core or title presenting at 59.94 fps | one frame repeated about every 3 s | **NTSC**: in step. Modern: one repeat about every 17 s |
 | Game Boy and GBA at 59.73 fps | one repeat every 1.8 s | **GBA**: in step |
 | NES and Super NES at 60.10 fps | one repeat every 5.8 s | **NES**: in step |
 | 60.000 fps video | at 60 Hz, 15-57 long frames in 30 s; at 120 Hz one long hold every 3.7 s | **Modern**: in step |
@@ -71,9 +100,7 @@ finer than anything content can be matched to.
 | 50 fps content (PAL) | uneven at every mode | still uneven: no mode is a multiple of 50 |
 
 "In step" means the panel no longer forces a repeat; a game can still miss a
-frame on its own. The video rows and the 59.94 fps emulator row were measured
-as frames presented; the Game Boy and NES rows are arithmetic from the
-measured rates ([what is not measured](#measured-and-not-measured)).
+frame on its own. The 1.8 s and 5.8 s intervals are predictions from the two clocks. On factory timing the mGBA scrolling test showed 70 two-refresh holds in 128 s. Nestopia showed 22 in 125 s. Each had zero on its matched preset for 125 s, with a changing grid on every core callback. [Per-core measurements](console-timing.md#representative-core-captures)
 
 The governor judges lateness against the rate the panel is actually running
 at, so it works the same with calibration on or off, and the test bench does
@@ -110,7 +137,7 @@ saved refresh setting is never touched. The higher modes take up their words
 whenever Android next selects them.
 
 The controller forgets all of it when the panel powers down, which happens at
-every screen-off. Calibration is therefore reapplied after every wake.
+every screen-off. When enabled, calibration is therefore reapplied after a normal wake.
 
 ### The parts
 
@@ -125,8 +152,9 @@ every screen-off. Calibration is therefore reapplied after every wake.
 
 | Moment | What happens |
 | --- | --- |
-| Boot | waits for Android to finish booting, then 30 s, then for the display to have been on for 8 s; about 67 s from the reboot request to **Calibrated** in two measured boots |
-| Wake | 2 s after the display is steadily on, the helper runs for 4-8 s (2-6 s before 0.4; the driver's command files are slower per packet); one helper run per wake |
+| Normal boot with calibration enabled | waits for Android to finish booting, then 30 s, then for the display to have been on for 8 s; about 67 s from the reboot request to **Calibrated** in two measured boots. A November 28 reboot with Beetle progressive enabled took 67.85 s |
+| Watchdog or kernel-panic boot with calibration enabled | leaves factory timing in place pending a new choice in the app (guard tested by setting the boot reason) |
+| Normal wake with calibration enabled | 2 s after the display is steadily on, the helper runs for 4-8 s (2-6 s before 0.4; the driver's command files are slower per packet); one helper run per wake |
 | In use | nothing: no reads, no writes. Mode changes use the words already in the controller |
 | Choice changed in the app | applied within about a second while the screen is on |
 | Switched off in the app | the factory words are written back and verified, then nothing more |
@@ -180,7 +208,7 @@ is built around not repeating them:
 
 Measured, on both firmware builds unless noted:
 
-- **Every rate at the pin**, above, and again after an ordinary wake.
+- **Every rate at the pin**, above, and again after an ordinary wake. The final installed 0.5.0-dev.4 build on 11.0.8MR1 also passed a separate physical sweep of all nine choices and all five native modes. [Final build verification](console-timing.md#rollback-and-release-decision)
 - **Factory timing back** after switching off: 60.2721 Hz at the pin, all ten
   words read back as factory.
 - **60.000 and 59.94 fps video in VLC, 30 s each.** On factory timing the two
@@ -189,6 +217,7 @@ Measured, on both firmware builds unless noted:
   11.0.8MR1, eight had none against 32-57 on factory timing; two had 227 and
   430, with VLC reporting normal speed and the next capture on the same boot
   clean. The cause of those two stalls is not known.
+- **GBA and NES scrolling fixtures on 11.0.8MR1.** The matched captures measured 59.7269 Hz at the pin for mGBA and 60.0992 Hz for Nestopia. Android presented each core update for one refresh through both captures. [Counts and core builds](console-timing.md#representative-core-captures)
 - **Four sleep-wake cycles**: one helper run each, **Calibrated** each time,
   no display-link errors in the kernel log.
 - **A game opened 1.0 and 3.5 s after waking** (SuperTuxKart at 165 Hz in
@@ -238,14 +267,11 @@ Not measured:
 
 - **Light from the panel.** The pin is the controller's timing signal, not a
   photodiode on the glass.
-- **The GBA and NES choices with an emulator**, and the NTSC one with any
-  game but the one above.
 - **Battery cost**, which should be nil: nothing runs once the words are in.
-- **Weeks of use.** Everything above is from five days, on one tablet.
-- **The rates at the pin with the changed transfer path.** The ten words are
-  the ones measured there; what was checked after the change is that they
-  read back and that Android's own measure of the refresh period goes to
-  60.000 Hz and back to 60.272.
+- **Long-term stability across tablets.** The measurements here come from one NP05J.
+- **All five modes at the pin with the changed transfer path on both builds.**
+  With Beetle progressive selected on November 28, all five native modes
+  were remeasured at the pin through the current driver path on 11.0.8MR1. See the [pin measurements](console-timing.md#beetle-saturn-ntsc-test-matrix).
 
 ## Restarts on waking: found and fixed
 
@@ -398,4 +424,5 @@ Outside this repository, on the development Mac:
   (all modes, the clock comparison, playback), `astra-auto-20261118` and
   `astra-reliability-20261118` (the service), `astra-migration-20261119`
   (11.0.8MR1), `astra-panic-20261119` and `astra-attribution-20261119` (the
-  restarts).
+  restarts), and `astra-saturn-20261128` (scrolling tests, core callback
+  traces, panel pin measurements and rollback checks).

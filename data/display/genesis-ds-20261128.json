@@ -1,0 +1,498 @@
+{
+  "model": "NP05J",
+  "firmware": "REDMAGICOS11.0.8MR1_NP05J_GB",
+  "frontend": "RetroArch 1.22.2",
+  "android_mode": "60 Hz",
+  "governor": "Enabled, Game Space Rise",
+  "interval": "Same monotonic clock for core callbacks and SurfaceFlinger layer presentation times. Trim 0.25 seconds at each end of their common window. A net source-minus-present difference of one can come from an already queued frame.",
+  "timing_model": "60 Hz timing bank only, Htotal=2696+(Hlow-0xe4), Vtotal=4320+(Vlow-0xaed), predicted Hz=701973422.505355/(Htotal*Vtotal) using a median of earlier pin measurements on this tablet. NP05J 11.0.8MR1 only.",
+  "trial_words": {
+    "genesis": [
+      "004000c0",
+      "01200b41"
+    ],
+    "59.898": [
+      "004000cc",
+      "01200b2f"
+    ]
+  },
+  "sync": "Vulkan, VSync off, audio sync on, dynamic audio rate control off, timing skew 0, swap interval 1",
+  "fixtures": {
+    "Genesis": "240p Test Suite v1.22 NTSC, 320x224 Grid Scroll Test",
+    "DS": "NTSC-timing DS mode, synthetic two-screen scroll, direct boot with built-in system software and software renderer"
+  },
+  "hashes": {
+    "astra-scroll.nds": "03a795003265e4d5b53fada8b117e542907399f33f909d21a76360890a6fdbfd",
+    "astra_ds118_original_libretro_android.so": "ad0b858b5ab2292c86f0d716194bd2f3cc82a30214294f68853346ed5aad3d85",
+    "melondsds_libretro_android.so": "9915df9386e7dec21ef1a9584e56d1fb1386ff60e5cc3b5ea411b5926a02d8a0",
+    "genesis_plus_gx_libretro_android.so": "20723c106d23177dc38f69b1415021ed7acec0ac54927dca3cbb0e20937692e1",
+    "240pSuite-1.22.bin": "0d89867cfc58ab61b21b40cb8d517ef25ce2b131970ddbbffca1b075cb6374ea"
+  },
+  "pin_columns": [
+    "rising_hz",
+    "falling_hz",
+    "missed_rising",
+    "missed_falling"
+  ],
+  "pin_windows": {
+    "ntsc": [
+      [
+        59.940102,
+        59.940113,
+        0,
+        0
+      ],
+      [
+        59.939947,
+        59.939701,
+        0,
+        0
+      ]
+    ],
+    "genesis-pin": [
+      [
+        59.922657,
+        59.92271,
+        0,
+        0
+      ],
+      [
+        59.922556,
+        59.923043,
+        0,
+        0
+      ]
+    ],
+    "ds-pin-ntsc": [
+      [
+        59.939923,
+        59.940023,
+        0,
+        0
+      ],
+      [
+        59.939322,
+        59.940064,
+        0,
+        0
+      ]
+    ],
+    "ds-pin-guide": [
+      [
+        59.89825,
+        59.898403,
+        0,
+        0
+      ],
+      [
+        59.897922,
+        59.898391,
+        0,
+        0
+      ]
+    ],
+    "ds-pin-progressive": [
+      [
+        59.828023,
+        59.827637,
+        0,
+        0
+      ],
+      [
+        59.827531,
+        59.827544,
+        0,
+        0
+      ]
+    ],
+    "ds-old-pin-ntsc": [
+      [
+        59.939782,
+        59.940176,
+        0,
+        0
+      ],
+      [
+        59.939862,
+        59.940158,
+        0,
+        0
+      ]
+    ],
+    "ds-old-pin-guide": [
+      [
+        59.898669,
+        59.89815,
+        0,
+        0
+      ],
+      [
+        59.897949,
+        59.898355,
+        0,
+        0
+      ]
+    ],
+    "factory-rollback": [
+      [
+        60.272241,
+        60.272153,
+        0,
+        0
+      ],
+      [
+        60.271958,
+        60.272156,
+        0,
+        0
+      ]
+    ],
+    "restored-modern": [
+      [
+        59.999628,
+        59.999792,
+        0,
+        0
+      ],
+      [
+        59.999888,
+        59.999964,
+        0,
+        0
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "elapsed_s": 149.696294683,
+      "callback_fps": 59.82352348904881,
+      "callbacks": 8955,
+      "surface_presents": 8956,
+      "present_intervals_refreshes": {
+        "1": 8944,
+        "2": 11
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 8954,
+      "callback_geometry": {
+        "256x384": 8955
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.89835967144072,
+        59.898348908002184
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "ds-guide",
+      "core": "melonDS DS 1.4.0",
+      "declared_fps": 59.82609828808083,
+      "panel_pin_hz": 59.898241,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        26.9,
+        27.0
+      ]
+    },
+    {
+      "elapsed_s": 144.601085882,
+      "callback_fps": 59.82337076863694,
+      "callbacks": 8650,
+      "surface_presents": 8651,
+      "present_intervals_refreshes": {
+        "1": 8633,
+        "2": 17
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 8649,
+      "callback_geometry": {
+        "256x384": 8650
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.94010425142572,
+        59.940100658609836
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "ds-ntsc",
+      "core": "melonDS DS 1.4.0",
+      "declared_fps": 59.82609828808083,
+      "panel_pin_hz": 59.939833,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        26.5,
+        26.9
+      ]
+    },
+    {
+      "elapsed_s": 304.759985821,
+      "callback_fps": 59.897640129485175,
+      "callbacks": 18255,
+      "surface_presents": 18255,
+      "present_intervals_refreshes": {
+        "1": 18254
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18254,
+      "callback_geometry": {
+        "256x384": 18255
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.898370434883134,
+        59.89835967144072
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "ds-old-guide",
+      "core": "melonDS DS 1.1.8",
+      "declared_fps": 59.898307800293,
+      "panel_pin_hz": 59.898281,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        27.6,
+        27.9
+      ]
+    },
+    {
+      "elapsed_s": 304.775068581,
+      "callback_fps": 59.89781905601416,
+      "callbacks": 18256,
+      "surface_presents": 18256,
+      "present_intervals_refreshes": {
+        "1": 18243,
+        "2": 12
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18255,
+      "callback_geometry": {
+        "256x384": 18256
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.94010425142572,
+        59.94009706579438
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "ds-old-ntsc",
+      "core": "melonDS DS 1.1.8",
+      "declared_fps": 59.898307800293,
+      "panel_pin_hz": 59.939994,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        27.3,
+        27.5
+      ]
+    },
+    {
+      "elapsed_s": 305.211662227,
+      "callback_fps": 59.82526135430882,
+      "callbacks": 18260,
+      "surface_presents": 18260,
+      "present_intervals_refreshes": {
+        "1": 18259
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18259,
+      "callback_geometry": {
+        "256x384": 18260
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.82757334396828,
+        59.82756260595461
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "ds-progressive",
+      "core": "melonDS DS 1.4.0",
+      "declared_fps": 59.82609828808083,
+      "panel_pin_hz": 59.827684,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        27.0,
+        27.3
+      ]
+    },
+    {
+      "elapsed_s": 305.690962852,
+      "callback_fps": 59.92283288454755,
+      "callbacks": 18317,
+      "surface_presents": 18318,
+      "present_intervals_refreshes": {
+        "1": 18312,
+        "2": 5
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18316,
+      "callback_geometry": {
+        "320x224": 18317
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.940118622693554,
+        59.940075508910724
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "sega-genesis-ntsc",
+      "core": "Genesis Plus GX 1.7.4",
+      "declared_fps": 59.922743404312,
+      "panel_pin_hz": 59.939966,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        24.5,
+        25.5
+      ]
+    },
+    {
+      "elapsed_s": 304.769305092,
+      "callback_fps": 59.922288059453265,
+      "callbacks": 18262,
+      "surface_presents": 18263,
+      "present_intervals_refreshes": {
+        "1": 18262
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18261,
+      "callback_geometry": {
+        "320x224": 18262
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.92268056681103,
+        59.9226590224529
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "sega-genesis-repeat",
+      "core": "Genesis Plus GX 1.7.4",
+      "declared_fps": 59.922743404312,
+      "panel_pin_hz": 59.922742,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        27.9,
+        27.8
+      ]
+    },
+    {
+      "elapsed_s": 308.875735351,
+      "callback_fps": 59.92281629169564,
+      "callbacks": 18509,
+      "surface_presents": 18508,
+      "present_intervals_refreshes": {
+        "1": 18507
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": true,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18508,
+      "callback_geometry": {
+        "320x224": 18509
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.92266620390389,
+        59.92264825027964
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "run": "sega-genesis-trial",
+      "core": "Genesis Plus GX 1.7.4",
+      "declared_fps": 59.922743404312,
+      "panel_pin_hz": 59.922742,
+      "possible_poll_gaps": 0,
+      "performance_mode": [
+        "3",
+        "3"
+      ],
+      "battery_c": [
+        25.6,
+        26.4
+      ]
+    }
+  ],
+  "core_sources": {
+    "DS current": "https://github.com/JesseTG/melonds-ds/blob/f394adbacb5722ee97c1b37c8064da9a25818310/src/libretro/constants.hpp#L25-L26",
+    "DS v1.1.8": "https://github.com/JesseTG/melonds-ds/releases/tag/v1.1.8",
+    "Genesis": "https://github.com/libretro/Genesis-Plus-GX/commit/51348f6"
+  },
+  "restoration": {
+    "module_hashes_equal": true,
+    "app_hash_equal": true,
+    "calibration_choice": "on 60",
+    "governor_enabled": true,
+    "retroarch_cfg_equal": true,
+    "refresh_rate_mode": "1",
+    "screen_off_timeout": "300000",
+    "screen_state": "mWakefulness=Dozing"
+  }
+}

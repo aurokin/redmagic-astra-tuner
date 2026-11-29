@@ -1,0 +1,5077 @@
+{
+  "model": "NP05J",
+  "firmware": "REDMAGICOS11.0.8MR1_NP05J_GB",
+  "capture_module": "0.5.0-dev.2 unless a run specifies installed_module. Candidate captures use private qualification versions of the gated panel service and helper.",
+  "frontend": "RetroArch 1.22.2, Game Space Rise, Android 60 Hz",
+  "default_sync": "Audio sync on. Frontend rate matching, VSync and dynamic audio rate control off. Timing skew 0. Swap interval 1.",
+  "reference": "declared_hz is the desktop core declaration for this fixture and mode; the Android initial geometry/fps log can differ. callback_fps and present_fps are measured on Android.",
+  "method": "Monotonic core callbacks and SurfaceFlinger layer presents, overlapping interval trimmed 0.25 s at each end. A boundary difference of one source versus layer present is expected. Hardware-rendered callback flag 2 contains no CPU-readable pixel signature.",
+  "pin_columns": [
+    "rising_hz",
+    "falling_hz",
+    "missed_rising",
+    "missed_falling"
+  ],
+  "pin_windows": {
+    "pin-matched-gba": [
+      [
+        59.726942,
+        59.727129,
+        0,
+        0
+      ],
+      [
+        59.726456,
+        59.727077,
+        0,
+        0
+      ]
+    ],
+    "pin-aes-trial1": [
+      [
+        59.599263,
+        59.599425,
+        0,
+        0
+      ],
+      [
+        59.599202,
+        59.599874,
+        0,
+        0
+      ]
+    ],
+    "pin-mvs-trial2": [
+      [
+        59.18272,
+        59.182734,
+        0,
+        0
+      ],
+      [
+        59.182589,
+        59.182786,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-genesis": [
+      [
+        59.922194,
+        59.922558,
+        0,
+        0
+      ],
+      [
+        59.922838,
+        59.922675,
+        0,
+        0
+      ]
+    ],
+    "pin-lynx60-trial1": [
+      [
+        59.898152,
+        59.898268,
+        0,
+        0
+      ],
+      [
+        59.898333,
+        59.898333,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-aes": [
+      [
+        59.599575,
+        59.599476,
+        0,
+        0
+      ],
+      [
+        59.599518,
+        59.599578,
+        0,
+        0
+      ]
+    ],
+    "pin-cdz-trial-rollback": [
+      [
+        60.271801,
+        60.272407,
+        0,
+        0
+      ],
+      [
+        60.271933,
+        60.272039,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-59.94": [
+      [
+        59.940051,
+        59.940029,
+        0,
+        0
+      ],
+      [
+        59.939991,
+        59.94024,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-mvs": [
+      [
+        59.18272,
+        59.182734,
+        0,
+        0
+      ],
+      [
+        59.182589,
+        59.182786,
+        0,
+        0
+      ]
+    ],
+    "pin-lynxplasma-trial": [
+      [
+        59.898278,
+        59.898372,
+        0,
+        0
+      ],
+      [
+        59.898238,
+        59.898263,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-nds": [
+      [
+        59.898278,
+        59.898372,
+        0,
+        0
+      ],
+      [
+        59.898238,
+        59.898263,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-60": [
+      [
+        59.999775,
+        59.999921,
+        0,
+        0
+      ],
+      [
+        59.999065,
+        60.00001,
+        0,
+        0
+      ]
+    ],
+    "pin-stock": [
+      [
+        60.272017,
+        60.271357,
+        0,
+        0
+      ],
+      [
+        60.271963,
+        60.272125,
+        0,
+        0
+      ]
+    ],
+    "pin-handy-trial-rollback": [
+      [
+        60.271838,
+        60.272199,
+        0,
+        0
+      ],
+      [
+        60.271916,
+        60.27204,
+        0,
+        0
+      ]
+    ],
+    "pin-mvs-trial1": [
+      [
+        59.18279,
+        59.182627,
+        0,
+        0
+      ],
+      [
+        59.182642,
+        59.182694,
+        0,
+        0
+      ]
+    ],
+    "pin-aes-trial2": [
+      [
+        59.599575,
+        59.599476,
+        0,
+        0
+      ],
+      [
+        59.599518,
+        59.599578,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-nes": [
+      [
+        60.098825,
+        60.099378,
+        0,
+        0
+      ],
+      [
+        60.099449,
+        60.099304,
+        0,
+        0
+      ]
+    ],
+    "pin-matched-saturn": [
+      [
+        59.827264,
+        59.827586,
+        0,
+        0
+      ],
+      [
+        59.827405,
+        59.827556,
+        0,
+        0
+      ]
+    ]
+  },
+  "release_qa": {
+    "UI-selected": {
+      "enabled": true,
+      "rate": "genesis",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true,
+      "supports_genesis": true
+    },
+    "selected-pin": [
+      [
+        59.922943,
+        59.922605,
+        0,
+        0
+      ],
+      [
+        59.922598,
+        59.922707,
+        0,
+        0
+      ]
+    ],
+    "boot-pin": [
+      [
+        59.922295,
+        59.92289,
+        0,
+        0
+      ],
+      [
+        59.922532,
+        59.922654,
+        0,
+        0
+      ]
+    ],
+    "wake-pin": [
+      [
+        59.922557,
+        59.922635,
+        0,
+        0
+      ],
+      [
+        59.922739,
+        59.922736,
+        0,
+        0
+      ]
+    ],
+    "factory-pin": [
+      [
+        60.272136,
+        60.272356,
+        0,
+        0
+      ],
+      [
+        60.272205,
+        60.272199,
+        0,
+        0
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "elapsed_s": 124.796717816,
+      "callback_fps": 59.99963101036327,
+      "callbacks": 7488,
+      "surface_presents": 7488,
+      "present_intervals_refreshes": {
+        "1": 7487
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7487,
+      "callback_geometry": {
+        "320x224": 7488
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.9999232000983,
+        59.99990160016137
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-32x-matched",
+      "core": "astra_picodrive_probe_libretro_android.so",
+      "declared_hz": 60.0,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "240pSuite_32X_1.0.32x",
+      "sha256": {
+        "240pSuite_32X_1.0.32x": "a66868652ac0b72b0e32b2811d101501345b74b1eb036f46290ce147d8293be1",
+        "astra_picodrive_original_libretro_android.so": "92d28b94fd9381a9dea670e57d58a0f3252a99d0ffde8d310add41f81f90a4fd",
+        "astra_picodrive_probe_libretro_android.so": "c699225d96f69fff432e121b5eb0c33081d571aeb72204710f02994227351dfe"
+      },
+      "present_fps": 59.99991572700497,
+      "emulated_runs_per_s": 59.99963101036327,
+      "cpu_emulation_speed_pct": 99.9993850172721,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7680,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1024"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 320x240, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 679178,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "32x",
+      "options": {},
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_picodrive_original_libretro_android.so",
+        "astra_picodrive_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:58:48Z",
+        "2026-11-29T00:00:53Z"
+      ],
+      "skin_c": [
+        27.588,
+        27.213
+      ],
+      "battery_c": [
+        27.0,
+        27.0
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 306.279441185,
+      "callback_fps": 59.59786715472754,
+      "callbacks": 18254,
+      "surface_presents": 18254,
+      "present_intervals_refreshes": {
+        "1": 18253
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18253,
+      "callback_geometry": {
+        "304x224": 18254
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.599415639649536,
+        59.5994120875594
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-aes-trial1-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.599484,
+      "preset": "on aes",
+      "measured_pin_hz": 59.599441,
+      "possible_poll_gaps": 0,
+      "content": "aes-grid.neo",
+      "sha256": {
+        "aes-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.59941016527029,
+      "emulated_runs_per_s": 59.59786715472754,
+      "cpu_emulation_speed_pct": 99.99728714887455,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 18452,
+        "polls": 1227,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#485"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.60, Sample rate: 55943.49 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "aes-trial1",
+      "options": {
+        "geolith_system_type": "aes",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:13:32Z",
+        "2026-11-28T23:18:39Z"
+      ],
+      "skin_c": [
+        27.494,
+        26.557
+      ],
+      "battery_c": [
+        26.4,
+        26.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18880
+      }
+    },
+    {
+      "elapsed_s": 304.857331706,
+      "callback_fps": 59.598719125243065,
+      "callbacks": 18168,
+      "surface_presents": 18170,
+      "present_intervals_refreshes": {
+        "1": 18169
+      },
+      "source_minus_presents": -2,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18167,
+      "callback_geometry": {
+        "304x224": 18168
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.59914568200614,
+        59.59940498338041
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-aes-trial2-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.599484,
+      "preset": "on aes",
+      "measured_pin_hz": 59.59953675,
+      "possible_poll_gaps": 0,
+      "content": "aes-grid.neo",
+      "sha256": {
+        "aes-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.5994069626501,
+      "emulated_runs_per_s": 59.598719125243065,
+      "cpu_emulation_speed_pct": 99.99871664198143,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 18367,
+        "polls": 1222,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#540"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.60, Sample rate: 55943.49 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "aes-trial2",
+      "options": {
+        "geolith_system_type": "aes",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:19:03Z",
+        "2026-11-28T23:24:08Z"
+      ],
+      "skin_c": [
+        26.5,
+        25.681
+      ],
+      "battery_c": [
+        26.5,
+        25.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18816
+      }
+    },
+    {
+      "elapsed_s": 126.651129846,
+      "callback_fps": 59.824362862824515,
+      "callbacks": 7577,
+      "surface_presents": 7578,
+      "present_intervals_refreshes": {
+        "1": 7577
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "320x240": 7577
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.82756618529208,
+        59.82756618529208
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-dc240-matched",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.82662841352046,
+      "preset": "on saturn",
+      "measured_pin_hz": 59.82745275,
+      "possible_poll_gaps": 0,
+      "content": "240pSuite.cdi",
+      "sha256": {
+        "240pSuite.cdi": "5a414b840a0ba9fe6c2152c4ee9a1eb6e9712d0eaa29768c6eaf35ac96867a6d",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.82756150621897,
+      "emulated_runs_per_s": 59.824362862824515,
+      "cpu_emulation_speed_pct": 99.99621313994116,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7770,
+        "polls": 509,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#916"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz.",
+        "[Environ] SET_SYSTEM_AV_INFO: 640x480, Aspect: 1.333, FPS: 59.95, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 37748736,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "dc240",
+      "options": {
+        "reicast_hle_bios": "enabled",
+        "reicast_cable_type": "TV (Composite)",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:53:37Z",
+        "2026-11-28T23:55:44Z"
+      ],
+      "skin_c": [
+        27.235,
+        27.357
+      ],
+      "battery_c": [
+        26.5,
+        26.6
+      ],
+      "callback_flags_entire_trace": {
+        "2": 8192
+      }
+    },
+    {
+      "elapsed_s": 128.275289846,
+      "callback_fps": 59.9412778616138,
+      "callbacks": 7689,
+      "surface_presents": 7689,
+      "present_intervals_refreshes": {
+        "1": 7688
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "640x480": 7689
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.940111437058775,
+        59.940107844242036
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-dc480i-matched",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.82662841352046,
+      "preset": "on 59.94",
+      "measured_pin_hz": 59.94007775,
+      "possible_poll_gaps": 0,
+      "content": "240pSuite.cdi",
+      "sha256": {
+        "240pSuite.cdi": "5a414b840a0ba9fe6c2152c4ee9a1eb6e9712d0eaa29768c6eaf35ac96867a6d",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.94010375045033,
+      "emulated_runs_per_s": 59.9412778616138,
+      "cpu_emulation_speed_pct": 100.19163615121495,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7905,
+        "polls": 518,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2305"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 37748736,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "dc480i",
+      "options": {
+        "reicast_hle_bios": "enabled",
+        "reicast_cable_type": "TV (Composite)",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "desktop_note": "Flycast returned 59.945300 when the suite changed to 480i live. After restoring the visually identical saved 480i grid, the desktop core returned 59.826628.",
+      "desktop_fresh_mode_hz": 59.945299913828634,
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:50:02Z",
+        "2026-11-29T00:52:11Z"
+      ],
+      "skin_c": [
+        28.217,
+        27.567
+      ],
+      "battery_c": [
+        28.1,
+        27.7
+      ],
+      "callback_flags_entire_trace": {
+        "2": 8320
+      }
+    },
+    {
+      "elapsed_s": 125.234188442,
+      "callback_fps": 59.94316664267649,
+      "callbacks": 7507,
+      "surface_presents": 7506,
+      "present_intervals_refreshes": {
+        "1": 7505
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "640x480": 7507
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.940100658609836,
+        59.94008269453689
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-dcvga-matched",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.94529991382863,
+      "preset": "on 59.94",
+      "measured_pin_hz": 59.94007775,
+      "possible_poll_gaps": 0,
+      "content": "240pSuite.cdi",
+      "sha256": {
+        "240pSuite.cdi": "5a414b840a0ba9fe6c2152c4ee9a1eb6e9712d0eaa29768c6eaf35ac96867a6d",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.940092775001496,
+      "emulated_runs_per_s": 59.94316664267649,
+      "cpu_emulation_speed_pct": 99.9964413037299,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7743,
+        "polls": 506,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#862"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 37748736,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "dcvga",
+      "options": {
+        "reicast_hle_bios": "enabled",
+        "reicast_cable_type": "VGA",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:51:04Z",
+        "2026-11-28T23:53:11Z"
+      ],
+      "skin_c": [
+        27.261,
+        27.139
+      ],
+      "battery_c": [
+        26.2,
+        26.4
+      ],
+      "callback_flags_entire_trace": {
+        "2": 8128
+      }
+    },
+    {
+      "elapsed_s": 125.808200994,
+      "callback_fps": 59.95428078477366,
+      "callbacks": 7543,
+      "surface_presents": 7541,
+      "present_intervals_refreshes": {
+        "1": 7540
+      },
+      "source_minus_presents": 2,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7542,
+      "callback_geometry": {
+        "160x144": 7543
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.940115029875955,
+        59.94009347297936
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-gamegear-matched",
+      "core": "astra_gg_probe_libretro_android.so",
+      "declared_hz": 59.92274340431231,
+      "preset": "on 59.94",
+      "measured_pin_hz": 59.94007775,
+      "possible_poll_gaps": 0,
+      "content": "astra-scroll.gg",
+      "sha256": {
+        "astra-scroll.gg": "2b4f6f0aa239664439df6f9a86d2db8adef36ad25ef213ab9e9d14c47af8e3eb",
+        "astra_gg_gearsystem_libretro_android.so": "559b9328491629219480dd3c34ee7e55338a8d306b10507e64a3fdfc66d33a36",
+        "astra_gg_probe_libretro_android.so": "f21c0267d21e5d63a545512016aeabba0c6ea17bf50fb1a8c8c67489147d3cd8"
+      },
+      "present_fps": 59.9400943106675,
+      "emulated_runs_per_s": 59.95428078477366,
+      "cpu_emulation_speed_pct": 100.05263006776669,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7720,
+        "polls": 505,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1078"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x144, Aspect: 0.000, FPS: 59.92, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "gamegear",
+      "options": {
+        "gearsystem_system": "Auto",
+        "gearsystem_region": "Auto",
+        "gearsystem_bios_gg": "Disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_gg_gearsystem_libretro_android.so",
+        "astra_gg_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:01:10Z",
+        "2026-11-29T00:03:16Z"
+      ],
+      "skin_c": [
+        27.192,
+        26.599
+      ],
+      "battery_c": [
+        27.0,
+        26.7
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8192
+      }
+    },
+    {
+      "elapsed_s": 124.225908754,
+      "callback_fps": 59.72873491192281,
+      "callbacks": 7420,
+      "surface_presents": 7420,
+      "present_intervals_refreshes": {
+        "1": 7419
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7419,
+      "callback_geometry": {
+        "160x144": 7420
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72713063099922,
+        59.72713063099922
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-gb-matched",
+      "core": "astra_gambatte_probe_libretro_android.so",
+      "declared_hz": 59.72750056960583,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "grid.gb",
+      "sha256": {
+        "grid.gb": "c296dfe609719d67b45b5d457193ee7d8a0095e74425a38323ab7f323f0cc8ea",
+        "astra_gambatte_original_libretro_android.so": "f01dcc83072781f0b00f87c343aecb599aa723dc3360fceddf5c92124b25d4ab",
+        "astra_gambatte_probe_libretro_android.so": "792c9351f68660dd746f9b35981c555428fd7e0a5a8df6297d5038dd8cbb9d37"
+      },
+      "present_fps": 59.72712291212292,
+      "emulated_runs_per_s": 59.72873491192281,
+      "cpu_emulation_speed_pct": 100.00206662308854,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7628,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1294"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x144, Aspect: 1.111, FPS: 59.73, Sample rate: 32768.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "gb",
+      "options": {
+        "gambatte_gb_hwmode": "Auto",
+        "gambatte_gb_colorization": "disabled",
+        "gambatte_mix_frames": "disabled",
+        "gambatte_gb_bootloader": "disabled",
+        "gambatte_gbc_color_correction": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_gambatte_original_libretro_android.so",
+        "astra_gambatte_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:10:37Z",
+        "2026-11-29T00:12:42Z"
+      ],
+      "skin_c": [
+        27.958,
+        27.931
+      ],
+      "battery_c": [
+        27.4,
+        27.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 125.363078859,
+      "callback_fps": 59.72860071404353,
+      "callbacks": 7488,
+      "surface_presents": 7488,
+      "present_intervals_refreshes": {
+        "1": 7487
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7487,
+      "callback_geometry": {
+        "240x160": 7488
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.7271234963398,
+        60.0000024000001
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-gba-matched",
+      "core": "astra_mgba_probe_libretro_android.so",
+      "declared_hz": 59.727500915527344,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.gba",
+      "sha256": {
+        "astra-grid.gba": "2c96710b14924f0cce2888ea6a5256011ed32c8b3f1d0cc14f92a7ef6297c491",
+        "astra_mgba_original_libretro_android.so": "b5a6ed40ede735ea7f1d56916f4ceed8c2aabe4d481fe3383ae2b5e5485b6545",
+        "astra_mgba_probe_libretro_android.so": "bc15930ad555655e9dadd79ae39de756d9aaacec4c1a77482143a7de0d4edd77"
+      },
+      "present_fps": 59.72711523340193,
+      "emulated_runs_per_s": 59.72860071404353,
+      "cpu_emulation_speed_pct": 100.00184136034378,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7699,
+        "polls": 505,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#212"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 240x160, Aspect: 1.500, FPS: 59.73, Sample rate: 65536.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "gba",
+      "options": {
+        "mgba_use_bios": "OFF",
+        "mgba_skip_bios": "ON"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mgba_original_libretro_android.so",
+        "astra_mgba_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:00:18Z",
+        "2026-11-28T23:02:24Z"
+      ],
+      "skin_c": [
+        25.638,
+        25.746
+      ],
+      "battery_c": [
+        25.9,
+        25.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 127.529396202,
+      "callback_fps": 59.72763200247383,
+      "callbacks": 7617,
+      "surface_presents": 7617,
+      "present_intervals_refreshes": {
+        "1": 7546,
+        "2": 70
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7616,
+      "callback_geometry": {
+        "240x160": 7617
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.27209475544778,
+        60.27212744999417
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-gba-stock",
+      "core": "astra_mgba_probe_libretro_android.so",
+      "declared_hz": 59.727500915527344,
+      "preset": "off 60",
+      "measured_pin_hz": 60.271865500000004,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.gba",
+      "sha256": {
+        "astra-grid.gba": "2c96710b14924f0cce2888ea6a5256011ed32c8b3f1d0cc14f92a7ef6297c491",
+        "astra_mgba_original_libretro_android.so": "b5a6ed40ede735ea7f1d56916f4ceed8c2aabe4d481fe3383ae2b5e5485b6545",
+        "astra_mgba_probe_libretro_android.so": "bc15930ad555655e9dadd79ae39de756d9aaacec4c1a77482143a7de0d4edd77"
+      },
+      "present_fps": 59.723190196845074,
+      "emulated_runs_per_s": 59.72763200247383,
+      "cpu_emulation_speed_pct": 100.00021947502319,
+      "extra_refreshes": 70,
+      "holds": 70,
+      "recorder_coverage": {
+        "frames": 7823,
+        "polls": 513,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#155"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 240x160, Aspect: 1.500, FPS: 59.73, Sample rate: 65536.00 Hz."
+      ],
+      "purpose": "factory baseline",
+      "fixture": "gba",
+      "options": {
+        "mgba_use_bios": "OFF",
+        "mgba_skip_bios": "ON"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mgba_original_libretro_android.so",
+        "astra_mgba_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T22:57:40Z",
+        "2026-11-28T22:59:48Z"
+      ],
+      "skin_c": [
+        27.149,
+        25.74
+      ],
+      "battery_c": [
+        26.3,
+        25.9
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8256
+      }
+    },
+    {
+      "elapsed_s": 124.28407865,
+      "callback_fps": 59.727992945908746,
+      "callbacks": 7424,
+      "surface_presents": 7423,
+      "present_intervals_refreshes": {
+        "1": 7422
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7423,
+      "callback_geometry": {
+        "160x144": 7424
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72713063099922,
+        59.7271234963398
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-gbc-matched",
+      "core": "astra_gambatte_probe_libretro_android.so",
+      "declared_hz": 59.72750056960583,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "grid.gbc",
+      "sha256": {
+        "grid.gbc": "be3eb57b976ac510c36e37fb80a46dfae92a6895daf75b230665564d5ed4efe6",
+        "astra_gambatte_original_libretro_android.so": "f01dcc83072781f0b00f87c343aecb599aa723dc3360fceddf5c92124b25d4ab",
+        "astra_gambatte_probe_libretro_android.so": "792c9351f68660dd746f9b35981c555428fd7e0a5a8df6297d5038dd8cbb9d37"
+      },
+      "present_fps": 59.72711970791517,
+      "emulated_runs_per_s": 59.727992945908746,
+      "cpu_emulation_speed_pct": 100.00082437118282,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7620,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1348"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x144, Aspect: 1.111, FPS: 59.73, Sample rate: 32768.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "gbc",
+      "options": {
+        "gambatte_gb_hwmode": "Auto",
+        "gambatte_gb_colorization": "disabled",
+        "gambatte_mix_frames": "disabled",
+        "gambatte_gb_bootloader": "disabled",
+        "gambatte_gbc_color_correction": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_gambatte_original_libretro_android.so",
+        "astra_gambatte_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:12:56Z",
+        "2026-11-29T00:15:01Z"
+      ],
+      "skin_c": [
+        27.952,
+        27.898
+      ],
+      "battery_c": [
+        27.5,
+        27.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 124.001433963,
+      "callback_fps": 59.896813928026624,
+      "callbacks": 7427,
+      "surface_presents": 7428,
+      "present_intervals_refreshes": {
+        "1": 7415,
+        "2": 12
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7426,
+      "callback_geometry": {
+        "160x102": 7427
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999970000015,
+        59.9999376000649
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynx60-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-lynx-60.o",
+      "sha256": {
+        "astra-lynx-60.o": "42632885bd415198b51300166eea636ba36002c0a3ebe8f5c776c71650d2acc8",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.903152803272036,
+      "emulated_runs_per_s": 59.896813928026624,
+      "cpu_emulation_speed_pct": 99.8280232133777,
+      "extra_refreshes": 12,
+      "holds": 12,
+      "recorder_coverage": {
+        "frames": 7636,
+        "polls": 500,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1564"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "lynx60",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:22:32Z",
+        "2026-11-29T00:24:37Z"
+      ],
+      "skin_c": [
+        29.154,
+        28.83
+      ],
+      "battery_c": [
+        28.4,
+        28.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 304.53719905,
+      "callback_fps": 59.89843218863511,
+      "callbacks": 18241,
+      "surface_presents": 18242,
+      "present_intervals_refreshes": {
+        "1": 18234,
+        "2": 7
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18240,
+      "callback_geometry": {
+        "160x102": 18241
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.922709292645976,
+        59.92266979463003
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynx60-nearest-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on genesis",
+      "measured_pin_hz": 59.92256625,
+      "possible_poll_gaps": 0,
+      "content": "astra-lynx-60.o",
+      "sha256": {
+        "astra-lynx-60.o": "42632885bd415198b51300166eea636ba36002c0a3ebe8f5c776c71650d2acc8",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.89968794324082,
+      "emulated_runs_per_s": 59.89843218863511,
+      "cpu_emulation_speed_pct": 99.83072031439185,
+      "extra_refreshes": 7,
+      "holds": 7,
+      "recorder_coverage": {
+        "frames": 18437,
+        "polls": 1222,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2150"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "lynx60-nearest",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:42:06Z",
+        "2026-11-29T00:47:12Z"
+      ],
+      "skin_c": [
+        29.289,
+        28.543
+      ],
+      "battery_c": [
+        28.5,
+        28.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18880
+      }
+    },
+    {
+      "elapsed_s": 304.538881498,
+      "callback_fps": 59.89818663114517,
+      "callbacks": 18241,
+      "surface_presents": 18242,
+      "present_intervals_refreshes": {
+        "1": 18241
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18240,
+      "callback_geometry": {
+        "160x102": 18241
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.8983524958146,
+        59.8983453201902
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynx60-trial1-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on nds",
+      "measured_pin_hz": 59.8982715,
+      "possible_poll_gaps": 0,
+      "content": "astra-lynx-60.o",
+      "sha256": {
+        "astra-lynx-60.o": "42632885bd415198b51300166eea636ba36002c0a3ebe8f5c776c71650d2acc8",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.898347013686184,
+      "emulated_runs_per_s": 59.89818663114517,
+      "cpu_emulation_speed_pct": 99.83031105190862,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 18433,
+        "polls": 1221,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2522"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "lynx60-trial1",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T01:05:53Z",
+        "2026-11-29T01:10:58Z"
+      ],
+      "skin_c": [
+        26.078,
+        25.795
+      ],
+      "battery_c": [
+        25.0,
+        25.2
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18880
+      }
+    },
+    {
+      "elapsed_s": 125.80365516,
+      "callback_fps": 60.00004864336791,
+      "callbacks": 7548,
+      "surface_presents": 7549,
+      "present_intervals_refreshes": {
+        "1": 7548
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7547,
+      "callback_geometry": {
+        "160x102": 7548
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.9999376000649,
+        59.9999376000649
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynx60-vsync-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-lynx-60.o",
+      "sha256": {
+        "astra-lynx-60.o": "42632885bd415198b51300166eea636ba36002c0a3ebe8f5c776c71650d2acc8",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.999926667498215,
+      "emulated_runs_per_s": 60.00004864336791,
+      "cpu_emulation_speed_pct": 100.00008107227985,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7715,
+        "polls": 504,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2251"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "lynx60-vsync",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:47:39Z",
+        "2026-11-29T00:49:45Z"
+      ],
+      "skin_c": [
+        28.585,
+        28.212
+      ],
+      "battery_c": [
+        28.2,
+        28.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8192
+      }
+    },
+    {
+      "elapsed_s": 65.214096745,
+      "callback_fps": 74.99081002345285,
+      "callbacks": 4891,
+      "surface_presents": 3913,
+      "present_intervals_refreshes": {
+        "1": 3912
+      },
+      "source_minus_presents": 978,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 4890,
+      "callback_geometry": {
+        "160x102": 4891
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999926800089305,
+        59.999930400080736
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynx75-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 75,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-lynx-75.o",
+      "sha256": {
+        "astra-lynx-75.o": "e784eab28fabcbd73463de3ce3ce0f5760cb10a7674f42b653ea64cdaccee4db",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.999927984442266,
+      "emulated_runs_per_s": 74.99081002345285,
+      "cpu_emulation_speed_pct": 99.98774669793714,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 4097,
+        "polls": 263,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1826"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 75.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "lynx75",
+      "options": {
+        "handy_refresh_rate": "75",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:31:01Z",
+        "2026-11-29T00:32:07Z"
+      ],
+      "skin_c": [
+        28.633,
+        28.548
+      ],
+      "battery_c": [
+        28.3,
+        28.2
+      ],
+      "callback_flags_entire_trace": {
+        "4": 5696
+      }
+    },
+    {
+      "elapsed_s": 307.708471549,
+      "callback_fps": 59.89836136197644,
+      "callbacks": 18431,
+      "surface_presents": 18432,
+      "present_intervals_refreshes": {
+        "1": 18424,
+        "2": 7
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 64,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 9215,
+      "callback_geometry": {
+        "160x102": 18431
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.92266979463003,
+        59.92254411947117
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynxplasma-nearest-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on genesis",
+      "measured_pin_hz": 59.92256625,
+      "possible_poll_gaps": 0,
+      "content": "plasma31.o",
+      "sha256": {
+        "plasma31.o": "d436d8154f2aea5a3ab47b2b074cd983a5096cfdf0f60f9388d9943a72d3165c",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.89990324557841,
+      "emulated_runs_per_s": 59.89836136197644,
+      "cpu_emulation_speed_pct": 99.83060226996074,
+      "extra_refreshes": 7,
+      "holds": 7,
+      "recorder_coverage": {
+        "frames": 18636,
+        "polls": 1234,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2359"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "lynxplasma-nearest",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:52:28Z",
+        "2026-11-29T00:57:37Z"
+      ],
+      "skin_c": [
+        27.525,
+        26.009
+      ],
+      "battery_c": [
+        27.5,
+        26.0
+      ],
+      "callback_flags_entire_trace": {
+        "4": 19072
+      }
+    },
+    {
+      "elapsed_s": 304.740368894,
+      "callback_fps": 59.89931780967674,
+      "callbacks": 18254,
+      "surface_presents": 18253,
+      "present_intervals_refreshes": {
+        "1": 18252
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 64,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 9126,
+      "callback_geometry": {
+        "160x102": 18254
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.898348908002184,
+        59.89835967144072
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-lynxplasma-trial-matched",
+      "core": "astra_handy_probe_libretro_android.so",
+      "declared_hz": 60,
+      "preset": "on nds",
+      "measured_pin_hz": 59.89828775,
+      "possible_poll_gaps": 0,
+      "content": "plasma31.o",
+      "sha256": {
+        "plasma31.o": "d436d8154f2aea5a3ab47b2b074cd983a5096cfdf0f60f9388d9943a72d3165c",
+        "astra_handy_original_libretro_android.so": "7b61e69b97499b04f0c8a06dff4352282e2cd2075050897f21044e00ce863af3",
+        "astra_handy_probe_libretro_android.so": "7c9944db8c1d6192a1272a2c1cecff9f1ac4d181bcd7f6c3bfde9767d509eb61"
+      },
+      "present_fps": 59.89834457479342,
+      "emulated_runs_per_s": 59.89931780967674,
+      "cpu_emulation_speed_pct": 99.83219634946123,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 18464,
+        "polls": 1223,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2578"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 160x102, Aspect: 1.569, FPS: 60.00, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "lynxplasma-trial",
+      "options": {
+        "handy_refresh_rate": "60",
+        "handy_frameskip": "disabled",
+        "handy_lcd_ghosting": "disabled",
+        "handy_overclock": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_handy_original_libretro_android.so",
+        "astra_handy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T01:11:22Z",
+        "2026-11-29T01:16:28Z"
+      ],
+      "skin_c": [
+        25.87,
+        26.285
+      ],
+      "battery_c": [
+        25.2,
+        25.7
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18880
+      }
+    },
+    {
+      "elapsed_s": 126.274201514,
+      "callback_fps": 59.72412430073354,
+      "callbacks": 7542,
+      "surface_presents": 7542,
+      "present_intervals_refreshes": {
+        "1": 7541
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7541,
+      "callback_geometry": {
+        "304x224": 7542
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72713063099922,
+        59.727109227026084
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-mvs-sync-gba-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.185606,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "mvs-grid.neo",
+      "sha256": {
+        "mvs-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.72711656131246,
+      "emulated_runs_per_s": 59.72412430073354,
+      "cpu_emulation_speed_pct": 100.90988052185112,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7754,
+        "polls": 508,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#707"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.19, Sample rate: 55555.00 Hz."
+      ],
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "mvs-sync-gba",
+      "options": {
+        "geolith_system_type": "mvs",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:42:08Z",
+        "2026-11-28T23:44:15Z"
+      ],
+      "skin_c": [
+        26.562,
+        26.243
+      ],
+      "battery_c": [
+        25.7,
+        25.7
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8192
+      }
+    },
+    {
+      "elapsed_s": 304.129375978,
+      "callback_fps": 59.119033733294856,
+      "callbacks": 17980,
+      "surface_presents": 17980,
+      "present_intervals_refreshes": {
+        "1": 17960,
+        "2": 19
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 17979,
+      "callback_geometry": {
+        "304x224": 17980
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.18273379251244,
+        59.18273379251244
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-mvs-sync-mvs-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.185606,
+      "preset": "on mvs",
+      "measured_pin_hz": 59.18270725,
+      "possible_poll_gaps": 0,
+      "content": "mvs-grid.neo",
+      "sha256": {
+        "mvs-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.12025475278973,
+      "emulated_runs_per_s": 59.119033733294856,
+      "cpu_emulation_speed_pct": 99.8875194980598,
+      "extra_refreshes": 19,
+      "holds": 19,
+      "recorder_coverage": {
+        "frames": 18219,
+        "polls": 1222,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#761"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.19, Sample rate: 55555.00 Hz."
+      ],
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "mvs-sync-mvs",
+      "options": {
+        "geolith_system_type": "mvs",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:44:33Z",
+        "2026-11-28T23:49:38Z"
+      ],
+      "skin_c": [
+        26.327,
+        26.669
+      ],
+      "battery_c": [
+        25.7,
+        26.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18624
+      }
+    },
+    {
+      "elapsed_s": 605.343924716,
+      "callback_fps": 59.18465022879334,
+      "callbacks": 35827,
+      "surface_presents": 35790,
+      "present_intervals_refreshes": {
+        "1": 35753,
+        "2": 36
+      },
+      "source_minus_presents": 37,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 35826,
+      "callback_geometry": {
+        "304x224": 35827
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.18273729510862,
+        59.182723284726364
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-mvs-trial1-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.185606,
+      "preset": "on mvs",
+      "measured_pin_hz": 59.18268825,
+      "possible_poll_gaps": 0,
+      "content": "mvs-grid.neo",
+      "sha256": {
+        "mvs-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.12325662950882,
+      "emulated_runs_per_s": 59.18465022879334,
+      "cpu_emulation_speed_pct": 99.99838512896757,
+      "extra_refreshes": 36,
+      "holds": 36,
+      "recorder_coverage": {
+        "frames": 35987,
+        "polls": 2424,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#595"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.19, Sample rate: 55555.00 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "mvs-trial1",
+      "options": {
+        "geolith_system_type": "mvs",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:24:35Z",
+        "2026-11-28T23:34:41Z"
+      ],
+      "skin_c": [
+        25.821,
+        26.669
+      ],
+      "battery_c": [
+        25.2,
+        26.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 36480
+      }
+    },
+    {
+      "elapsed_s": 306.023710872,
+      "callback_fps": 59.18342583504696,
+      "callbacks": 18111,
+      "surface_presents": 18095,
+      "present_intervals_refreshes": {
+        "1": 18077,
+        "2": 17
+      },
+      "source_minus_presents": 16,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 18110,
+      "callback_geometry": {
+        "304x224": 18111
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.18274079770522,
+        59.18274430030224
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-mvs-trial2-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.185606,
+      "preset": "on mvs",
+      "measured_pin_hz": 59.18270725,
+      "possible_poll_gaps": 0,
+      "content": "mvs-grid.neo",
+      "sha256": {
+        "mvs-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.127182919543635,
+      "emulated_runs_per_s": 59.18342583504696,
+      "cpu_emulation_speed_pct": 99.99631639329158,
+      "extra_refreshes": 17,
+      "holds": 17,
+      "recorder_coverage": {
+        "frames": 18291,
+        "polls": 1226,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#652"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.19, Sample rate: 55555.00 Hz."
+      ],
+      "purpose": "laboratory candidate",
+      "fixture": "mvs-trial2",
+      "options": {
+        "geolith_system_type": "mvs",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:35:05Z",
+        "2026-11-28T23:40:12Z"
+      ],
+      "skin_c": [
+        26.799,
+        26.02
+      ],
+      "battery_c": [
+        26.1,
+        26.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 18752
+      }
+    },
+    {
+      "elapsed_s": 125.624116619,
+      "callback_fps": 190.48097006074286,
+      "callbacks": 23929,
+      "surface_presents": 7538,
+      "present_intervals_refreshes": {
+        "1": 7537
+      },
+      "source_minus_presents": 16391,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 23928,
+      "callback_geometry": {
+        "320x237": 23929
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": null,
+      "sf_period_hz": [
+        59.999926800089305,
+        59.99998080000614
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-n64-matched",
+      "core": "astra_mupen64plus_next_probe_libretro_android.so",
+      "declared_hz": 60.0,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.z64",
+      "sha256": {
+        "astra-grid.z64": "8de16e776b3803795a839ee0ceeb1163c8fb42bcb16c59896256f58311aad332",
+        "astra_mupen64plus_next_original_libretro_android.so": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+        "astra_mupen64plus_next_probe_libretro_android.so": "b1129d91d41d7d14b997f3222db57cb111605abbbd2bfe10708690f6f31b35af"
+      },
+      "present_fps": 59.99996270688267,
+      "emulated_runs_per_s": 190.48097006074286,
+      "cpu_emulation_speed_pct": 317.46828343457145,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7731,
+        "polls": 505,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1132"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "unpaced video-only fixture with no active audio track, negative control",
+      "fixture": "n64",
+      "options": {
+        "mupen64plus-rdp-plugin": "angrylion",
+        "mupen64plus-rsp-plugin": "cxd4",
+        "mupen64plus-cpucore": "cached_interpreter",
+        "mupen64plus-angrylion-vioverlay": "Unfiltered",
+        "mupen64plus-angrylion-multithread": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mupen64plus_next_original_libretro_android.so",
+        "astra_mupen64plus_next_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:03:32Z",
+        "2026-11-29T00:05:38Z"
+      ],
+      "skin_c": [
+        26.701,
+        28.099
+      ],
+      "battery_c": [
+        26.5,
+        27.0
+      ],
+      "callback_flags_entire_trace": {
+        "4": 25920
+      }
+    },
+    {
+      "elapsed_s": 125.134945681,
+      "callback_fps": 59.99883732564814,
+      "callbacks": 7507,
+      "surface_presents": 7508,
+      "present_intervals_refreshes": {
+        "1": 7507
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7506,
+      "callback_geometry": {
+        "320x237": 7507
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": null,
+      "sf_period_hz": [
+        59.9999376000649,
+        59.9999340000726
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-n64-vsync-matched",
+      "core": "astra_mupen64plus_next_probe_libretro_android.so",
+      "declared_hz": 60.0,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.z64",
+      "sha256": {
+        "astra-grid.z64": "8de16e776b3803795a839ee0ceeb1163c8fb42bcb16c59896256f58311aad332",
+        "astra_mupen64plus_next_original_libretro_android.so": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+        "astra_mupen64plus_next_probe_libretro_android.so": "b1129d91d41d7d14b997f3222db57cb111605abbbd2bfe10708690f6f31b35af"
+      },
+      "present_fps": 59.99992706624025,
+      "emulated_runs_per_s": 59.99883732564814,
+      "cpu_emulation_speed_pct": 99.99806220941356,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7724,
+        "polls": 505,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1988"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "n64-vsync",
+      "options": {
+        "mupen64plus-rdp-plugin": "angrylion",
+        "mupen64plus-rsp-plugin": "cxd4",
+        "mupen64plus-cpucore": "cached_interpreter",
+        "mupen64plus-angrylion-vioverlay": "Unfiltered",
+        "mupen64plus-angrylion-multithread": "1"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_mupen64plus_next_original_libretro_android.so",
+        "astra_mupen64plus_next_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:35:01Z",
+        "2026-11-29T00:37:07Z"
+      ],
+      "skin_c": [
+        28.633,
+        28.585
+      ],
+      "battery_c": [
+        28.1,
+        28.2
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 124.011174692,
+      "callback_fps": 59.98148546721503,
+      "callbacks": 7438,
+      "surface_presents": 7434,
+      "present_intervals_refreshes": {
+        "1": 7426,
+        "2": 7
+      },
+      "source_minus_presents": 4,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7437,
+      "callback_geometry": {
+        "320x237": 7438
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999930400080736,
+        59.999944800050784
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-n64audio-matched",
+      "core": "astra_mupen64plus_next_probe_libretro_android.so",
+      "declared_hz": 60.0,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-audio-grid.z64",
+      "sha256": {
+        "astra-audio-grid.z64": "823b9ca5ff22c926ae6aae0786215d5ae5927041df2b1affef5b61695aed7231",
+        "astra_mupen64plus_next_original_libretro_android.so": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+        "astra_mupen64plus_next_probe_libretro_android.so": "b1129d91d41d7d14b997f3222db57cb111605abbbd2bfe10708690f6f31b35af"
+      },
+      "present_fps": 59.943480353663645,
+      "emulated_runs_per_s": 59.98148546721503,
+      "cpu_emulation_speed_pct": 99.96914244535839,
+      "extra_refreshes": 7,
+      "holds": 7,
+      "recorder_coverage": {
+        "frames": 7654,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2042"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "n64audio",
+      "options": {
+        "mupen64plus-rdp-plugin": "angrylion",
+        "mupen64plus-rsp-plugin": "cxd4",
+        "mupen64plus-cpucore": "cached_interpreter",
+        "mupen64plus-angrylion-vioverlay": "Unfiltered",
+        "mupen64plus-angrylion-multithread": "1"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mupen64plus_next_original_libretro_android.so",
+        "astra_mupen64plus_next_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:37:21Z",
+        "2026-11-29T00:39:26Z"
+      ],
+      "skin_c": [
+        28.692,
+        28.803
+      ],
+      "battery_c": [
+        28.2,
+        28.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 126.262445889,
+      "callback_fps": 59.997858405516325,
+      "callbacks": 7575,
+      "surface_presents": 7576,
+      "present_intervals_refreshes": {
+        "1": 7575
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7574,
+      "callback_geometry": {
+        "320x237": 7575
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.99991960010774,
+        59.99984040042453
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-n64audio-vsync-matched",
+      "core": "astra_mupen64plus_next_probe_libretro_android.so",
+      "declared_hz": 60.0,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-audio-grid.z64",
+      "sha256": {
+        "astra-audio-grid.z64": "823b9ca5ff22c926ae6aae0786215d5ae5927041df2b1affef5b61695aed7231",
+        "astra_mupen64plus_next_original_libretro_android.so": "41e3733bab6c5cda6e6d883c7599635f2e05285572d6a7e68d8b3f95c5df2815",
+        "astra_mupen64plus_next_probe_libretro_android.so": "b1129d91d41d7d14b997f3222db57cb111605abbbd2bfe10708690f6f31b35af"
+      },
+      "present_fps": 59.99990957764122,
+      "emulated_runs_per_s": 59.997858405516325,
+      "cpu_emulation_speed_pct": 99.99643067586054,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7773,
+        "polls": 508,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2468"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "n64audio-vsync",
+      "options": {
+        "mupen64plus-rdp-plugin": "angrylion",
+        "mupen64plus-rsp-plugin": "cxd4",
+        "mupen64plus-cpucore": "cached_interpreter",
+        "mupen64plus-angrylion-vioverlay": "Unfiltered",
+        "mupen64plus-angrylion-multithread": "1"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_mupen64plus_next_original_libretro_android.so",
+        "astra_mupen64plus_next_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T01:00:17Z",
+        "2026-11-29T01:02:24Z"
+      ],
+      "skin_c": [
+        25.638,
+        25.298
+      ],
+      "battery_c": [
+        25.7,
+        25.2
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8192
+      }
+    },
+    {
+      "elapsed_s": 124.991492557,
+      "callback_fps": 59.621744776425125,
+      "callbacks": 7453,
+      "surface_presents": 7452,
+      "present_intervals_refreshes": {
+        "1": 7425,
+        "2": 26
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "640x480": 7453
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.827591240666294,
+        59.82760913737502
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-naomi-matched",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.79377128284546,
+      "preset": "on saturn",
+      "measured_pin_hz": 59.82745275,
+      "possible_poll_gaps": 0,
+      "content": "crzytaxi.zip",
+      "sha256": {
+        "crzytaxi.zip": "6da2ba6957686e6a846cc9b41a31d56635527323978b497fe476c931f34c2cdc",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.61955809364157,
+      "emulated_runs_per_s": 59.621744776425125,
+      "cpu_emulation_speed_pct": 99.71230029026502,
+      "extra_refreshes": 26,
+      "holds": 26,
+      "recorder_coverage": {
+        "frames": 7673,
+        "polls": 504,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1511"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 79691776,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "naomi",
+      "options": {
+        "reicast_hle_bios": "disabled",
+        "reicast_cable_type": "VGA",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:20:11Z",
+        "2026-11-29T00:22:17Z"
+      ],
+      "skin_c": [
+        28.748,
+        29.137
+      ],
+      "battery_c": [
+        27.8,
+        28.2
+      ],
+      "callback_flags_entire_trace": {
+        "1": 1,
+        "2": 8063
+      },
+      "five_second_core_fps": [
+        {
+          "offset_s": 0,
+          "fps": 59.5754
+        },
+        {
+          "offset_s": 5,
+          "fps": 59.5711
+        },
+        {
+          "offset_s": 10,
+          "fps": 59.6103
+        },
+        {
+          "offset_s": 15,
+          "fps": 59.3899
+        },
+        {
+          "offset_s": 20,
+          "fps": 58.8297
+        },
+        {
+          "offset_s": 25,
+          "fps": 58.9918
+        },
+        {
+          "offset_s": 30,
+          "fps": 59.5741
+        },
+        {
+          "offset_s": 35,
+          "fps": 59.5973
+        },
+        {
+          "offset_s": 40,
+          "fps": 59.5803
+        },
+        {
+          "offset_s": 45,
+          "fps": 59.5867
+        },
+        {
+          "offset_s": 50,
+          "fps": 59.5597
+        },
+        {
+          "offset_s": 55,
+          "fps": 59.7606
+        },
+        {
+          "offset_s": 60,
+          "fps": 59.8248
+        },
+        {
+          "offset_s": 65,
+          "fps": 59.7893
+        },
+        {
+          "offset_s": 70,
+          "fps": 59.7976
+        },
+        {
+          "offset_s": 75,
+          "fps": 59.7987
+        },
+        {
+          "offset_s": 80,
+          "fps": 59.3529
+        },
+        {
+          "offset_s": 85,
+          "fps": 59.7983
+        },
+        {
+          "offset_s": 90,
+          "fps": 59.7897
+        },
+        {
+          "offset_s": 95,
+          "fps": 59.8244
+        },
+        {
+          "offset_s": 100,
+          "fps": 59.8213
+        },
+        {
+          "offset_s": 105,
+          "fps": 59.8498
+        },
+        {
+          "offset_s": 110,
+          "fps": 59.8011
+        },
+        {
+          "offset_s": 115,
+          "fps": 59.7945
+        },
+        {
+          "offset_s": 120,
+          "fps": 59.7882
+        }
+      ]
+    },
+    {
+      "elapsed_s": 124.950639483,
+      "callback_fps": 59.62533666681424,
+      "callbacks": 7451,
+      "surface_presents": 7450,
+      "present_intervals_refreshes": {
+        "1": 7369,
+        "2": 79,
+        "3": 1
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "640x480": 7451
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.272120184536355,
+        60.272141980915066
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-naomi-stock",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.79377128284546,
+      "preset": "off 60",
+      "measured_pin_hz": 60.271865500000004,
+      "possible_poll_gaps": 0,
+      "content": "crzytaxi.zip",
+      "sha256": {
+        "crzytaxi.zip": "6da2ba6957686e6a846cc9b41a31d56635527323978b497fe476c931f34c2cdc",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.62378213223522,
+      "emulated_runs_per_s": 59.62533666681424,
+      "cpu_emulation_speed_pct": 99.71830742163016,
+      "extra_refreshes": 81,
+      "holds": 80,
+      "recorder_coverage": {
+        "frames": 7672,
+        "polls": 504,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1456"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 79691776,
+      "purpose": "factory baseline",
+      "fixture": "naomi",
+      "options": {
+        "reicast_hle_bios": "disabled",
+        "reicast_cable_type": "VGA",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:17:42Z",
+        "2026-11-29T00:19:48Z"
+      ],
+      "skin_c": [
+        28.061,
+        28.596
+      ],
+      "battery_c": [
+        27.5,
+        27.8
+      ],
+      "callback_flags_entire_trace": {
+        "1": 1,
+        "2": 8063
+      },
+      "five_second_core_fps": [
+        {
+          "offset_s": 0,
+          "fps": 59.5813
+        },
+        {
+          "offset_s": 5,
+          "fps": 59.5658
+        },
+        {
+          "offset_s": 10,
+          "fps": 59.6035
+        },
+        {
+          "offset_s": 15,
+          "fps": 59.3941
+        },
+        {
+          "offset_s": 20,
+          "fps": 58.8254
+        },
+        {
+          "offset_s": 25,
+          "fps": 58.9901
+        },
+        {
+          "offset_s": 30,
+          "fps": 59.5854
+        },
+        {
+          "offset_s": 35,
+          "fps": 59.5924
+        },
+        {
+          "offset_s": 40,
+          "fps": 59.577
+        },
+        {
+          "offset_s": 45,
+          "fps": 59.5608
+        },
+        {
+          "offset_s": 50,
+          "fps": 59.5964
+        },
+        {
+          "offset_s": 55,
+          "fps": 59.8088
+        },
+        {
+          "offset_s": 60,
+          "fps": 59.8369
+        },
+        {
+          "offset_s": 65,
+          "fps": 59.7794
+        },
+        {
+          "offset_s": 70,
+          "fps": 59.7959
+        },
+        {
+          "offset_s": 75,
+          "fps": 59.7856
+        },
+        {
+          "offset_s": 80,
+          "fps": 59.3554
+        },
+        {
+          "offset_s": 85,
+          "fps": 59.7899
+        },
+        {
+          "offset_s": 90,
+          "fps": 59.7884
+        },
+        {
+          "offset_s": 95,
+          "fps": 59.805
+        },
+        {
+          "offset_s": 100,
+          "fps": 59.7958
+        },
+        {
+          "offset_s": 105,
+          "fps": 59.812
+        },
+        {
+          "offset_s": 110,
+          "fps": 59.8813
+        },
+        {
+          "offset_s": 115,
+          "fps": 59.8482
+        },
+        {
+          "offset_s": 120,
+          "fps": 59.8517
+        }
+      ]
+    },
+    {
+      "elapsed_s": 125.473073702,
+      "callback_fps": 59.771689545007426,
+      "callbacks": 7500,
+      "surface_presents": 7500,
+      "present_intervals_refreshes": {
+        "1": 7492,
+        "2": 7
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": false,
+      "grid_unique_signatures": 0,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 0,
+      "callback_geometry": {
+        "640x480": 7500
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.827591240666294,
+        59.82760197869025
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-naomi-vsync-matched",
+      "core": "astra_dc_probe_libretro_android.so",
+      "declared_hz": 59.79377128284546,
+      "preset": "on saturn",
+      "measured_pin_hz": 59.82745275,
+      "possible_poll_gaps": 0,
+      "content": "crzytaxi.zip",
+      "sha256": {
+        "crzytaxi.zip": "6da2ba6957686e6a846cc9b41a31d56635527323978b497fe476c931f34c2cdc",
+        "astra_dc_flycast_libretro_android.so": "ab98da2aa1aca152aed2e39fbe852865ca77390f92371bc20eb4e081c0d061da",
+        "astra_dc_probe_libretro_android.so": "f322dfe583b5396f93954e61d64884c15c68a036669a933bb9fb78e7bc2afc6b"
+      },
+      "present_fps": 59.77179830226981,
+      "emulated_runs_per_s": 59.771689545007426,
+      "cpu_emulation_speed_pct": 99.9630701704136,
+      "extra_refreshes": 7,
+      "holds": 7,
+      "recorder_coverage": {
+        "frames": 7683,
+        "polls": 504,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2096"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 640x480, Aspect: 1.333, FPS: 59.83, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 79691776,
+      "purpose": "fixed-display frontend rate matching enabled on selected preset",
+      "fixture": "naomi-vsync",
+      "options": {
+        "reicast_hle_bios": "disabled",
+        "reicast_cable_type": "VGA",
+        "reicast_threaded_rendering": "disabled",
+        "reicast_broadcast": "NTSC",
+        "reicast_frame_skipping": "disabled"
+      },
+      "frontend_overrides": {
+        "video_vsync": "true",
+        "audio_rate_control": "true",
+        "audio_max_timing_skew": "0.05"
+      },
+      "core_libraries": [
+        "astra_dc_flycast_libretro_android.so",
+        "astra_dc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:39:45Z",
+        "2026-11-29T00:41:51Z"
+      ],
+      "skin_c": [
+        28.897,
+        29.268
+      ],
+      "battery_c": [
+        28.3,
+        28.5
+      ],
+      "callback_flags_entire_trace": {
+        "1": 1,
+        "2": 8127
+      },
+      "five_second_core_fps": [
+        {
+          "offset_s": 0,
+          "fps": 59.8064
+        },
+        {
+          "offset_s": 5,
+          "fps": 59.8072
+        },
+        {
+          "offset_s": 10,
+          "fps": 59.8478
+        },
+        {
+          "offset_s": 15,
+          "fps": 59.7169
+        },
+        {
+          "offset_s": 20,
+          "fps": 59.0875
+        },
+        {
+          "offset_s": 25,
+          "fps": 59.2394
+        },
+        {
+          "offset_s": 30,
+          "fps": 59.8323
+        },
+        {
+          "offset_s": 35,
+          "fps": 59.8435
+        },
+        {
+          "offset_s": 40,
+          "fps": 59.8151
+        },
+        {
+          "offset_s": 45,
+          "fps": 59.8495
+        },
+        {
+          "offset_s": 50,
+          "fps": 59.7949
+        },
+        {
+          "offset_s": 55,
+          "fps": 59.8555
+        },
+        {
+          "offset_s": 60,
+          "fps": 59.8618
+        },
+        {
+          "offset_s": 65,
+          "fps": 59.8263
+        },
+        {
+          "offset_s": 70,
+          "fps": 59.8261
+        },
+        {
+          "offset_s": 75,
+          "fps": 59.8265
+        },
+        {
+          "offset_s": 80,
+          "fps": 59.7883
+        },
+        {
+          "offset_s": 85,
+          "fps": 59.8372
+        },
+        {
+          "offset_s": 90,
+          "fps": 59.8135
+        },
+        {
+          "offset_s": 95,
+          "fps": 59.844
+        },
+        {
+          "offset_s": 100,
+          "fps": 59.8112
+        },
+        {
+          "offset_s": 105,
+          "fps": 59.8059
+        },
+        {
+          "offset_s": 110,
+          "fps": 59.8614
+        },
+        {
+          "offset_s": 115,
+          "fps": 59.8791
+        },
+        {
+          "offset_s": 120,
+          "fps": 59.8642
+        }
+      ]
+    },
+    {
+      "elapsed_s": 127.745577712,
+      "callback_fps": 59.596455556149394,
+      "callbacks": 7613,
+      "surface_presents": 7613,
+      "present_intervals_refreshes": {
+        "1": 7596,
+        "2": 16
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7612,
+      "callback_geometry": {
+        "304x224": 7613
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72711279435388,
+        59.72703074592253
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-neogeo-aes-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.599484,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "aes-grid.neo",
+      "sha256": {
+        "aes-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.601835347444286,
+      "emulated_runs_per_s": 59.596455556149394,
+      "cpu_emulation_speed_pct": 99.99491867437878,
+      "extra_refreshes": 16,
+      "holds": 16,
+      "recorder_coverage": {
+        "frames": 7812,
+        "polls": 513,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#375"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.60, Sample rate: 55943.49 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "neogeo-aes",
+      "options": {
+        "geolith_system_type": "aes",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:07:38Z",
+        "2026-11-28T23:09:46Z"
+      ],
+      "skin_c": [
+        26.458,
+        26.573
+      ],
+      "battery_c": [
+        25.7,
+        26.0
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8256
+      }
+    },
+    {
+      "elapsed_s": 125.677933389,
+      "callback_fps": 59.596642576002715,
+      "callbacks": 7490,
+      "surface_presents": 7491,
+      "present_intervals_refreshes": {
+        "1": 7490
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7489,
+      "callback_geometry": {
+        "304x224": 7490
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.5994120875594,
+        59.59940853546969
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-neogeo-cdz-aes-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.599484,
+      "preset": "on aes",
+      "measured_pin_hz": 59.59953675,
+      "possible_poll_gaps": 0,
+      "content": "240pTestSuite.cue",
+      "sha256": {
+        "240pTestSuite.cue": "6720b846eb65b64f4215af269450dbc3813348e1071f9141f6e6507aaca1134f",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1",
+        "240pTestSuite.iso": "c44dec9444c1fb606bf53991480990452b190fd4fda36876fea5982f29b38da5",
+        "02-neogeo.wav": "2bd1616b77a4aed267808cc3c2a2d6aae13a24da732bc4c877e50f5e462a4f0e",
+        "03-neogeo.wav": "caa01403a42da6b3bef2b94bfc13e88a36ff4145973ad616503c3f88ba4504e9"
+      },
+      "present_fps": 59.599409089386995,
+      "emulated_runs_per_s": 59.596642576002715,
+      "cpu_emulation_speed_pct": 99.99523246879573,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7669,
+        "polls": 505,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2679"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.60, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 7835602,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "neogeo-cdz-aes",
+      "options": {
+        "geolith_system_type": "aes",
+        "geolith_cd_system_type": "cdz",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T01:18:33Z",
+        "2026-11-29T01:20:40Z"
+      ],
+      "skin_c": [
+        27.026,
+        26.891
+      ],
+      "battery_c": [
+        26.0,
+        26.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 124.640914014,
+      "callback_fps": 59.59608914851994,
+      "callbacks": 7428,
+      "surface_presents": 7429,
+      "present_intervals_refreshes": {
+        "1": 7412,
+        "2": 16
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7427,
+      "callback_geometry": {
+        "304x224": 7428
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72710209237179,
+        59.72710565969872
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-neogeo-cdz-gba-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.599484,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "240pTestSuite.cue",
+      "sha256": {
+        "240pTestSuite.cue": "6720b846eb65b64f4215af269450dbc3813348e1071f9141f6e6507aaca1134f",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1",
+        "240pTestSuite.iso": "c44dec9444c1fb606bf53991480990452b190fd4fda36876fea5982f29b38da5",
+        "02-neogeo.wav": "2bd1616b77a4aed267808cc3c2a2d6aae13a24da732bc4c877e50f5e462a4f0e",
+        "03-neogeo.wav": "caa01403a42da6b3bef2b94bfc13e88a36ff4145973ad616503c3f88ba4504e9"
+      },
+      "present_fps": 59.59873785993435,
+      "emulated_runs_per_s": 59.59608914851994,
+      "cpu_emulation_speed_pct": 99.9943038911544,
+      "extra_refreshes": 16,
+      "holds": 16,
+      "recorder_coverage": {
+        "frames": 7609,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#2414"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.60, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 7835602,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "neogeo-cdz-gba",
+      "options": {
+        "geolith_system_type": "aes",
+        "geolith_cd_system_type": "cdz",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:57:55Z",
+        "2026-11-29T01:00:01Z"
+      ],
+      "skin_c": [
+        26.041,
+        25.589
+      ],
+      "battery_c": [
+        26.0,
+        25.7
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 125.870695108,
+      "callback_fps": 59.18183278469112,
+      "callbacks": 7450,
+      "surface_presents": 7449,
+      "present_intervals_refreshes": {
+        "1": 7379,
+        "2": 69
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7449,
+      "callback_geometry": {
+        "304x224": 7450
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72711992901073,
+        59.72712706366929
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-neogeo-mvs-matched",
+      "core": "astra_geolith_probe_libretro_android.so",
+      "declared_hz": 59.185606,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "mvs-grid.neo",
+      "sha256": {
+        "mvs-grid.neo": "c12b242157d352d02296637d156de2baa5e037191024aaff283fb6422bcc83fe",
+        "astra_geolith_original_libretro_android.so": "e2baecaa944041f04e188427fa18c31a4a10b59e88f4471d4825437c965fa617",
+        "astra_geolith_probe_libretro_android.so": "aae00cda6b872185868d12bc381e9e77d07fea50034c33f4eb6dae00580dfec1"
+      },
+      "present_fps": 59.17887539802237,
+      "emulated_runs_per_s": 59.18183278469112,
+      "cpu_emulation_speed_pct": 99.99362477540758,
+      "extra_refreshes": 69,
+      "holds": 69,
+      "recorder_coverage": {
+        "frames": 7688,
+        "polls": 508,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#431"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 304x224, Aspect: 1.357, FPS: 59.19, Sample rate: 55555.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "neogeo-mvs",
+      "options": {
+        "geolith_system_type": "mvs",
+        "geolith_region": "us"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_geolith_original_libretro_android.so",
+        "astra_geolith_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:09:59Z",
+        "2026-11-28T23:12:06Z"
+      ],
+      "skin_c": [
+        26.652,
+        26.907
+      ],
+      "battery_c": [
+        26.0,
+        26.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 124.684414379,
+      "callback_fps": 60.09898330739172,
+      "callbacks": 7493,
+      "surface_presents": 7493,
+      "present_intervals_refreshes": {
+        "1": 7492
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7492,
+      "callback_geometry": {
+        "256x224": 7493
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.09934662394324,
+        60.09934301201199
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-nes-matched",
+      "core": "astra_nestopia_probe_libretro_android.so",
+      "declared_hz": 60.098813897440515,
+      "preset": "on nes",
+      "measured_pin_hz": 60.099239,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.nes",
+      "sha256": {
+        "astra-grid.nes": "7a1ab51c6268fc5d8b3e009b96382df9334c7988cf7a095a78b6f97f964c60fa",
+        "astra_nestopia_original_libretro_android.so": "1b6cded793e64555b8d6304651fa5fb07165d4f883a9e47e1778d97b31aed0d7",
+        "astra_nestopia_probe_libretro_android.so": "e386359e4c69824898605f3e317a6f4e9f6d598938e37d43d2b8cabbfb8b70f2"
+      },
+      "present_fps": 60.0993385308459,
+      "emulated_runs_per_s": 60.09898330739172,
+      "cpu_emulation_speed_pct": 100.00028188568163,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7694,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#321"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.306, FPS: 60.10, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "nes",
+      "options": {
+        "nestopia_blargg_ntsc_filter": "disabled",
+        "nestopia_force_system": "ntsc",
+        "nestopia_favored_system": "ntsc",
+        "nestopia_palette": "rgb"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_nestopia_original_libretro_android.so",
+        "astra_nestopia_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:05:16Z",
+        "2026-11-28T23:07:22Z"
+      ],
+      "skin_c": [
+        26.142,
+        26.364
+      ],
+      "battery_c": [
+        25.3,
+        25.6
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 124.611750838,
+      "callback_fps": 60.0999727116098,
+      "callbacks": 7489,
+      "surface_presents": 7489,
+      "present_intervals_refreshes": {
+        "1": 7466,
+        "2": 22
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7488,
+      "callback_geometry": {
+        "256x224": 7489
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.272112919080286,
+        60.27209838817341
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-nes-stock",
+      "core": "astra_nestopia_probe_libretro_android.so",
+      "declared_hz": 60.098813897440515,
+      "preset": "off 60",
+      "measured_pin_hz": 60.271865500000004,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.nes",
+      "sha256": {
+        "astra-grid.nes": "7a1ab51c6268fc5d8b3e009b96382df9334c7988cf7a095a78b6f97f964c60fa",
+        "astra_nestopia_original_libretro_android.so": "1b6cded793e64555b8d6304651fa5fb07165d4f883a9e47e1778d97b31aed0d7",
+        "astra_nestopia_probe_libretro_android.so": "e386359e4c69824898605f3e317a6f4e9f6d598938e37d43d2b8cabbfb8b70f2"
+      },
+      "present_fps": 60.09553744597655,
+      "emulated_runs_per_s": 60.0999727116098,
+      "cpu_emulation_speed_pct": 100.0019281814301,
+      "extra_refreshes": 22,
+      "holds": 22,
+      "recorder_coverage": {
+        "frames": 7690,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#267"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.306, FPS: 60.10, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "factory baseline",
+      "fixture": "nes",
+      "options": {
+        "nestopia_blargg_ntsc_filter": "disabled",
+        "nestopia_force_system": "ntsc",
+        "nestopia_favored_system": "ntsc",
+        "nestopia_palette": "rgb"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_nestopia_original_libretro_android.so",
+        "astra_nestopia_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:02:43Z",
+        "2026-11-28T23:04:48Z"
+      ],
+      "skin_c": [
+        25.821,
+        26.025
+      ],
+      "battery_c": [
+        25.2,
+        25.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 64.864789819,
+      "callback_fps": 50.00568016417593,
+      "callbacks": 3244,
+      "surface_presents": 3242,
+      "present_intervals_refreshes": {
+        "1": 2594,
+        "2": 647
+      },
+      "source_minus_presents": 2,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 3243,
+      "callback_geometry": {
+        "256x224": 3244
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999930400080736,
+        59.9999376000649
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-nespal-matched",
+      "core": "astra_nestopia_probe_libretro_android.so",
+      "declared_hz": 50.006978908188586,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-pal.nes",
+      "sha256": {
+        "astra-pal.nes": "cda805344943b0ec6601593f0f8a1ce8581ca8682bbe49c6270c7cc9031a86f4",
+        "astra_nestopia_original_libretro_android.so": "1b6cded793e64555b8d6304651fa5fb07165d4f883a9e47e1778d97b31aed0d7",
+        "astra_nestopia_probe_libretro_android.so": "e386359e4c69824898605f3e317a6f4e9f6d598938e37d43d2b8cabbfb8b70f2"
+      },
+      "present_fps": 50.01537515456277,
+      "emulated_runs_per_s": 50.00568016417593,
+      "cpu_emulation_speed_pct": 99.99740287447669,
+      "extra_refreshes": 647,
+      "holds": 647,
+      "recorder_coverage": {
+        "frames": 3423,
+        "polls": 262,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1672"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.584, FPS: 50.01, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "nespal",
+      "options": {
+        "nestopia_blargg_ntsc_filter": "disabled",
+        "nestopia_force_system": "pal",
+        "nestopia_favored_system": "pal",
+        "nestopia_palette": "rgb"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_nestopia_original_libretro_android.so",
+        "astra_nestopia_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:27:24Z",
+        "2026-11-29T00:28:29Z"
+      ],
+      "skin_c": [
+        28.606,
+        28.709
+      ],
+      "battery_c": [
+        28.3,
+        28.2
+      ],
+      "callback_flags_entire_trace": {
+        "4": 3776
+      }
+    },
+    {
+      "elapsed_s": 124.088422765,
+      "callback_fps": 59.82577963119528,
+      "callbacks": 7423,
+      "surface_presents": 7424,
+      "present_intervals_refreshes": {
+        "1": 7423
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7422,
+      "callback_geometry": {
+        "256x240": 7423
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.827584081985805,
+        59.82755902661758
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-pcecd-matched",
+      "core": "astra_mednafen_pce_disc_probe_libretro_android.so",
+      "declared_hz": 59.82,
+      "preset": "on saturn",
+      "measured_pin_hz": 59.82745275,
+      "possible_poll_gaps": 0,
+      "content": "astra-disc.cue",
+      "sha256": {
+        "astra-disc.cue": "6c77bd9228c132aad9527589f232dd71a9c2fbe86b4ca2252487582befe20f7c",
+        "astra_mednafen_pce_disc_original_libretro_android.so": "1e6c2bd185203b652eca55f4b34178ab97f43213532d810efaae2155f37be52b",
+        "astra_mednafen_pce_disc_probe_libretro_android.so": "3e165753e64e026b72f7d2bfaee75fb9d6edfc38f498c82487e60e5d02e9fd8a",
+        "astra-disc.iso": "5998b01abce4f5d6e774bb88b7fdf784dd287e781a6e3881c57b49e739949a8f"
+      },
+      "present_fps": 59.82756548176875,
+      "emulated_runs_per_s": 59.82577963119528,
+      "cpu_emulation_speed_pct": 100.00966170377012,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7640,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1402"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x243, Aspect: 1.200, FPS: 59.82, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "pcecd",
+      "options": {
+        "pce_fast_cdbios": "System Card 3"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mednafen_pce_disc_original_libretro_android.so",
+        "astra_mednafen_pce_disc_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:15:17Z",
+        "2026-11-29T00:17:22Z"
+      ],
+      "skin_c": [
+        27.947,
+        27.942
+      ],
+      "battery_c": [
+        27.5,
+        27.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8064
+      }
+    },
+    {
+      "elapsed_s": 124.727900786,
+      "callback_fps": 59.94006214076678,
+      "callbacks": 7476,
+      "surface_presents": 7477,
+      "present_intervals_refreshes": {
+        "1": 7476
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7475,
+      "callback_geometry": {
+        "480x270": 7476
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.940150958071385,
+        59.940118622693554
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-psp-matched",
+      "core": "astra_ppsspp_probe_libretro_android.so",
+      "declared_hz": 59.940059940059946,
+      "preset": "on 59.94",
+      "measured_pin_hz": 59.94007775,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.elf",
+      "sha256": {
+        "astra-grid.elf": "44407156be1480c3dcc5064b236bd08cc5f47cf52a5bcb5893d51a770a4ab07c",
+        "astra_ppsspp_original_libretro_android.so": "93f9a4112f98b00391985844079d287262ecec717a35131a33deb0d704c879a9",
+        "astra_ppsspp_probe_libretro_android.so": "d758d2bfee9a41d43c7db6d31f4e88291abc58dede0cd338ae5cf675689e4f47"
+      },
+      "present_fps": 59.940126593117775,
+      "emulated_runs_per_s": 59.94006214076678,
+      "cpu_emulation_speed_pct": 100.00000367151256,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7654,
+        "polls": 501,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1186"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 480x270, Aspect: 1.778, FPS: 59.94, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "psp",
+      "options": {
+        "ppsspp_backend": "none",
+        "ppsspp_software_rendering": "enabled",
+        "ppsspp_cpu_core": "Interpreter",
+        "ppsspp_frameskip": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_ppsspp_original_libretro_android.so",
+        "astra_ppsspp_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:05:55Z",
+        "2026-11-29T00:08:00Z"
+      ],
+      "skin_c": [
+        28.234,
+        28.001
+      ],
+      "battery_c": [
+        27.0,
+        27.5
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 129.351304846,
+      "callback_fps": 59.92368982565878,
+      "callbacks": 7752,
+      "surface_presents": 7751,
+      "present_intervals_refreshes": {
+        "1": 7750
+      },
+      "source_minus_presents": 1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7751,
+      "callback_geometry": {
+        "320x224": 7752
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.92266261317818,
+        59.92265543172805
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-segacd-matched",
+      "core": "astra_genesis_plus_gx_probe_libretro_android.so",
+      "declared_hz": 59.92274340431231,
+      "preset": "on genesis",
+      "measured_pin_hz": 59.92256625,
+      "possible_poll_gaps": 0,
+      "content": "240p_SegaCD_USA.cue",
+      "sha256": {
+        "240p_SegaCD_USA.cue": "d4f961dd3132ac2cf1ddacb03fc72f9a66fe944c29265933604e6fc4e9466195",
+        "astra_test_genesis_plus_gx_libretro_android.so": "20723c106d23177dc38f69b1415021ed7acec0ac54927dca3cbb0e20937692e1",
+        "astra_genesis_plus_gx_probe_libretro_android.so": "b32e2892ec64e5ca342ef3ab23046addc2bd14a8aefb5b1693f221583235a730",
+        "240p_SegaCD_USA.iso": "d50bdbb6805e3703ba23d1e1685fb3384ae81a49913cd44f789887dcf99249b4"
+      },
+      "present_fps": 59.9226570037705,
+      "emulated_runs_per_s": 59.92368982565878,
+      "cpu_emulation_speed_pct": 100.00157940256523,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7962,
+        "polls": 522,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#970"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x192, Aspect: 1.524, FPS: 59.92, Sample rate: 44100.00 Hz."
+      ],
+      "loaded_state_bytes": 1036288,
+      "purpose": "selected 60 Hz preset",
+      "fixture": "segacd",
+      "options": {},
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_test_genesis_plus_gx_libretro_android.so",
+        "astra_genesis_plus_gx_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-28T23:56:12Z",
+        "2026-11-28T23:58:22Z"
+      ],
+      "skin_c": [
+        27.425,
+        27.515
+      ],
+      "battery_c": [
+        26.6,
+        26.9
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8384
+      }
+    },
+    {
+      "elapsed_s": 89.30735408,
+      "callback_fps": 61.165541990729125,
+      "callbacks": 5462,
+      "surface_presents": 5367,
+      "present_intervals_refreshes": {
+        "1": 5366
+      },
+      "source_minus_presents": 95,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 5461,
+      "callback_geometry": {
+        "256x224": 5462
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.09935384780704,
+        60.09934301201199
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-sgb1-matched",
+      "core": "astra_sameboy_probe_libretro_android.so",
+      "declared_hz": 61.16789131920711,
+      "preset": "on nes",
+      "measured_pin_hz": 60.099239,
+      "possible_poll_gaps": 0,
+      "content": "sgb1-grid.gb",
+      "sha256": {
+        "sgb1-grid.gb": "c296dfe609719d67b45b5d457193ee7d8a0095e74425a38323ab7f323f0cc8ea",
+        "astra_sameboy_original_libretro_android.so": "a0c2b1dfe2b077d235f5d0d633e5e12951f930740f868594637fd604f299d88a",
+        "astra_sameboy_probe_libretro_android.so": "0ff4629725f723960228ef003e22fe7288103957d87a16221253fb91926d495c"
+      },
+      "present_fps": 60.09935863567076,
+      "emulated_runs_per_s": 61.165541990729125,
+      "cpu_emulation_speed_pct": 99.99615921290187,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 5577,
+        "polls": 362,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1772"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.143, FPS: 61.17, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "sgb1",
+      "options": {
+        "sameboy_model": "Super Game Boy",
+        "sameboy_border": "always",
+        "sameboy_mono_palette": "greyscale"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_sameboy_original_libretro_android.so",
+        "astra_sameboy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:29:14Z",
+        "2026-11-29T00:30:44Z"
+      ],
+      "skin_c": [
+        28.77,
+        28.622
+      ],
+      "battery_c": [
+        28.2,
+        28.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 6656
+      }
+    },
+    {
+      "elapsed_s": 124.9503524,
+      "callback_fps": 59.72503551745879,
+      "callbacks": 7462,
+      "surface_presents": 7463,
+      "present_intervals_refreshes": {
+        "1": 7462
+      },
+      "source_minus_presents": -1,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7461,
+      "callback_geometry": {
+        "256x224": 7462
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.72713776566034,
+        59.72711992901073
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-sgb2-matched",
+      "core": "astra_sameboy_probe_libretro_android.so",
+      "declared_hz": 59.72750056960583,
+      "preset": "on gba",
+      "measured_pin_hz": 59.726901,
+      "possible_poll_gaps": 0,
+      "content": "sgb2-grid.gb",
+      "sha256": {
+        "sgb2-grid.gb": "c296dfe609719d67b45b5d457193ee7d8a0095e74425a38323ab7f323f0cc8ea",
+        "astra_sameboy_original_libretro_android.so": "a0c2b1dfe2b077d235f5d0d633e5e12951f930740f868594637fd604f299d88a",
+        "astra_sameboy_probe_libretro_android.so": "0ff4629725f723960228ef003e22fe7288103957d87a16221253fb91926d495c"
+      },
+      "present_fps": 59.72713117217018,
+      "emulated_runs_per_s": 59.72503551745879,
+      "cpu_emulation_speed_pct": 99.99587283558908,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7641,
+        "polls": 502,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1618"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.143, FPS: 59.73, Sample rate: 48000.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "sgb2",
+      "options": {
+        "sameboy_model": "Super Game Boy 2",
+        "sameboy_border": "always",
+        "sameboy_mono_palette": "greyscale"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_sameboy_original_libretro_android.so",
+        "astra_sameboy_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:25:02Z",
+        "2026-11-29T00:27:07Z"
+      ],
+      "skin_c": [
+        28.83,
+        28.58
+      ],
+      "battery_c": [
+        28.5,
+        28.3
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8640
+      }
+    },
+    {
+      "elapsed_s": 124.453141255,
+      "callback_fps": 60.09938285339076,
+      "callbacks": 7480,
+      "surface_presents": 7480,
+      "present_intervals_refreshes": {
+        "1": 7479
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 7479,
+      "callback_geometry": {
+        "256x224": 7480
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        60.099361071672575,
+        60.09935745973959
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-snes-matched",
+      "core": "astra_snes9x_probe_libretro_android.so",
+      "declared_hz": 60.098811862348406,
+      "preset": "on nes",
+      "measured_pin_hz": 60.099239,
+      "possible_poll_gaps": 0,
+      "content": "grid.sfc",
+      "sha256": {
+        "grid.sfc": "4dd506612af0cd1f1a8513d0547860262807a08a74b066646263d5b6ac4afc17",
+        "astra_snes9x_original_libretro_android.so": "f8ca36f01afc423793fd12dfd075b8f70f2769354b850d48936b9fe25e790b71",
+        "astra_snes9x_probe_libretro_android.so": "15182903b3ac17996ca8c9411807c91d593e94f3f363e82fb498a7d7c8999991"
+      },
+      "present_fps": 60.09934929848227,
+      "emulated_runs_per_s": 60.09938285339076,
+      "cpu_emulation_speed_pct": 100.00095008707271,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 7679,
+        "polls": 502,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1240"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 256x224, Aspect: 1.333, FPS: 60.10, Sample rate: 32040.00 Hz."
+      ],
+      "purpose": "selected 60 Hz preset",
+      "fixture": "snes",
+      "options": {
+        "snes9x_region": "ntsc",
+        "snes9x_reduce_sprite_flicker": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_snes9x_original_libretro_android.so",
+        "astra_snes9x_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:08:16Z",
+        "2026-11-29T00:10:21Z"
+      ],
+      "skin_c": [
+        28.028,
+        27.909
+      ],
+      "battery_c": [
+        27.5,
+        27.4
+      ],
+      "callback_flags_entire_trace": {
+        "4": 8128
+      }
+    },
+    {
+      "elapsed_s": 64.623166694,
+      "callback_fps": 50.271661599654614,
+      "callbacks": 3249,
+      "surface_presents": 3249,
+      "present_intervals_refreshes": {
+        "1": 2619,
+        "2": 629
+      },
+      "source_minus_presents": 0,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 3248,
+      "callback_geometry": {
+        "384x224": 3249
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999926800089305,
+        59.999926800089305
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-vb-matched",
+      "core": "astra_mednafen_vb_probe_libretro_android.so",
+      "declared_hz": 50.27,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.vb",
+      "sha256": {
+        "astra-grid.vb": "4a3cfc69b621ddefd04ecc1787ea8a828ad83359e7d34eeb9fa3a9ff00c05458",
+        "astra_mednafen_vb_original_libretro_android.so": "04b8d803bc92c43d8833a397a5c6581a2f8cd92db2d4520f3ee7853994bc961d",
+        "astra_mednafen_vb_probe_libretro_android.so": "6fb7cb17672a6144ab65b7a9d5549bf10e907511201181b68480c3c15b91c573"
+      },
+      "present_fps": 50.2656083750865,
+      "emulated_runs_per_s": 50.271661599654614,
+      "cpu_emulation_speed_pct": 100.00330535041698,
+      "extra_refreshes": 629,
+      "holds": 629,
+      "recorder_coverage": {
+        "frames": 3465,
+        "polls": 263,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1880"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 384x224, Aspect: 1.714, FPS: 50.27, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "vb",
+      "options": {
+        "vb_3dmode": "anaglyph",
+        "vb_color_mode": "black & white",
+        "vb_anaglyph_preset": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mednafen_vb_original_libretro_android.so",
+        "astra_mednafen_vb_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:32:20Z",
+        "2026-11-29T00:33:26Z"
+      ],
+      "skin_c": [
+        28.596,
+        28.533
+      ],
+      "battery_c": [
+        28.2,
+        28.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 3776
+      }
+    },
+    {
+      "elapsed_s": 65.302712736,
+      "callback_fps": 75.47478341966705,
+      "callbacks": 4928,
+      "surface_presents": 3919,
+      "present_intervals_refreshes": {
+        "1": 3918
+      },
+      "source_minus_presents": 1009,
+      "grid_cycle_exact": true,
+      "grid_unique_signatures": 8,
+      "duplicate_core_callbacks": 0,
+      "adjacent_changed_grid_samples": 4927,
+      "callback_geometry": {
+        "224x144": 4928
+      },
+      "off_lattice_intervals": 0,
+      "audio_track_underrun_frames_delta": 0,
+      "sf_period_hz": [
+        59.999930400080736,
+        59.999926800089305
+      ],
+      "android_modes": [
+        "1",
+        "1"
+      ],
+      "tag": "coverage-wswan-matched",
+      "core": "astra_mednafen_wswan_probe_libretro_android.so",
+      "declared_hz": 75.47169811320755,
+      "preset": "on 60",
+      "measured_pin_hz": 59.99969275,
+      "possible_poll_gaps": 0,
+      "content": "astra-grid.ws",
+      "sha256": {
+        "astra-grid.ws": "fe4c3fcc1fa12bcb90cf460c9989bcf4a81b9c6ed1ca108008443bb8214c5e99",
+        "astra_mednafen_wswan_original_libretro_android.so": "ffa49f8984a9afc72af507cab13a50a34fd1c22f035e2f35b4120747a69a29b7",
+        "astra_mednafen_wswan_probe_libretro_android.so": "dfbc9ecf9edb0f3372efb9b3f6b1f7ad2fb12c7a9d7c8fbc39f6516067cc3d20"
+      },
+      "present_fps": 59.999926802845806,
+      "emulated_runs_per_s": 75.47478341966705,
+      "cpu_emulation_speed_pct": 100.00408803105883,
+      "extra_refreshes": 0,
+      "holds": 0,
+      "recorder_coverage": {
+        "frames": 4079,
+        "polls": 262,
+        "possible_gaps": 0,
+        "layers": [
+          "com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture#1934"
+        ]
+      },
+      "reported_geometry_and_fps": [
+        "[Core] Geometry: 224x144, Aspect: 1.556, FPS: 75.47, Sample rate: 44100.00 Hz."
+      ],
+      "purpose": "mismatch baseline on an available 60 Hz preset",
+      "fixture": "wswan",
+      "options": {
+        "wswan_mono_palette": "default",
+        "wswan_60hz_mode": "disabled"
+      },
+      "frontend_overrides": {},
+      "core_libraries": [
+        "astra_mednafen_wswan_original_libretro_android.so",
+        "astra_mednafen_wswan_probe_libretro_android.so"
+      ],
+      "performance_modes": [
+        "3",
+        "3"
+      ],
+      "utc_start_end": [
+        "2026-11-29T00:33:40Z",
+        "2026-11-29T00:34:46Z"
+      ],
+      "skin_c": [
+        28.554,
+        28.554
+      ],
+      "battery_c": [
+        28.1,
+        28.1
+      ],
+      "callback_flags_entire_trace": {
+        "4": 5760
+      }
+    }
+  ],
+  "flycast_naomi_desktop": {
+    "scene": "Crazy Taxi USA, same restored attract state",
+    "frames_checked": 10500,
+    "changes_frame_hz": [
+      [
+        0,
+        59.793771283
+      ]
+    ]
+  },
+  "final_build_qa": {
+    "installed": "0.5.0-dev.4",
+    "package_sha256": "2bd580890aa6ea98b990e6aa3625e869c5c449f87650d4f22bda785376f5005b",
+    "profiles": {
+      "aes": {
+        "selected": {
+          "enabled": true,
+          "rate": "aes",
+          "state": "active",
+          "message": "",
+          "supports_saturn": true,
+          "supports_genesis": true,
+          "supports_aes": true,
+          "supports_mvs": true,
+          "supports_nds": true
+        },
+        "selected_pin": [
+          [
+            59.599495,
+            59.599346,
+            0,
+            0
+          ],
+          [
+            59.59959,
+            59.599656,
+            0,
+            0
+          ]
+        ],
+        "checked_after_restart": true,
+        "reboot_seconds": 67.3,
+        "reboot_pin": [
+          [
+            59.599488,
+            59.599596,
+            0,
+            0
+          ],
+          [
+            59.599365,
+            59.599469,
+            0,
+            0
+          ]
+        ],
+        "wake_pin": [
+          [
+            59.599458,
+            59.599386,
+            0,
+            0
+          ],
+          [
+            59.599248,
+            59.599129,
+            0,
+            0
+          ]
+        ]
+      },
+      "mvs": {
+        "selected": {
+          "enabled": true,
+          "rate": "mvs",
+          "state": "active",
+          "message": "",
+          "supports_saturn": true,
+          "supports_genesis": true,
+          "supports_aes": true,
+          "supports_mvs": true,
+          "supports_nds": true
+        },
+        "selected_pin": [
+          [
+            59.182806,
+            59.182786,
+            0,
+            0
+          ],
+          [
+            59.182757,
+            59.182783,
+            0,
+            0
+          ]
+        ],
+        "checked_after_restart": true,
+        "reboot_seconds": 67.1,
+        "reboot_pin": [
+          [
+            59.182791,
+            59.182763,
+            0,
+            0
+          ],
+          [
+            59.182778,
+            59.182628,
+            0,
+            0
+          ]
+        ],
+        "wake_pin": [
+          [
+            59.182784,
+            59.182805,
+            0,
+            0
+          ],
+          [
+            59.182365,
+            59.182799,
+            0,
+            0
+          ]
+        ]
+      },
+      "nds": {
+        "selected": {
+          "enabled": true,
+          "rate": "nds",
+          "state": "active",
+          "message": "",
+          "supports_saturn": true,
+          "supports_genesis": true,
+          "supports_aes": true,
+          "supports_mvs": true,
+          "supports_nds": true
+        },
+        "selected_pin": [
+          [
+            59.898324,
+            59.898296,
+            0,
+            0
+          ],
+          [
+            59.898349,
+            59.898376,
+            0,
+            0
+          ]
+        ],
+        "checked_after_restart": true,
+        "reboot_seconds": 67.2,
+        "reboot_pin": [
+          [
+            59.898174,
+            59.898607,
+            0,
+            0
+          ],
+          [
+            59.89824,
+            59.898415,
+            0,
+            0
+          ]
+        ],
+        "wake_pin": [
+          [
+            59.898342,
+            59.898316,
+            0,
+            0
+          ],
+          [
+            59.898335,
+            59.898527,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "older_service_recovery": {
+      "previous_id": "aes",
+      "off_record": "off 60"
+    },
+    "factory_after_update": [
+      [
+        60.272761,
+        60.272231,
+        0,
+        0
+      ],
+      [
+        60.272531,
+        60.272261,
+        0,
+        0
+      ]
+    ],
+    "manual_choices_in_ui": [
+      "Beetle progressive, 59.827 hertz. NTSC 240p in Beetle Saturn, Beetle PSX or Flycast near 59.827 fps. Also fits Beetle PCE Fast and melonDS DS v1.4.0.",
+      "GBA, 59.727 hertz. Game Boy and Game Boy Color in Gambatte, GBA in mGBA, and Super Game Boy 2 in SameBoy near 59.7275 fps.",
+      "Genesis / Mega Drive, 59.923 hertz. NTSC Genesis / Mega Drive and Sega CD in Genesis Plus GX near 59.923 fps.",
+      "Lynx / legacy DS, 59.898 hertz. melonDS DS v1.1.8 and Atari Lynx titles that output near 59.898 fps in Handy\u2019s 60 Hz setting.",
+      "Modern, 60.000 hertz. Games, streams and video at 60.000 fps, including 32X in PicoDrive and N64 cores with 60 fps output.",
+      "NES, 60.099 hertz. NTSC NES/Famicom in Nestopia and SNES/Super Famicom in Snes9x near 60.099 fps.",
+      "NTSC, 59.940 hertz. 59.94 video, Beetle Saturn/PS1 at 480i, Dreamcast VGA or composite 480i in Flycast, and Wii/GameCube, PS2 or PSP near 59.94 fps. Close fit for NTSC Master System and Game Gear in Gearsystem.",
+      "Neo Geo AES, 59.599 hertz. Geolith\u2019s Neo Geo AES home console and tested CDZ disc output near 59.5995 fps.",
+      "Neo Geo MVS, 59.183 hertz. Close fit for Geolith\u2019s Neo Geo arcade output near 59.186 fps. Occasional repeats remained in the scrolling test."
+    ],
+    "offline_disable_retained_selection": "off nds",
+    "mode_switches": [
+      [
+        120,
+        [
+          [
+            119.999618,
+            119.999681,
+            0,
+            0
+          ],
+          [
+            119.999993,
+            119.999799,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        60,
+        [
+          [
+            59.898741,
+            59.898371,
+            0,
+            0
+          ],
+          [
+            59.898472,
+            59.898415,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        165,
+        [
+          [
+            164.999252,
+            164.998503,
+            1,
+            1
+          ],
+          [
+            164.998443,
+            164.998621,
+            3,
+            3
+          ]
+        ]
+      ],
+      [
+        60,
+        [
+          [
+            59.898097,
+            59.898207,
+            0,
+            0
+          ],
+          [
+            59.89809,
+            59.898252,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "removal_marker_factory_pin": [
+      [
+        60.272406,
+        60.272255,
+        0,
+        0
+      ],
+      [
+        60.27303,
+        60.27257,
+        0,
+        0
+      ]
+    ],
+    "reenabled_after_removal_mark_cleared": {
+      "enabled": true,
+      "rate": "nds",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true,
+      "supports_genesis": true,
+      "supports_aes": true,
+      "supports_mvs": true,
+      "supports_nds": true
+    },
+    "toggle_off_pin": [
+      [
+        60.271966,
+        60.272145,
+        0,
+        0
+      ],
+      [
+        60.271779,
+        60.272074,
+        0,
+        0
+      ]
+    ],
+    "saved_after_test": "on 60"
+  },
+  "neo_geo_trial_words": {
+    "aes": {
+      "h": "004000cc",
+      "v": "01200b45",
+      "predicted_hz": 59.599501867
+    },
+    "mvs": {
+      "h": "004000e8",
+      "v": "01200b36",
+      "predicted_hz": 59.182826425
+    }
+  },
+  "neo_factory_rollback": [
+    [
+      60.271903,
+      60.272003,
+      0,
+      0
+    ],
+    [
+      60.272048,
+      60.27194,
+      0,
+      0
+    ]
+  ],
+  "final_device": {
+    "module": "0.5.0-dev.4",
+    "model": "NP05J",
+    "firmware": "REDMAGICOS11.0.8MR1_NP05J_GB",
+    "mode": "1",
+    "timeout": "300000",
+    "screen": "mWakefulness=Dozing",
+    "active_before_sleep": {
+      "enabled": true,
+      "rate": "60",
+      "state": "active",
+      "message": "",
+      "supports_saturn": true,
+      "supports_genesis": true,
+      "supports_aes": true,
+      "supports_mvs": true,
+      "supports_nds": true
+    },
+    "governor_enabled": true,
+    "modern_pin": [
+      [
+        59.999826,
+        60.000023,
+        0,
+        0
+      ],
+      [
+        59.999982,
+        59.999867,
+        0,
+        0
+      ]
+    ],
+    "panel_pin_windows": {
+      "59.94": [
+        [
+          59.940347,
+          59.939772,
+          0,
+          0
+        ],
+        [
+          59.939768,
+          59.940003,
+          0,
+          0
+        ]
+      ],
+      "gba": [
+        [
+          59.727118,
+          59.727038,
+          0,
+          0
+        ],
+        [
+          59.727186,
+          59.727543,
+          0,
+          0
+        ]
+      ],
+      "nes": [
+        [
+          60.099117,
+          60.09945,
+          0,
+          0
+        ],
+        [
+          60.09957,
+          60.099456,
+          0,
+          0
+        ]
+      ],
+      "saturn": [
+        [
+          59.827612,
+          59.827581,
+          0,
+          0
+        ],
+        [
+          59.827482,
+          59.827446,
+          0,
+          0
+        ]
+      ],
+      "genesis": [
+        [
+          59.922607,
+          59.922912,
+          0,
+          0
+        ],
+        [
+          59.922321,
+          59.923093,
+          0,
+          0
+        ]
+      ],
+      "aes": [
+        [
+          59.599273,
+          59.599215,
+          0,
+          0
+        ],
+        [
+          59.599534,
+          59.599607,
+          0,
+          0
+        ]
+      ],
+      "mvs": [
+        [
+          59.182547,
+          59.183088,
+          0,
+          0
+        ],
+        [
+          59.182607,
+          59.182798,
+          0,
+          0
+        ]
+      ],
+      "nds": [
+        [
+          59.898212,
+          59.897961,
+          0,
+          0
+        ],
+        [
+          59.898182,
+          59.898359,
+          0,
+          0
+        ]
+      ],
+      "90": [
+        [
+          89.999763,
+          89.99989,
+          0,
+          0
+        ],
+        [
+          89.999913,
+          89.999613,
+          0,
+          0
+        ]
+      ],
+      "120": [
+        [
+          119.999518,
+          119.999621,
+          0,
+          0
+        ],
+        [
+          119.999555,
+          120.000035,
+          0,
+          0
+        ]
+      ],
+      "144": [
+        [
+          143.996476,
+          143.996919,
+          0,
+          0
+        ],
+        [
+          143.996718,
+          143.996829,
+          1,
+          1
+        ]
+      ],
+      "165": [
+        [
+          164.998747,
+          164.998621,
+          8,
+          8
+        ],
+        [
+          164.998522,
+          164.998191,
+          9,
+          9
+        ]
+      ],
+      "60": [
+        [
+          59.999826,
+          60.000023,
+          0,
+          0
+        ],
+        [
+          59.999982,
+          59.999867,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
