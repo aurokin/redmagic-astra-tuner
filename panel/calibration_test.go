@@ -33,6 +33,7 @@ func TestAppPreference(t *testing.T) {
 	}{
 		{"on 60\n", preference{true, "60"}}, {"off 59.94", preference{false, "59.94"}},
 		{"on 59.94\n", preference{true, "59.94"}}, {"off 60\n", preference{false, "60"}},
+		{"off nds\n", preference{false, "nds"}},
 		{"on gba\n", preference{true, "gba"}}, {"on nes\n", preference{true, "nes"}}, {"off gba\n", preference{false, "gba"}}, {"off nes\n", preference{false, "nes"}},
 	} {
 		if err := os.WriteFile(p, []byte(v.text), 0600); err != nil {
@@ -40,7 +41,7 @@ func TestAppPreference(t *testing.T) {
 		}
 		get(v.p)
 	}
-	for _, bad := range [][]byte{[]byte("on 165\n"), []byte("on 60\n\n"), bytes.Repeat([]byte("on 60 "), 20)} {
+	for _, bad := range [][]byte{[]byte("on 165\n"), []byte("on nds2\n"), []byte("off nds extra\n"), []byte("on 60\n\n"), bytes.Repeat([]byte("on 60 "), 20)} {
 		if err := os.WriteFile(p, bad, 0600); err != nil {
 			t.Fatal(err)
 		}
@@ -122,22 +123,30 @@ func TestPassiveWakeTimestamps(t *testing.T) {
 	}
 }
 
-func TestConflictRetriesWithoutTouchingHardwareWhileBusy(t *testing.T) {
-	calls := 0
-	m := monitor{publish: func(status) {}, run: func(string) (int, string) {
-		calls++
-		if calls == 1 {
-			return 2, "Panel calibration lock is busy."
-		}
-		return 0, ""
-	}}
-	p := preference{true, "60"}
-	start := time.Now()
-	for _, d := range []time.Duration{0, time.Second, 15 * time.Second, time.Hour} {
-		m.reconcile(p, true, true, start.Add(d))
-	}
-	if calls != 2 || !m.verified {
-		t.Fatal("conflict retry failed")
+func TestTemporaryConflictRetriesSelectedPreset(t *testing.T) {
+	for _, reason := range []string{"Panel calibration lock is busy.", "Panel is asleep."} {
+		t.Run(reason, func(t *testing.T) {
+			var calls []string
+			m := monitor{publish: func(status) {}, run: func(command string) (int, string) {
+				calls = append(calls, command)
+				if len(calls) == 1 {
+					return 2, reason
+				}
+				return 0, ""
+			}}
+			p := preference{true, "nds"}
+			start := time.Now()
+			m.reconcile(p, true, true, start)
+			m.reconcile(p, true, true, start.Add(time.Second))
+			if len(calls) != 1 {
+				t.Fatal("retried before cooldown elapsed")
+			}
+			m.reconcile(p, true, true, start.Add(15*time.Second))
+			m.reconcile(p, true, true, start.Add(time.Hour))
+			if !reflect.DeepEqual(calls, []string{"applynds", "applynds"}) || !m.verified {
+				t.Fatalf("calls %v, verified %t", calls, m.verified)
+			}
+		})
 	}
 }
 
@@ -168,6 +177,61 @@ func TestReadOnlyStatus(t *testing.T) {
 		if fields["rate"] != "59.94" || fields["enabled"] != true || fields["state"] != "active" {
 			t.Fatal(fields)
 		}
+	}
+}
+
+func TestStatusAdvertisesNewPresetsOnlyOnQualifiedPanel(t *testing.T) {
+	for _, tc := range []struct {
+		model, build string
+		base, extra  bool
+	}{
+		{"NP05J", "REDMAGICOS11.0.8MR1_NP05J_GB", true, true},
+		{"NP05J", "REDMAGICOS11.0.7_NP05J_GB", true, false},
+		{"NP05J", "unknown", false, false},
+		{"other", "REDMAGICOS11.0.8MR1_NP05J_GB", false, false},
+	} {
+		s := &state{support: supportedPanel(tc.model, tc.build)}
+		w := httptest.NewRecorder()
+		s.handler(w, httptest.NewRequest("GET", "/calibration", nil))
+		var fields map[string]any
+		if err := json.Unmarshal(w.Body.Bytes(), &fields); err != nil {
+			t.Fatal(err)
+		}
+		for _, key := range []string{"supports_saturn", "supports_genesis", "supports_aes", "supports_mvs", "supports_nds"} {
+			if (fields[key] == true) != tc.extra {
+				t.Fatalf("%s %s: unexpected %s in %s", tc.model, tc.build, key, w.Body.String())
+			}
+		}
+		if s.support.calibration != tc.base {
+			t.Fatalf("%s %s: support %+v, response %s", tc.model, tc.build, s.support, w.Body.String())
+		}
+	}
+}
+
+func TestUnqualifiedPresetOnEarlierFirmware(t *testing.T) {
+	support := supportedPanel("NP05J", "REDMAGICOS11.0.7_NP05J_GB")
+	for _, rate := range []string{"saturn", "genesis", "aes", "mvs", "nds"} {
+		t.Run(rate, func(t *testing.T) {
+			var calls []string
+			var last status
+			m := monitor{publish: func(s status) { last = s }, run: func(command string) (int, string) {
+				calls = append(calls, command)
+				return 0, ""
+			}}
+			saved := preference{true, rate}
+			m.held = support.selectionHold(saved, "")
+			now := time.Unix(12345, 0)
+			m.reconcile(saved, true, true, now)
+			if !reflect.DeepEqual(calls, []string{"stock"}) || last.State != "error" || last.Message == "" {
+				t.Fatalf("unsupported choice: calls %v, status %+v", calls, last)
+			}
+			modern := preference{true, "60"}
+			m.held = support.selectionHold(modern, "")
+			m.reconcile(modern, true, false, now.Add(time.Second))
+			if !reflect.DeepEqual(calls, []string{"stock", "apply60"}) || last.State != "active" {
+				t.Fatalf("replacement choice: calls %v, status %+v", calls, last)
+			}
+		})
 	}
 }
 
@@ -216,16 +280,31 @@ func TestRepeatedDemandAndDriverRecoveryDoNotRearm(t *testing.T) {
 	}
 }
 
-func TestRetroCommandSelection(t *testing.T) {
-	for _, r := range []string{"gba", "nes"} {
+func TestSavedPresetReappliesAfterBootAndWake(t *testing.T) {
+	pkg := t.TempDir()
+	files := filepath.Join(pkg, "files")
+	if err := os.Mkdir(files, 0700); err != nil {
+		t.Fatal(err)
+	}
+	for rate, command := range map[string]string{"60": "apply60", "59.94": "apply5994", "gba": "applygba", "nes": "applynes", "saturn": "applysaturn", "genesis": "applygenesis", "aes": "applyaes", "mvs": "applymvs", "nds": "applynds"} {
+		if err := os.WriteFile(filepath.Join(files, "panel-calibration.conf"), []byte("on "+rate+"\n"), 0600); err != nil {
+			t.Fatal(err)
+		}
+		saved, err := readPreference(pkg)
+		if err != nil {
+			t.Fatal(err)
+		}
 		var cmds []string
 		m := monitor{publish: func(status) {}, run: func(arg string) (int, string) {
 			cmds = append(cmds, arg)
 			return 0, ""
 		}}
-		m.reconcile(preference{true, r}, true, false, time.Now())
-		if !reflect.DeepEqual(cmds, []string{"apply" + r}) {
-			t.Fatal(cmds)
+		now := time.Unix(12345, 0)
+		m.reconcile(saved, true, true, now) // prior boot's receipt still exists
+		m.newWake()
+		m.reconcile(saved, true, true, now.Add(time.Hour))
+		if !reflect.DeepEqual(cmds, []string{command, command}) {
+			t.Fatalf("saved %s: boot and wake invoked %v", rate, cmds)
 		}
 	}
 }
@@ -271,25 +350,35 @@ func TestRestartByItselfHoldsCalibrationOffUntilTheOwnerChooses(t *testing.T) {
 }
 
 func TestHeldCalibrationReturnsToFactoryTimingAndSaysWhy(t *testing.T) {
+	on := preference{true, "59.94"}
+	h := restartHold{t.TempDir()}
+	if err := h.judge("boot-2", "kernel_panic,bug", on); err != nil {
+		t.Fatal(err)
+	}
+	why := h.message(on)
+	if !strings.Contains(why, "kernel_panic") {
+		t.Fatalf("missing panic reason: %q", why)
+	}
 	var calls []string
 	var last status
 	m := monitor{publish: func(s status) { last = s }, run: func(arg string) (int, string) {
 		calls = append(calls, arg)
 		return 0, ""
-	}, held: "why"}
-	on := preference{true, "60"}
+	}, held: why}
 	now := time.Unix(12345, 0)
 	m.reconcile(on, true, true, now) // a receipt from before the restart is still there
-	if !reflect.DeepEqual(calls, []string{"stock"}) || last != (status{on, "error", "why"}) {
+	if !reflect.DeepEqual(calls, []string{"stock"}) || last != (status{on, "error", why}) {
 		t.Fatalf("calls %v, status %+v", calls, last)
 	}
+	m.newWake()
 	m.reconcile(on, true, false, now.Add(time.Second))
-	if len(calls) != 1 || last != (status{on, "error", "why"}) {
+	if len(calls) != 1 || last != (status{on, "error", why}) {
 		t.Fatalf("calls %v, status %+v", calls, last)
 	}
-	m.held = ""
+	h.message(preference{false, on.Rate})
+	m.held = h.message(on)
 	m.reconcile(on, true, false, now.Add(2*time.Second))
-	if !reflect.DeepEqual(calls, []string{"stock", "apply60"}) || last.State != "active" {
+	if !reflect.DeepEqual(calls, []string{"stock", "apply5994"}) || last.State != "active" {
 		t.Fatalf("calls %v, status %+v", calls, last)
 	}
 }

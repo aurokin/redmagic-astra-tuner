@@ -61,7 +61,7 @@ func readPreference(pkg string) (preference, error) {
 		return off, errors.New("Unrecognized calibration preference")
 	}
 	switch rate {
-	case "60", "59.94", "gba", "nes":
+	case "60", "59.94", "gba", "nes", "saturn", "genesis", "aes", "mvs", "nds":
 		return preference{enabled == "on", rate}, nil
 	default:
 		return off, errors.New("Unrecognized calibration preference")

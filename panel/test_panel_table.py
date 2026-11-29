@@ -19,6 +19,11 @@ CONTENT = {
     "5994": ("004000b8", "01200b4d"),
     "gba": ("004000d0", "01200b35"),
     "nes": ("004000e8", "01200af3"),
+    "genesis": ("004000c0", "01200b41"),
+    "aes": ("004000cc", "01200b45"),
+    "mvs": ("004000e8", "01200b36"),
+    "nds": ("004000cc", "01200b2f"),
+    "saturn": ("004000c0", "01200b48"),
 }
 
 HARDWARE = r'''
@@ -69,7 +74,8 @@ class PanelTableTests(unittest.TestCase):
         self.bin = self.root / "bin"
         self.bin.mkdir()
         self.cmd("id", "echo 0")
-        self.cmd("getprop", 'case "$1" in ro.product.model) echo NP05J ;; *) echo REDMAGICOS11.0.7_NP05J_GB ;; esac')
+        self.put("build", "REDMAGICOS11.0.8MR1_NP05J_GB")
+        self.cmd("getprop", 'case "$1" in ro.product.model) echo NP05J ;; *) cat "$MOCK/build" ;; esac')
         self.cmd("am", "echo 0")
         self.cmd("sync", "exit 0")
         self.cmd("flock", """exec python3 -c 'import fcntl; fcntl.flock(0,fcntl.LOCK_EX|fcntl.LOCK_NB)'""")
@@ -131,6 +137,55 @@ class PanelTableTests(unittest.TestCase):
 
     def table(self):
         return {bank: self.get(bank) for bank in FACTORY}
+
+    def test_new_profiles_require_qualified_firmware(self):
+        self.put("build", "REDMAGICOS11.0.7_NP05J_GB")
+        for name in ("saturn", "genesis", "aes", "mvs", "nds"):
+            self.invoke("apply" + name, 2)
+            self.invoke("check" + name, 2)
+        self.assertFalse(self.receipt.exists())
+        self.assertEqual(self.get("packets"), "")
+        self.invoke("applygba")
+        self.invoke("stock")
+        self.assertEqual(self.table(), FACTORY)
+
+    def test_new_receipt_words_require_the_qualified_build(self):
+        self.invoke("apply60")
+        self.put("build", "REDMAGICOS11.0.7_NP05J_GB")
+        self.put("packets", "")
+        original = self.receipt.read_text()
+        for bank, trial_word in [("24", CONTENT["aes"][0]),
+                                 ("28", CONTENT["aes"][1]),
+                                 ("28", CONTENT["mvs"][1]),
+                                 ("28", CONTENT["nds"][1])]:
+            with self.subTest(bank=bank, trial_word=trial_word):
+                key = bank + "0181e7"
+                normal = CALIBRATED[bank]
+                forged = original.replace(f"{key} done {normal} {normal}",
+                                          f"{key} done {trial_word} {trial_word}")
+                self.assertNotEqual(original, forged)
+                self.receipt.write_text(forged)
+                self.invoke("check60", 2)
+                self.invoke("stock", 2)
+                self.assertEqual(self.receipt.read_text(), forged)
+                self.assertEqual(self.get("packets"), "")
+        self.receipt.write_text(original)
+        self.invoke("stock")
+        self.assertEqual(self.table(), FACTORY)
+
+    def test_normal_reboot_reapplies_nondefault_timing_with_prior_receipt(self):
+        self.invoke("apply5994")
+        self.put("boot", "boot-2")
+        for bank, value in FACTORY.items():
+            self.put(bank, value)
+
+        # The service requests the saved preset again after the screen settles.
+        self.invoke("apply5994")
+        h, v = CONTENT["5994"]
+        self.assertEqual(self.table(), {**CALIBRATED, "24": h, "28": v})
+        self.invoke("stock")
+        self.assertEqual(self.table(), FACTORY)
+        self.assertFalse(self.receipt.exists())
 
     def test_unreadable_receipt_is_dropped_only_after_a_restart(self):
         self.invoke("apply60")
@@ -203,20 +258,30 @@ class PanelTableTests(unittest.TestCase):
                 self.invoke("apply" + following)
                 h, v = CONTENT[following]
                 self.assertEqual(self.table(), {**CALIBRATED, "24": h, "28": v})
-                self.assertEqual(len(self.get("packets").splitlines()), 6)
+                changed = sum(a != b for a, b in zip(CONTENT[previous], CONTENT[following]))
+                self.assertEqual(len(self.get("packets").splitlines()), 3 * changed)
                 self.assertEqual(self.get("selections"), "")
                 self.assertEqual(self.get("pulses").splitlines(), ["pulse"])
         self.invoke("stock")
         self.assertEqual(self.table(), FACTORY)
 
     def test_interrupted_game_profile_change_defers_stock_until_next_access(self):
-        for previous, following in [("gba", "nes"), ("nes", "gba")]:
+        transitions = [
+            ("gba", "nes"), ("nes", "gba"),
+            ("saturn", "5994"), ("5994", "saturn"),
+            ("5994", "genesis"), ("genesis", "5994"),
+            ("aes", "mvs"), ("mvs", "aes"),
+            ("aes", "nds"), ("nds", "aes"),  # Only the vertical word changes.
+            ("saturn", "genesis"),  # Both use the same horizontal word.
+        ]
+        for previous, following in transitions:
             with self.subTest(previous=previous, following=following):
                 self.invoke("apply" + previous)
                 self.put("fail", "28")
                 self.put("packets", "")
                 self.invoke("apply" + following, 1)
-                self.assertEqual(len(self.get("packets").splitlines()), 6)
+                changed = sum(a != b for a, b in zip(CONTENT[previous], CONTENT[following]))
+                self.assertEqual(len(self.get("packets").splitlines()), 3 * changed)
                 self.assertIn("pending", self.receipt.read_text())
                 self.invoke("stock")
                 self.assertEqual(self.table(), FACTORY)

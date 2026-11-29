@@ -28,6 +28,7 @@ const (
 )
 
 type state struct {
+	support panelSupport
 	mu      sync.RWMutex
 	current status
 	// A status request means the app is open: the loop looks at the
@@ -62,7 +63,10 @@ func (s *state) handler(w http.ResponseWriter, r *http.Request) {
 	s.mu.RUnlock()
 	w.Header().Set("Content-Type", "application/json")
 	w.Header().Set("Cache-Control", "no-store")
-	_ = json.NewEncoder(w).Encode(v)
+	_ = json.NewEncoder(w).Encode(struct {
+		status
+		panelSupport
+	}{v, s.support})
 }
 
 func panelAwake() bool {
@@ -78,16 +82,45 @@ func prop(key string) string {
 	out, _ := exec.Command("/system/bin/getprop", key).Output()
 	return strings.TrimSpace(string(out))
 }
-func supported() bool {
-	if prop("ro.product.model") != "NP05J" {
-		return false
+
+type panelSupport struct {
+	calibration bool
+	Saturn      bool `json:"supports_saturn,omitempty"`
+	Genesis     bool `json:"supports_genesis,omitempty"`
+	AES         bool `json:"supports_aes,omitempty"`
+	MVS         bool `json:"supports_mvs,omitempty"`
+	NDS         bool `json:"supports_nds,omitempty"`
+}
+
+func supportedPanel(model, build string) panelSupport {
+	if model == "NP05J" {
+		switch build {
+		case "REDMAGICOS11.0.7_NP05J_GB":
+			return panelSupport{calibration: true}
+		case "REDMAGICOS11.0.8MR1_NP05J_GB":
+			return panelSupport{calibration: true, Saturn: true, Genesis: true, AES: true, MVS: true, NDS: true}
+		}
 	}
-	// The timing words were measured at the panel's pin on these builds only.
-	switch prop("ro.build.display.id") {
-	case "REDMAGICOS11.0.7_NP05J_GB", "REDMAGICOS11.0.8MR1_NP05J_GB":
-		return true
+	return panelSupport{}
+}
+
+func (s panelSupport) selectionHold(p preference, restartMessage string) string {
+	if restartMessage != "" || !p.Enabled {
+		return restartMessage
 	}
-	return false
+	switch {
+	case p.Rate == "nds" && !s.NDS:
+		return "Lynx / legacy DS is unavailable on this firmware. Choose another rate."
+	case p.Rate == "mvs" && !s.MVS:
+		return "Neo Geo MVS is unavailable on this firmware. Choose another rate."
+	case p.Rate == "aes" && !s.AES:
+		return "Neo Geo AES is unavailable on this firmware. Choose another rate."
+	case p.Rate == "genesis" && !s.Genesis:
+		return "Genesis is unavailable on this firmware. Choose another rate."
+	case p.Rate == "saturn" && !s.Saturn:
+		return "Beetle progressive is unavailable on this firmware. Choose another rate."
+	}
+	return ""
 }
 
 // Linux exposes suspend-inclusive boottime here; Go's monotonic timer on
@@ -208,7 +241,7 @@ func serve(ctx context.Context, moddir string, s *state) {
 	if has(guard) {
 		m.paused = "Previous controller access was interrupted. Calibration paused until the next full sleep and wake."
 	}
-	ok := supported()
+	ok := s.support.calibration
 	hold := restartHold{stateDir}
 	judged := false
 	tick := time.NewTimer(0)
@@ -249,7 +282,7 @@ func serve(ctx context.Context, moddir string, s *state) {
 				}
 				judged = true
 			}
-			m.held = hold.message(p)
+			m.held = s.support.selectionHold(p, hold.message(p))
 		}
 		want := p.Enabled && m.held == ""
 		if err != nil {
@@ -336,7 +369,11 @@ func main() {
 	log.Printf("Starting panel service. Waiting for boot completion and a stable display.")
 	ctx, cancel := signal.NotifyContext(context.Background(), syscall.SIGTERM, syscall.SIGINT)
 	defer cancel()
-	s := &state{current: status{preference{Rate: "60"}, "waiting", "Starting calibration service"}, asked: make(chan struct{}, 1)}
+	s := &state{
+		support: supportedPanel(prop("ro.product.model"), prop("ro.build.display.id")),
+		current: status{preference{Rate: "60"}, "waiting", "Starting calibration service"},
+		asked:   make(chan struct{}, 1),
+	}
 	l, err := net.Listen("tcp4", "127.0.0.1:7879")
 	if err != nil {
 		log.Printf("Calibration status unavailable: %v", err)

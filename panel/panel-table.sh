@@ -8,16 +8,32 @@ case "${1:-}" in
     check5994|apply5994) profile=5994 ;;
     checkgba|applygba) profile=gba ;;
     checknes|applynes) profile=nes ;;
+    checkaes|applyaes) profile=aes ;;
+    checknds|applynds) profile=nds ;;
+    checkmvs|applymvs) profile=mvs ;;
+    checkgenesis|applygenesis) profile=genesis ;;
+    checksaturn|applysaturn) profile=saturn ;;
     stock|checkstock) profile=stock ;;
-    *) echo 'Usage: panel-table.sh {apply60|apply5994|applygba|applynes|check60|check5994|checkgba|checknes|stock|checkstock}' >&2; exit 2 ;;
+    *) echo 'Usage: panel-table.sh apply<RATE> | check<RATE> | stock | checkstock (RATE: 60, 5994, gba, nes, saturn, genesis, aes, mvs, nds)' >&2; exit 2 ;;
 esac
 [ "$#" -eq 1 ] || exit 2
 command=$1
 blocked() { echo "$*" >&2; exit 2; }
 [ "$(id -u)" = 0 ] || blocked 'Root access is required.'
 [ "$(getprop ro.product.model)" = NP05J ] || blocked 'Unsupported tablet or build.'
+# These content timing pairs were measured on the 11.0.8MR1 panel only.
+saturn_h= saturn_v= genesis_h= genesis_v= aes_h= aes_v= mvs_h= mvs_v= nds_h= nds_v=
 case "$(getprop ro.build.display.id)" in
-    REDMAGICOS11.0.7_NP05J_GB|REDMAGICOS11.0.8MR1_NP05J_GB) ;;
+    REDMAGICOS11.0.7_NP05J_GB)
+        case "$profile" in saturn|genesis|aes|mvs|nds) blocked 'This calibration requires 11.0.8MR1.' ;; esac
+        ;;
+    REDMAGICOS11.0.8MR1_NP05J_GB)
+        saturn_h=004000c0; saturn_v=01200b48
+        genesis_h=004000c0; genesis_v=01200b41
+        aes_h=004000cc; aes_v=01200b45
+        mvs_h=004000e8; mvs_v=01200b36
+        nds_h=004000cc; nds_v=01200b2f
+        ;;
     *) blocked 'Unsupported tablet or build.' ;;
 esac
 umask 077
@@ -83,10 +99,18 @@ read_word() {
 # H then V for each native mode, in wire order. Content profiles share the four higher modes.
 addresses="240181e7 280181e7 2c0181e7 300181e7 340181e7 380181e7 3c0181e7 400181e7 440181e7 480181e7"
 field() {
-    ntsc= gba= nes=
+    ntsc= gba= nes= saturn= genesis= aes= mvs= nds=
     case "$1" in
-        240181e7) mode=1; factory=004000e4; corrected=004000d8; ntsc=004000b8; gba=004000d0; nes=004000e8 ;;
-        280181e7) mode=1; factory=01200aed; corrected=01200b14; ntsc=01200b4d; gba=01200b35; nes=01200af3 ;;
+        240181e7)
+            mode=1; factory=004000e4; corrected=004000d8
+            ntsc=004000b8; gba=004000d0; nes=004000e8
+            saturn=$saturn_h; genesis=$genesis_h; aes=$aes_h; mvs=$mvs_h; nds=$nds_h
+            ;;
+        280181e7)
+            mode=1; factory=01200aed; corrected=01200b14
+            ntsc=01200b4d; gba=01200b35; nes=01200af3
+            saturn=$saturn_v; genesis=$genesis_v; aes=$aes_v; mvs=$mvs_v; nds=$nds_v
+            ;;
         2c0181e7) mode=2; factory=004000e4; corrected=004000d8 ;;
         300181e7) mode=2; factory=0120054d; corrected=01200567 ;;
         340181e7) mode=3; factory=004000e4; corrected=004000f4 ;;
@@ -102,13 +126,18 @@ field() {
         60) wanted=$corrected ;;
         5994) wanted=${ntsc:-$corrected} ;;
         gba) wanted=${gba:-$corrected} ;;
+        aes) wanted=${aes:-$corrected} ;;
+        nds) wanted=${nds:-$corrected} ;;
+        mvs) wanted=${mvs:-$corrected} ;;
+        genesis) wanted=${genesis:-$corrected} ;;
+        saturn) wanted=${saturn:-$corrected} ;;
         nes) wanted=${nes:-$corrected} ;;
     esac
 }
 valid_word() {
     case "$1" in
         '') return 1 ;;
-        "$factory"|"$corrected"|"$ntsc"|"$gba"|"$nes") return 0 ;;
+        "$factory"|"$corrected"|"$ntsc"|"$gba"|"$nes"|"$saturn"|"$genesis"|"$aes"|"$mvs"|"$nds") return 0 ;;
         *) return 1 ;;
     esac
 }

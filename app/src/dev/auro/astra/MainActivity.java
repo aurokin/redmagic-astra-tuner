@@ -35,8 +35,8 @@ import dev.auro.astra.CalibrationStore.Preset;
  */
 public final class MainActivity extends Activity {
     private static final ExecutorService IO = Executors.newSingleThreadExecutor();
-    private static final String EXPERIMENTAL = "Experimental: a few days old and proven on one tablet. "
-            + "After a restart by itself it stays off until you switch it off and on.";
+    private static final String EXPERIMENTAL = "Experimental. Measured on one Astra. "
+            + "After a watchdog or kernel-panic reboot, switch off and on to resume calibration.";
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private final Runnable poll = this::fetch;
@@ -100,7 +100,12 @@ public final class MainActivity extends Activity {
         setContentView(scroll);
 
         calibrate.setOnCheckedChangeListener((v, on) -> {
-            if (!binding) save(new Choice(on, desired.preset));
+            if (!binding) {
+                Preset preset = desired.preset;
+                // An older module must be able to read the off record after a downgrade.
+                if (!on && knownUnavailable(preset)) preset = Preset.MODERN;
+                save(new Choice(on, preset));
+            }
         });
         govern.setOnCheckedChangeListener((v, on) -> {
             if (!binding) askGovernor(on);
@@ -160,13 +165,13 @@ public final class MainActivity extends Activity {
 
         calibrate = ui.toggle("Calibrate refresh rates");
         pane.addView(ui.toggleRow("Calibrate refresh rates",
-                "Corrects all five refresh modes after every boot and wake.", calibrate), ui.below(Ui.fill(), 16));
+                "Keeps your selection when you switch games or cores. Reapplies it after a normal boot or wake.", calibrate), ui.below(Ui.fill(), 16));
         calibrationState = ui.text("", 14, Ui.DIM, 400);
         calibrationState.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         pane.addView(calibrationState, ui.below(Ui.fill(), 6));
         pane.addView(ui.note(EXPERIMENTAL, Ui.CORAL), ui.below(Ui.fill(), 12));
 
-        TextView group = ui.text("Match the 60 Hz mode to", 17, Ui.TEXT, 500);
+        TextView group = ui.text("Choose a preset for Android’s 60 Hz mode", 17, Ui.TEXT, 500);
         group.setAccessibilityHeading(true);
         pane.addView(group, ui.below(Ui.fill(), 20));
         for (Preset preset : Preset.values()) {
@@ -340,14 +345,33 @@ public final class MainActivity extends Activity {
         });
     }
 
+    private boolean available(Preset preset) {
+        switch (preset) {
+            case PROGRESSIVE:
+            case GENESIS:
+            case AES:
+            case MVS:
+            case HANDHELD:
+                return calibration != null && calibration.optBoolean("supports_" + preset.value);
+            default: return true;
+        }
+    }
+
+    private boolean knownUnavailable(Preset preset) {
+        return calibration != null && !available(preset);
+    }
+
     private void render() {
         binding = true;
         boolean canChoose = loaded && !saving;
         calibrate.setChecked(desired.on);
-        calibrate.setEnabled(canChoose);
+        boolean savedAvailable = available(desired.preset);
+        calibrate.setEnabled(canChoose && (desired.on || savedAvailable));
         for (PresetRow row : presets) {
+            boolean available = available(row.preset);
+            row.setVisibility(available ? View.VISIBLE : View.GONE);
             row.setChosen(row.preset == desired.preset);
-            row.setEnabled(canChoose && desired.on);
+            row.setEnabled(available && canChoose && (desired.on || knownUnavailable(desired.preset)));
         }
         boolean governorOn = governorAsked != null ? governorAsked : governor != null && governor.optBoolean("enabled");
         govern.setChecked(governorOn);
@@ -382,6 +406,9 @@ public final class MainActivity extends Activity {
             text = "Saving…";
         } else if (calibration == null) {
             text = "The calibration service isn’t running. Check that the RedMagic Astra Tuner module is switched on in Magisk, then reboot.";
+            color = Ui.CORAL;
+        } else if (!available(desired.preset)) {
+            text = "The saved " + desired.preset.label + " preset is unavailable on this module and firmware. Choose another rate.";
             color = Ui.CORAL;
         } else if (calibration.optBoolean("enabled") != desired.on || !desired.preset.value.equals(calibration.optString("rate"))) {
             // The service has not picked up the saved choice yet.
