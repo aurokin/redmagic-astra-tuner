@@ -26,7 +26,7 @@ One Magisk module with two parts and an app to switch them:
 
 | Refresh mode | Stock panel | Calibrated |
 | --- | ---: | ---: |
-| 60 Hz | 60.272 Hz | 60.000, 59.940, 59.727 or 60.099 Hz. The development build adds 59.827, 59.923, 59.599, 59.183 and 59.898 Hz on 11.0.8MR1. |
+| 60 Hz | 60.272 Hz | 60.000, 59.940, 59.727 or 60.099 Hz. On 11.0.8MR1 also 59.827, 59.923, 59.599, 59.183 or 59.898 Hz. |
 | 90 Hz | 90.408 Hz | 90.000 Hz |
 | 120 Hz | 120.544 Hz | 120.000 Hz |
 | 144 Hz | 144.653 Hz | 143.997 Hz |
@@ -111,14 +111,14 @@ or video mode until you change it. The choice applies when Android selects
 | NTSC | 59.940 Hz | 60000/1001 video, tested Flycast VGA 480p or composite 480i, Beetle Saturn/PSX 480i, and GameCube/Wii, PS2 or PSP setups near 59.94. A close fit for NTSC Master System and Game Gear in Gearsystem. |
 | GBA | 59.727 Hz | GBA in mGBA, GB/GBC in Gambatte and Super Game Boy 2 in SameBoy when output is ~59.7275. |
 | NES | 60.099 Hz | NTSC NES and SNES near 60.099. Tested in Nestopia, Mesen, Snes9x and bsnes. |
-| Beetle progressive (development build, 11.0.8MR1) | 59.827 Hz | Beetle Saturn and Beetle PSX in NTSC progressive mode, plus Flycast composite 240p, Beetle PCE Fast and melonDS DS v1.4.0. Use NTSC for tested 480i output near 59.940. |
-| Genesis / Mega Drive (development build, 11.0.8MR1) | 59.923 Hz | Tested NTSC Genesis and Sega CD output in Genesis Plus GX. Use NTSC for the tested Master System setup. |
-| Neo Geo AES (development build, 11.0.8MR1) | 59.599 Hz | Geolith running the AES home system or tested US CDZ disc output. Choose MVS for the arcade system. |
-| Neo Geo MVS (development build, 11.0.8MR1) | 59.183 Hz | Approximate match for Geolith’s MVS arcade output. It keeps arcade speed closer to native. GBA with frontend rate matching gave smoother spacing at about 0.91% faster. |
-| Lynx / legacy DS (development build, 11.0.8MR1) | 59.898 Hz | Handy set to 60 when the program delivers ~59.898, including the tested *Plasma 3.1*. Also melonDS DS v1.1.8. For v1.4.0 use Beetle progressive. |
+| Beetle progressive (11.0.8MR1 only) | 59.827 Hz | Beetle Saturn and Beetle PSX in NTSC progressive mode, plus Flycast composite 240p, Beetle PCE Fast and melonDS DS v1.4.0. Use NTSC for tested 480i output near 59.940. |
+| Genesis / Mega Drive (11.0.8MR1 only) | 59.923 Hz | Tested NTSC Genesis and Sega CD output in Genesis Plus GX. Use NTSC for the tested Master System setup. |
+| Neo Geo AES (11.0.8MR1 only) | 59.599 Hz | Geolith running the AES home system or tested US CDZ disc output. Choose MVS for the arcade system. |
+| Neo Geo MVS (11.0.8MR1 only) | 59.183 Hz | Approximate match for Geolith’s MVS arcade output. It keeps arcade speed closer to native. GBA with frontend rate matching gave smoother spacing at about 0.91% faster. |
+| Lynx / legacy DS (11.0.8MR1 only) | 59.898 Hz | Handy set to 60 when the program delivers ~59.898, including the tested *Plasma 3.1*. Also melonDS DS v1.1.8. For v1.4.0 use Beetle progressive. |
 
-The public 0.4.2 release has the first four choices. Development build
-0.5.0-dev.4 adds the other five on NP05J firmware 11.0.8MR1. On 11.0.7, or
+Release 0.5.0 adds the last five choices on NP05J firmware 11.0.8MR1; 0.4.2
+had the first four. On 11.0.7, or
 with an earlier panel service, the app offers the choices the service supports.
 
 The timing guide identifies the core, version, region and video mode for each test. It also lists systems that need a different panel rate or more device captures. [Console timing guide](docs/console-timing.md)

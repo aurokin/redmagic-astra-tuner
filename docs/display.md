@@ -16,7 +16,7 @@ corrects it, what was measured, and what is not yet settled.
   flash, and a panel power-down clears it.
 - **The result.** Every mode within 0.004 Hz of its nominal rate, measured at
   the panel's own timing signal, on both supported firmware builds. The 60 Hz
-  mode also offers content-specific timings. The development build adds
+  mode also offers content-specific timings. Release 0.5.0 adds
   measured 59.827, 59.923, 59.599, 59.183 and 59.898 Hz choices on 11.0.8MR1.
 - **Restarts on waking, found and fixed.** Twice the development tablet
   restarted while waking with calibration in use. The cause was a calibration
@@ -49,11 +49,11 @@ The other choices retime the same Android 60 Hz mode.
 | NTSC | 59.94006 Hz (60000/1001) | 59.94006 Hz | 59.94018 Hz |
 | GBA | 59.72750 Hz | 59.72711 Hz | 59.72696 Hz |
 | NES | 60.09881 Hz | 60.09911 Hz | 60.09909 Hz |
-| Beetle progressive (development build) | 59.82650 Hz | Unmeasured, unavailable | 59.82765 Hz |
-| Genesis / Mega Drive (development build) | 59.92274 Hz | Unmeasured, unavailable | 59.92274 Hz |
-| Neo Geo AES (development build) | 59.59948 Hz | Unmeasured, unavailable | 59.59944–59.59954 Hz |
-| Neo Geo MVS (development build, approximate) | 59.183 Hz | Unmeasured, unavailable | 59.18269–59.18271 Hz |
-| Lynx / legacy DS (development build) | 59.898 Hz | Unmeasured, unavailable | 59.89827–59.89829 Hz |
+| Beetle progressive (0.5.0) | 59.82650 Hz | Unmeasured, unavailable | 59.82765 Hz |
+| Genesis / Mega Drive (0.5.0) | 59.92274 Hz | Unmeasured, unavailable | 59.92274 Hz |
+| Neo Geo AES (0.5.0) | 59.59948 Hz | Unmeasured, unavailable | 59.59944–59.59954 Hz |
+| Neo Geo MVS (0.5.0, approximate) | 59.183 Hz | Unmeasured, unavailable | 59.18269–59.18271 Hz |
+| Lynx / legacy DS (0.5.0) | 59.898 Hz | Unmeasured, unavailable | 59.89827–59.89829 Hz |
 
 The progressive timing fits the tested Beetle Saturn and Beetle PSX 240p
 scenes, Flycast composite 240p, Beetle PCE Fast HuCard and diagnostic CD scenes, and the melonDS DS v1.4.0 scrolling test.

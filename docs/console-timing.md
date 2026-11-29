@@ -5,8 +5,8 @@ You make the selection in the Display pane. Changing the game, core or
 video mode keeps the saved selection. Check that Android selects 60 Hz
 in the game, using the Game Space overlay if needed.
 
-Release 0.4.2 offers **Modern 60.000**, **NTSC 59.940**, **GBA 59.727**
-and **NES 60.099 Hz**. The development build adds **Beetle progressive
+Release 0.5.0 offers **Modern 60.000**, **NTSC 59.940**, **GBA 59.727**
+and **NES 60.099 Hz**. It adds **Beetle progressive
 59.827 Hz**, **Genesis / Mega Drive 59.923 Hz**, **Neo Geo AES 59.599 Hz**, **Neo Geo MVS 59.183 Hz** and **Lynx / legacy DS 59.898 Hz** on the NP05J running
 11.0.8MR1. All nine have been measured at the panel timing pin on that
 firmware. The table gives the gameplay evidence separately. [Measured panel rates](display.md#the-panels-real-refresh-rates)
@@ -14,11 +14,11 @@ firmware. The table gives the gameplay evidence separately. [Measured panel rate
 | Workload | Where to start | Evidence and limits |
 | --- | --- | --- |
 | Master System / Game Gear | **NTSC**, approximate | Gearsystem declared 59.922743 fps on both desktop fixtures. On Android, Master System ran at 59.952 updates/s and Game Gear at 59.9543. Game Gear had zero long holds on NTSC, with two more callbacks than layer presentations in 126 s. PAL Master System is around 49.70. [Gearsystem](https://docs.libretro.com/library/gearsystem/#geometry-and-timing) |
-| Genesis / Mega Drive and Sega CD | **Genesis / Mega Drive** for NTSC Genesis Plus GX near 59.923 fps. **NTSC** is the closest choice in 0.4.2. | The scrolling test showed zero extra-refresh holds in two runs of at least five minutes on 59.923 Hz. The US Sega CD grid in the same core delivered 59.9237 updates/s, with zero long holds over 129 s on this preset. [Follow-up measurements](#genesis-and-melonds-ds-follow-up), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX/blob/master/libretro/libretro.c) |
+| Genesis / Mega Drive and Sega CD | **Genesis / Mega Drive** for NTSC Genesis Plus GX near 59.923 fps. **NTSC** is the closest choice on 11.0.7. | The scrolling test showed zero extra-refresh holds in two runs of at least five minutes on 59.923 Hz. The US Sega CD grid in the same core delivered 59.9237 updates/s, with zero long holds over 129 s on this preset. [Follow-up measurements](#genesis-and-melonds-ds-follow-up), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX/blob/master/libretro/libretro.c) |
 | Sega 32X | **Modern** for measured PicoDrive NTSC 60.000 output | The 32X grid delivered 59.9996 updates/s. Every presentation lasted one refresh on Modern over 125 s. The tested Genesis and Sega CD grids use a different core and rate. [Replay the 32X test](../data/display/fixtures-20261128/README.md#public-comparison-scenes) |
 | Dreamcast | **NTSC** for tested Flycast VGA 480p and composite 480i. **Beetle progressive** for tested composite 240p | Astra Flycast delivered 59.9432 callbacks/s on VGA 480p and 59.8244 on composite 240p, with one refresh per layer presentation on the respective presets. Composite 480i delivered 59.9413 callbacks/s and 7,688 one-refresh intervals on NTSC. Desktop Flycast declared 59.945300 after a live switch to 480i, then 59.826628 after restoring the same 640×480 scene. [Flycast](https://github.com/flyinghead/flycast/blob/master/shell/libretro/libretro.cpp) |
 | NAOMI | Check the title and scene | Flycast’s *Crazy Taxi* attract mode held the same 59.793771 fps declaration across 10,500 desktop updates at 640×480. Its Astra factory-panel run averaged 59.6253 callbacks/s, ranging from ~58.83 to 59.88 across five-second windows. At 59.827 Hz the same scene averaged 59.6217 callbacks/s, with 26 long holds in 125 s vs 80 in 125 s on factory timing. With frontend rate matching on the same preset, the scene averaged 59.7717 callbacks/s and had seven long holds in 125 s. These results apply to this replay. |
-| Saturn | **Beetle progressive** for measured NTSC 240p in the development build. **NTSC** for measured 480i. | The core declares 59.826503 NTSC and 49.920128 PAL. Yabause documents 60/50, so start with **Modern** for verified 60.000 output there. [Beetle Saturn source](https://github.com/libretro/beetle-saturn-libretro/blob/7126d65b83b65b4316736434ecca2f5ff4f1a3dd/libretro.c#L1793-L1837), [Yabause](https://docs.libretro.com/library/yabause/#geometry-and-timing) |
+| Saturn | **Beetle progressive** for measured NTSC 240p on 11.0.8MR1. **NTSC** for measured 480i. | The core declares 59.826503 NTSC and 49.920128 PAL. Yabause documents 60/50, so start with **Modern** for verified 60.000 output there. [Beetle Saturn source](https://github.com/libretro/beetle-saturn-libretro/blob/7126d65b83b65b4316736434ecca2f5ff4f1a3dd/libretro.c#L1793-L1837), [Yabause](https://docs.libretro.com/library/yabause/#geometry-and-timing) |
 | Game Boy / Game Boy Color / GBA | **GBA** near 59.7275 | The GB and GBC scrolling grids each had zero long holds on GBA over 124 s in Gambatte. The GBA scrolling test in mGBA showed 70 extra refreshes on factory timing in 128 seconds and zero on GBA in 125 seconds. [Gambatte](https://docs.libretro.com/library/gambatte/#geometry-and-timing), [mGBA](https://github.com/mgba-emu/mgba/blob/master/src/platform/libretro/libretro.c) |
 | Super Game Boy | Try **GBA** for SameBoy's Super Game Boy 2. The original Super Game Boy has no exact choice here. | On desktop, SameBoy 1.0.5 reported 59.727501 fps for SGB2, 61.167891 for NTSC SGB1 and 60.609962 for PAL SGB1 on the same moving GB test with a border. On the Astra, SGB2 had no long holds on GBA in 125 s. NTSC SGB1 on NES also had no long holds, but produced 95 more callbacks than presentations in 89 s. These are the core's handheld outputs. |
 | NES / Famicom, SNES / Super Famicom | **NES** near 60.099 | Nestopia and Snes9x document 60.098814 and 60.098812 for NTSC. The Nestopia fixture showed 22 two-refresh holds on factory timing and zero on NES across two 125-second captures. The Snes9x NTSC grid delivered 60.0994 callbacks/s on NES, each presented for one refresh. bsnes and Mesen also ran the SNES and NES grids on NES with every presentation lasting one refresh for 126 seconds each. Their callbacks came about 0.005 per second slower than the panel, which would add roughly one repeated frame every three to four minutes if it persisted. None occurred in these captures. Mesen’s documentation lists a nominal 60, but the tested Android build logged 60.10. [Nestopia](https://docs.libretro.com/library/nestopia/#geometry-and-timing), [Snes9x](https://docs.libretro.com/library/snes9x/#geometry-and-timing), [Mesen](https://docs.libretro.com/library/mesen/#geometry-and-timing) |
@@ -262,8 +262,8 @@ from a frame in the queue at a measurement endpoint.
 | melonDS DS v1.1.8, 59.898 trial | 59.8983 | 59.8976 | 304.8 | 0 | 0 |
 
 **Genesis Plus GX.** These paired measurements are the basis for the
-development build’s Genesis / Mega Drive preset. The existing NTSC button
-remains a close fit on earlier builds. The test covers this core and scene. Gearsystem delivered a
+Genesis / Mega Drive preset. The NTSC button
+remains a close fit on 11.0.7. The test covers this core and scene. Gearsystem delivered a
 different rate on Master System in the earlier comparison.
 
 **Nintendo DS.** Use the existing Beetle progressive button for the tested
@@ -284,7 +284,7 @@ binary hashes and physical timing measurements](../data/display/genesis-ds-20261
 | Disable or mark the module for removal | In separate trials each marker stopped both daemons and cleared the ten-word journal. The pin returned to 60.2723 Hz on disable and 60.2717 Hz on removal. The removal marker was cleared before reboot to preserve the owner’s installation. |
 | Injected watchdog boot reason | With the preset enabled, the service held factory timing at 60.2721 Hz and kept the hold across its own restart. Switching off and back on restored the saved progressive timing. The test injected the reason without inducing a crash. |
 
-The development Genesis / Mega Drive row was also selected in the app on 11.0.8MR1. The service saved its ID, reapplied it after a reboot and a wake, and measured 59.9223–59.9229 Hz across those three checks. Switching calibration off restored 60.2721–60.2724 Hz and cleared the journal. [Selection and rollback measurements](../data/display/preset-coverage-20261128.json)
+The Genesis / Mega Drive row was also selected in the app on 11.0.8MR1. The service saved its ID, reapplied it after a reboot and a wake, and measured 59.9223–59.9229 Hz across those three checks. Switching calibration off restored 60.2721–60.2724 Hz and cleared the journal. [Selection and rollback measurements](../data/display/preset-coverage-20261128.json)
 
 The installed **0.5.0-dev.4** app exposed all nine manual choices. Neo Geo AES, Neo Geo MVS and Lynx / legacy DS each retained their checked row after app restart and reapplied after a normal reboot and wake.
 
@@ -303,5 +303,5 @@ apply each measured pair through the same screen-power checks, rollback
 journal and watchdog hold. The five additional presets still need qualification on 11.0.7. At 165 Hz the observer missed five rising and five
 falling edges in each five-second window. The fit accounts for the missing
 refresh slots. Every edge was captured in the other mode-switch windows.
-The public 0.4.2 release contains the original four
-choices. [Calibration path and safeguards](display.md#how-calibration-works)
+Release 0.4.2 contained the original four choices. Release 0.5.0 adds the
+other five on 11.0.8MR1. [Calibration path and safeguards](display.md#how-calibration-works)
