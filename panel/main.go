@@ -95,7 +95,8 @@ type panelSupport struct {
 func supportedPanel(model, build string) panelSupport {
 	if model == "NP05J" {
 		switch build {
-		case "REDMAGICOS11.0.7_NP05J_GB":
+		// The helper also requires the tested display driver on the EU build.
+		case "REDMAGICOS11.0.7_NP05J_GB", "REDMAGICOS11.0.8_NP05J_EU":
 			return panelSupport{calibration: true}
 		case "REDMAGICOS11.0.8MR1_NP05J_GB":
 			return panelSupport{calibration: true, Saturn: true, Genesis: true, AES: true, MVS: true, NDS: true}

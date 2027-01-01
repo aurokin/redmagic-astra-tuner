@@ -44,6 +44,11 @@ The module refuses to install on any other device. On another RedMagicOS
 build the governor runs, unmeasured, and display calibration stays at factory
 timing: its values were measured at the panel on those two builds only.
 
+**European 11.0.8 (`REDMAGICOS11.0.8_NP05J_EU`) is in testing**, from 0.5.1-eu.1.
+Nothing has been measured on it yet. Calibration offers Modern, NTSC, GBA and
+NES there, and leaves the panel alone if the display driver, the controller or
+its factory timing differs from the tested tablet's.
+
 Root can affect app compatibility. Stock users can try
 [RetroArch rate matching](#retroarch-on-a-stock-astra) without installing the module.
 
@@ -224,7 +229,7 @@ to Diablo, or if it stops.
 over the display link, the same link the tablet's own driver uses. They live
 in the controller's working memory: the panel forgets them whenever it powers
 down, and nothing is ever written to its flash. It only runs on the two
-firmware builds it was measured on, checks the controller's identity first,
+firmware builds it was measured on and the European build in testing, checks the controller's identity first,
 and stops until the next sleep and wake if anything reads back wrong. Its
 packets go through the display driver's own command path, which the driver
 locks against the panel powering down. It is the newer and less proven half;

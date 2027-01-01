@@ -187,6 +187,8 @@ func TestStatusAdvertisesNewPresetsOnlyOnQualifiedPanel(t *testing.T) {
 	}{
 		{"NP05J", "REDMAGICOS11.0.8MR1_NP05J_GB", true, true},
 		{"NP05J", "REDMAGICOS11.0.7_NP05J_GB", true, false},
+		{"NP05J", "REDMAGICOS11.0.8_NP05J_EU", true, false},
+		{"NP05J", "REDMAGICOS11.0.8MR1_NP05J_EU", false, false},
 		{"NP05J", "unknown", false, false},
 		{"other", "REDMAGICOS11.0.8MR1_NP05J_GB", false, false},
 	} {

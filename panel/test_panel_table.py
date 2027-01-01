@@ -8,6 +8,7 @@ import tempfile
 import unittest
 
 SOURCE = Path(__file__).resolve().parent / "panel-table.sh"
+REPORT = SOURCE.parent.parent / "tools" / "panel-report.sh"
 FACTORY = dict(zip("24 28 2c 30 34 38 3c 40 44 48".split(), """
     004000e4 01200aed 004000e4 0120054d 004000e4 0120027d
     004000e4 01200115 004000e4 0120002d""".split()))
@@ -76,6 +77,8 @@ class PanelTableTests(unittest.TestCase):
         self.cmd("id", "echo 0")
         self.put("build", "REDMAGICOS11.0.8MR1_NP05J_GB")
         self.cmd("getprop", 'case "$1" in ro.product.model) echo NP05J ;; *) cat "$MOCK/build" ;; esac')
+        self.put("driver", "f9931459b7a05d38832c158a7a732b2d4206178d4c3f584f119de9a2e69611ec")
+        self.cmd("sha256sum", 'echo "$(cat "$MOCK/driver")  $1"')
         self.cmd("am", "echo 0")
         self.cmd("sync", "exit 0")
         self.cmd("flock", """exec python3 -c 'import fcntl; fcntl.flock(0,fcntl.LOCK_EX|fcntl.LOCK_NB)'""")
@@ -148,6 +151,43 @@ class PanelTableTests(unittest.TestCase):
         self.invoke("applygba")
         self.invoke("stock")
         self.assertEqual(self.table(), FACTORY)
+
+    def test_eu_build_requires_the_tested_display_driver(self):
+        tested = self.get("driver")
+        self.put("build", "REDMAGICOS11.0.8_NP05J_EU")
+        for driver in ("0" * 64, ""):
+            self.put("driver", driver)
+            for name in ("check60", "apply60", "stock"):
+                self.invoke(name, 2)
+        self.cmd("sha256sum", "exit 1")
+        self.invoke("apply60", 2)
+        self.assertFalse(self.receipt.parent.exists())
+        self.assertEqual(self.get("packets"), "")
+
+        self.cmd("sha256sum", 'echo "$(cat "$MOCK/driver")  $1"')
+        self.put("driver", tested)
+        for name in ("saturn", "genesis", "aes", "mvs", "nds"):
+            self.invoke("apply" + name, 2)
+        self.put("3c", "00112233")
+        self.invoke("apply60", 2)
+        self.assertEqual(self.get("packets"), "")
+        self.put("3c", FACTORY["3c"])
+        for name in ("60", "5994", "gba", "nes"):
+            self.invoke("apply" + name)
+            h, v = CONTENT[name]
+            self.assertEqual(self.table(), {**CALIBRATED, "24": h, "28": v})
+        self.invoke("stock")
+        self.assertEqual(self.table(), FACTORY)
+
+    def test_report_shares_the_helper_link_and_factory_words(self):
+        helper, report = SOURCE.read_text(), REPORT.read_text()
+        # From the link's setup through read_word.
+        link = helper[helper.index("# --- link to the controller ---"):helper.index("# H then V")]
+        self.assertIn(link.strip(), report)
+        for bank, word in FACTORY.items():
+            self.assertIn(f"{bank}0181e7:{word}", report)
+        self.assertIn(self.get("driver"), report)
+        self.assertIn(self.get("driver"), helper)
 
     def test_new_receipt_words_require_the_qualified_build(self):
         self.invoke("apply60")

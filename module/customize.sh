@@ -8,6 +8,12 @@ case "$MODEL$(getprop ro.product.name)$(getprop ro.product.device)" in
 esac
 case "$BUILD" in
   REDMAGICOS11.0.7_NP05J_GB|REDMAGICOS11.0.8MR1_NP05J_GB) ;;
+  REDMAGICOS11.0.8_NP05J_EU)
+    ui_print "! Test support for $BUILD: neither the governor nor"
+    ui_print "! display calibration has been measured on it. Calibration is"
+    ui_print "! off until you switch it on, and refuses if the display"
+    ui_print "! driver or controller differs from the tested tablet."
+    ;;
   *)
     ui_print "! Built and measured on RedMagicOS 11.0.7 and 11.0.8MR1 (global)."
     ui_print "! This is $BUILD: the governor will run, unmeasured;"

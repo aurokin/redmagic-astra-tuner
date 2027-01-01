@@ -212,7 +212,7 @@ says it supports it.
   `recorder/handover.py`, then `sweeps/real.sh` against stock, as in
   [results.md](results.md#redmagicos-1108mr1).
 - **Calibration refuses a build it does not know**, in two places:
-  `supported()` in `panel/main.go` and the `case` at the top of
+  `supportedPanel()` in `panel/main.go` and the `case` at the top of
   `panel/panel-table.sh`. Before adding a build to both: measure the five
   factory rates at the pin with the module off, read the ten factory words,
   prove one mode's change and its restoration, then measure every rate with
@@ -222,6 +222,13 @@ says it supports it.
   `~/workspace/astra-root/evidence/astra-migration-20261119/`, and the
   procedure for updating a rooted tablet without losing root is
   `~/workspace/astra-root/governor/OS-UPDATE.md`.
+
+For a build only someone else has, `tools/panel-report.sh` is the first step.
+Run as root on their tablet, it compares the display driver, the controller
+and the ten factory words with the tested ones and changes no timing. It does
+not contact the panel if the driver differs. A match is grounds for a test
+build, not for calling the build supported: the rates, a wake, a reboot and
+switching off still have to be checked there.
 
 ## Releasing
 

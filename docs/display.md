@@ -177,8 +177,13 @@ is built around not repeating them:
   "on".
 - **Only on a known tablet and firmware**: model NP05J, builds
   `REDMAGICOS11.0.7_NP05J_GB` and `REDMAGICOS11.0.8MR1_NP05J_GB`. The timing
-  words were measured on those; on anything else it leaves the panel alone
-  and says so.
+  words were measured on those. `REDMAGICOS11.0.8_NP05J_EU` is allowed for
+  testing, unmeasured, and only if `msm_drm.ko` is the same file as on those
+  two, because the packets rely on that driver's lock. On anything else it
+  leaves the panel alone and says so.
+  In RedMagic's public 10.5.14 packages, the last with both regions to compare,
+  the EU and GB `msm_drm.ko` are the same file and the Himax panel's
+  device-tree properties are identical. The EU 11.0.8 files have not been seen.
 - **Only a controller that identifies itself** (chip ID `0x0008874B`), and
   only words it recognises: a value in the controller that is neither factory
   nor one of its own stops it.

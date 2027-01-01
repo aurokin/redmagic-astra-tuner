@@ -34,6 +34,14 @@ case "$(getprop ro.build.display.id)" in
         mvs_h=004000e8; mvs_v=01200b36
         nds_h=004000cc; nds_v=01200b2f
         ;;
+    REDMAGICOS11.0.8_NP05J_EU)
+        case "$profile" in saturn|genesis|aes|mvs|nds) blocked 'This calibration requires 11.0.8MR1.' ;; esac
+        # Not measured here. Every packet relies on the lock this exact driver
+        # takes (the same file on both GB builds), so go no further with another.
+        driver=$(sha256sum /vendor_dlkm/lib/modules/msm_drm.ko 2>/dev/null) || driver=
+        [ "${driver%% *}" = f9931459b7a05d38832c158a7a732b2d4206178d4c3f584f119de9a2e69611ec ] ||
+            blocked 'The display driver on this build is not the tested one.'
+        ;;
     *) blocked 'Unsupported tablet or build.' ;;
 esac
 umask 077
